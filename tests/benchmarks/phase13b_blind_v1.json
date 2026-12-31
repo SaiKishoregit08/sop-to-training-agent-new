@@ -1,0 +1,76 @@
+[
+  {
+    "document": "public-address",
+    "items": [
+      [
+        "Inspect the microphone cable before powering the console.",
+        "teach"
+      ],
+      [
+        "Technicians may consult the soundboard atlas for connector examples.",
+        "reference"
+      ],
+      [
+        "Retired issue artwork credits.",
+        "exclude"
+      ],
+      [
+        "Only portable consoles are covered.",
+        "teach"
+      ],
+      [
+        "A drop-out means a momentary loss of signal.",
+        "teach"
+      ],
+      [
+        "The host must record each drop-out.",
+        "teach"
+      ],
+      [
+        "Optional diagrams show alternate room layouts.",
+        "reference"
+      ],
+      [
+        "Archived typesetter initials.",
+        "exclude"
+      ]
+    ]
+  },
+  {
+    "document": "display-case",
+    "items": [
+      [
+        "The attendant shall secure the display lid.",
+        "teach"
+      ],
+      [
+        "The viewer may consult the model directory for illustrations.",
+        "reference"
+      ],
+      [
+        "Former binder supplier.",
+        "exclude"
+      ],
+      [
+        "Secure the inner catch when the door opens.",
+        "teach"
+      ],
+      [
+        "Exception to the lid lock rule: leave the lid free during seal inspection.",
+        "teach"
+      ],
+      [
+        "The attendant must consult the clearance table before release.",
+        "teach"
+      ],
+      [
+        "Supplementary reading about transparent panels.",
+        "reference"
+      ],
+      [
+        "Original paper stock identifier.",
+        "exclude"
+      ]
+    ]
+  }
+]

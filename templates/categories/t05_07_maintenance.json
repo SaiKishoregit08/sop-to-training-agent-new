@@ -1,0 +1,273 @@
+{
+  "schema_version": "1.2.0",
+  "document_metadata": {
+    "sop_id": "SOP-ENG-T0507-TEMPLATE",
+    "title": "Routine Maintenance and Inspection of Manufacturing Equipment (Template)",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "department": "Manufacturing Engineering & Maintenance",
+    "total_pages": 12,
+    "source_filename": "SOP-ENG-T0507-TEMPLATE.pdf",
+    "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "extraction_provenance": {
+    "parser": "docling",
+    "extracted_at": null,
+    "extractor_version": "1.2.0",
+    "model_id": null
+  },
+  "classification": {
+    "category_code": "C05",
+    "structure_code": "T05",
+    "category_name": "Manufacturing and Laboratory",
+    "subcategory_code": "T05-07",
+    "subcategory_name": "Equipment Routine Maintenance",
+    "training_rigor": "TR4",
+    "matched_topics": [
+      "Equipment Inspection",
+      "Routine Maintenance",
+      "Equipment Checks"
+    ],
+    "confidence": 1.0,
+    "rationale": "Template skeleton for C05/T05-07 Equipment Routine Maintenance SOPs."
+  },
+  "review_status": {
+    "approval_status": "APPROVED",
+    "approved_by": [
+      "Quality Assurance Manager (Placeholder)"
+    ],
+    "approval_date": "2026-01-01",
+    "is_training_eligible": true,
+    "watermark_required": false,
+    "blocking_reasons": []
+  },
+  "modules": [
+    {
+      "module_id": "M01",
+      "module_key": "equipment",
+      "module_title": "Covered Equipment, Tools & Approved Spares",
+      "requirements": [
+        {
+          "req_id": "M01-REQ-001",
+          "group_label": "Maintenance Tools & Approved Spares",
+          "statement": "Use calibrated torque wrenches, approved spare parts, and NSF H1 food/pharma-grade lubricants designated for the covered equipment asset IDs.",
+          "verbatim_limits": [
+            "NSF H1 food/pharma-grade lubricant"
+          ],
+          "exceptions": [],
+          "source": {
+            "section": "Section 4.1",
+            "page": 3,
+            "page_end": 3
+          },
+          "presentation": "table",
+          "visual_asset_ids": [
+            "VIS-001"
+          ],
+          "eligibility": {
+            "include_in_ppt": true,
+            "reason": null
+          }
+        }
+      ]
+    },
+    {
+      "module_id": "M02",
+      "module_key": "safety",
+      "module_title": "Safety, Energy Isolation (LOTO) & Work Permits",
+      "requirements": [
+        {
+          "req_id": "M02-REQ-001",
+          "group_label": "Lockout / Tagout (LOTO) & Work Permits",
+          "statement": "Isolate electrical, pneumatic, and utility energy sources, apply personal Lockout/Tagout (LOTO) devices, and wear required PPE prior to opening equipment guards.",
+          "verbatim_limits": [
+            "Zero-energy verification required before guard removal"
+          ],
+          "exceptions": [
+            "Live diagnostic checks require an approved Live Work Permit."
+          ],
+          "source": {
+            "section": "Section 5.1",
+            "page": 4,
+            "page_end": 4
+          },
+          "presentation": "warning_callout",
+          "visual_asset_ids": [],
+          "eligibility": {
+            "include_in_ppt": true,
+            "reason": null
+          }
+        }
+      ]
+    },
+    {
+      "module_id": "M03",
+      "module_key": "pre_checks",
+      "module_title": "Pre-Maintenance Checks & Status Tagging",
+      "requirements": [
+        {
+          "req_id": "M03-REQ-001",
+          "group_label": "Handover & Status Tagging",
+          "statement": "Verify equipment is idle, batch-free, and cleaned before maintenance handover, check PM due date on schedule, confirm calibration stickers on test instruments, and affix an 'UNDER MAINTENANCE' status tag.",
+          "verbatim_limits": [],
+          "exceptions": [
+            "If test instrument calibration is expired, quarantine instrument and obtain a calibrated replacement."
+          ],
+          "source": {
+            "section": "Section 6.1",
+            "page": 5,
+            "page_end": 5
+          },
+          "presentation": "checklist",
+          "visual_asset_ids": [],
+          "eligibility": {
+            "include_in_ppt": true,
+            "reason": null
+          }
+        }
+      ]
+    },
+    {
+      "module_id": "M04",
+      "module_key": "practical_sequence",
+      "module_title": "Routine Inspection, Maintenance & Handover Sequence",
+      "requirements": [
+        {
+          "req_id": "M04-REQ-001",
+          "group_label": "Inspection, Lubrication & Trial Run",
+          "statement": "Inspect drive belts, elastomeric gaskets, and housing seals for wear, cracking, or residue; perform lubrication or minor part replacement, run post-maintenance trial check, reconcile tools, remove tag, and hand over to User/QA.",
+          "verbatim_limits": [],
+          "exceptions": [],
+          "source": {
+            "section": "Section 7.2",
+            "page": 6,
+            "page_end": 7
+          },
+          "presentation": "step_sequence",
+          "visual_asset_ids": [
+            "VIS-001"
+          ],
+          "eligibility": {
+            "include_in_ppt": true,
+            "reason": null
+          }
+        }
+      ]
+    },
+    {
+      "module_id": "M05",
+      "module_key": "parameters",
+      "module_title": "PM Frequencies, Tolerances & Grace Windows",
+      "requirements": [
+        {
+          "req_id": "M05-REQ-001",
+          "group_label": "Scheduled Intervals & Grace Windows",
+          "statement": "Execute monthly preventive inspection within a grace window of +/- 5 days (and annual PM within +/- 15 days) and torque flange fasteners to 25 Nm (+/- 2 Nm).",
+          "verbatim_limits": [
+            "+/- 5 days",
+            "+/- 15 days",
+            "25 Nm (+/- 2 Nm)"
+          ],
+          "exceptions": [],
+          "source": {
+            "section": "Section 8.1",
+            "page": 8,
+            "page_end": 8
+          },
+          "presentation": "timeline_sla",
+          "visual_asset_ids": [],
+          "eligibility": {
+            "include_in_ppt": true,
+            "reason": null
+          }
+        }
+      ]
+    },
+    {
+      "module_id": "M06",
+      "module_key": "controls",
+      "module_title": "Breakdowns, Overdue PM & Requalification Escalation",
+      "requirements": [
+        {
+          "req_id": "M06-REQ-001",
+          "group_label": "Overdue PM & Non-Like-for-Like Replacement",
+          "statement": "If PM is overdue beyond the grace window or a routine check fails, affix an 'OUT OF SERVICE' red tag and notify QA/Engineering; non-like-for-like spare replacement must trigger Change Control and IQ/OQ/PQ requalification.",
+          "verbatim_limits": [
+            "Notify QA/Engineering immediately"
+          ],
+          "exceptions": [
+            "Like-for-like approved spare replacement does not require Change Control."
+          ],
+          "source": {
+            "section": "Section 9.1",
+            "page": 9,
+            "page_end": 9
+          },
+          "presentation": "decision_flowchart",
+          "visual_asset_ids": [],
+          "eligibility": {
+            "include_in_ppt": true,
+            "reason": null
+          }
+        }
+      ]
+    },
+    {
+      "module_id": "M07",
+      "module_key": "records",
+      "module_title": "Maintenance Records, Logs & Archival",
+      "requirements": [
+        {
+          "req_id": "M07-REQ-001",
+          "group_label": "Contemporaneous Logbook & PM Sign-Off",
+          "statement": "Record maintenance actions, spare part lot numbers, and test instrument IDs contemporaneously in the Equipment History Card, Maintenance Logbook, and Equipment-Specific PM Checklist with dual verification and QA approval.",
+          "verbatim_limits": [],
+          "exceptions": [],
+          "source": {
+            "section": "Section 10.1",
+            "page": 10,
+            "page_end": 10
+          },
+          "presentation": "table",
+          "visual_asset_ids": [],
+          "eligibility": {
+            "include_in_ppt": true,
+            "reason": null
+          }
+        }
+      ]
+    }
+  ],
+  "annexures": [
+    {
+      "annexure_id": "FORM-ENG-101",
+      "title": "Routine Equipment Preventive Maintenance Checklist",
+      "annexure_type": "checklist_form",
+      "purpose": "Blank sign-off form completed by technician and verified by QA/Supervisor after routine maintenance.",
+      "source": {
+        "section": "Annexure 1",
+        "page": 11,
+        "page_end": 12
+      },
+      "related_module_ids": [
+        "M03",
+        "M04",
+        "M07"
+      ]
+    }
+  ],
+  "visual_asset_manifest": [
+    {
+      "asset_id": "VIS-001",
+      "asset_type": "diagram",
+      "caption": "Equipment Inspection Checkpoints and Seal Assembly",
+      "source": {
+        "section": "Section 7.2",
+        "page": 7,
+        "page_end": 7
+      },
+      "file_ref": null
+    }
+  ],
+  "warnings": []
+}

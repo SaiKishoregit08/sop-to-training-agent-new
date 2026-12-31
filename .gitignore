@@ -1,0 +1,35 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Generated output
+output/
+outputs/
+.training-shadow-v4/
+
+# Frontend dependencies
+node_modules/
+.next/
+dist/
+build/
+
+# Testing and cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Logs
+*.log
+
+# IDE settings
+.vscode/
+.idea/

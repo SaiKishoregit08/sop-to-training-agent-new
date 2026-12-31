@@ -1,0 +1,266 @@
+{
+  "version": "1.0",
+  "label_authority": "Provisional independent fixture wording frozen before benchmark scoring",
+  "cases": [
+    {
+      "id": "fixture-control",
+      "holdout": false,
+      "slides": [
+        [
+          "Keep the fixture below 65°C while the cover is open."
+        ],
+        [
+          "Check the gap before moving the fixture.",
+          "Inspect the mounting bracket before moving the fixture."
+        ],
+        [
+          "Record the reading while the display is stable."
+        ],
+        [
+          "Do not raise the carriage above 18 cm while the bay is occupied."
+        ],
+        [
+          "Keep the guide clearance between 0.5 mm and 1.5 mm.",
+          "Keep air pressure within 10–15 psi during setup."
+        ]
+      ],
+      "expected": [
+        [
+          "Keep the fixture below 65°C while the cover is open"
+        ],
+        [
+          "Check the gap before moving the fixture",
+          "Inspect the mounting bracket before moving the fixture"
+        ],
+        [
+          "Record the reading while the display is stable"
+        ],
+        [
+          "Do not raise the carriage above 18 cm while the bay is occupied"
+        ],
+        [
+          "Keep the guide clearance between 0.5 mm and 1.5 mm",
+          "Keep air pressure within 10–15 psi during setup"
+        ]
+      ]
+    },
+    {
+      "id": "dispatch-check",
+      "holdout": false,
+      "slides": [
+        [
+          "Verify the route label before closing the tote.",
+          "Check the seal before closing the tote."
+        ],
+        [
+          "The supervisor must sign the dispatch record.",
+          "The carrier may consult the local route chart."
+        ],
+        [
+          "Attach the confirmed label.",
+          "The operator shall consult the hold register before releasing the tote."
+        ]
+      ],
+      "expected": [
+        [
+          "Verify the route label before closing the tote",
+          "Check the seal before closing the tote"
+        ],
+        [
+          "The supervisor must sign the dispatch record",
+          "The carrier may consult the local route chart"
+        ],
+        [
+          "Attach the confirmed label",
+          "The operator shall consult the hold register before releasing the tote"
+        ]
+      ]
+    },
+    {
+      "id": "temperature-review",
+      "holdout": false,
+      "slides": [
+        [
+          "Keep the test chamber below 65°C when the tray is loaded."
+        ],
+        [
+          "Record the chamber reading after the display becomes stable."
+        ],
+        [
+          "Do not open the chamber unless the pressure reads zero."
+        ]
+      ],
+      "expected": [
+        [
+          "Keep the test chamber below 65°C when the tray is loaded"
+        ],
+        [
+          "Record the chamber reading after the display becomes stable"
+        ],
+        [
+          "Do not open the chamber unless the pressure reads zero"
+        ]
+      ]
+    },
+    {
+      "id": "inspection-records",
+      "holdout": false,
+      "slides": [
+        [
+          "A clear route means the marked path is empty."
+        ],
+        [
+          "Verify the route before moving the cart.",
+          "Inspect the retaining pin before moving the cart."
+        ],
+        [
+          "Monitor the tilt display while the platform rises."
+        ],
+        [
+          "Record the result in the fixture log."
+        ]
+      ],
+      "expected": [
+        [
+          "A clear route means the marked path is empty"
+        ],
+        [
+          "Verify the route before moving the cart",
+          "Inspect the retaining pin before moving the cart"
+        ],
+        [
+          "Monitor the tilt display while the platform rises"
+        ],
+        [
+          "Record the result in the fixture log"
+        ]
+      ]
+    },
+    {
+      "id": "condition-and-role",
+      "holdout": false,
+      "slides": [
+        [
+          "The shift lead must approve the label.",
+          "The assistant may inspect the archived example."
+        ],
+        [
+          "Keep the sample at or below 18°C while staging it."
+        ],
+        [
+          "Check the container seal before packaging."
+        ]
+      ],
+      "expected": [
+        [
+          "The shift lead must approve the label",
+          "The assistant may inspect the archived example"
+        ],
+        [
+          "Keep the sample at or below 18°C while staging it"
+        ],
+        [
+          "Check the container seal before packaging"
+        ]
+      ]
+    },
+    {
+      "id": "measurement-table",
+      "holdout": false,
+      "slides": [
+        [
+          "The red tray has a 0.5 mm clearance limit.",
+          "The blue tray has a 1.5 mm clearance limit."
+        ],
+        [
+          "Verify the gauge label before measuring.",
+          "Record the gauge identifier while the station is idle."
+        ]
+      ],
+      "expected": [
+        [
+          "The red tray has a 0.5 mm clearance limit",
+          "The blue tray has a 1.5 mm clearance limit"
+        ],
+        [
+          "Verify the gauge label before measuring",
+          "Record the gauge identifier while the station is idle"
+        ]
+      ]
+    },
+    {
+      "id": "dense-review",
+      "holdout": false,
+      "slides": [
+        [
+          "Verify the reference mark before seating the bracket.",
+          "Check the gauge certificate before using the bench."
+        ],
+        [
+          "Lock the stand.",
+          "After locking the stand, fit the guard."
+        ],
+        [
+          "Keep the room below 24°C while the sample dries."
+        ],
+        [
+          "Consult the current installation table.",
+          "Consult the current installation table."
+        ]
+      ],
+      "expected": [
+        [
+          "Verify the reference mark before seating the bracket",
+          "Check the gauge certificate before using the bench"
+        ],
+        [
+          "Lock the stand",
+          "After locking the stand, fit the guard"
+        ],
+        [
+          "Keep the room below 24°C while the sample dries"
+        ],
+        [
+          "Consult the current installation table",
+          "Consult the current installation table"
+        ]
+      ]
+    },
+    {
+      "id": "blind-map",
+      "holdout": true,
+      "slides": [
+        [
+          "Keep photographic maps below 45% humidity while on display."
+        ],
+        [
+          "Record the cabinet reading before closing the storage drawer.",
+          "Verify the latch while the drawer is open."
+        ],
+        [
+          "The archival clerk must retain the return receipt.",
+          "A visitor may consult the restoration catalog."
+        ],
+        [
+          "Inspect the PXR indicator before moving the cabinet."
+        ]
+      ],
+      "expected": [
+        [
+          "Keep photographic maps below 45% humidity while on display"
+        ],
+        [
+          "Record the cabinet reading before closing the storage drawer",
+          "Verify the latch while the drawer is open"
+        ],
+        [
+          "The archival clerk must retain the return receipt",
+          "A visitor may consult the restoration catalog"
+        ],
+        [
+          "Inspect the PXR indicator before moving the cabinet"
+        ]
+      ]
+    }
+  ]
+}

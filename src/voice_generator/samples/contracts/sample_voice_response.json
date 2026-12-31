@@ -1,0 +1,298 @@
+{
+  "job_id": "05a8856d2ee5",
+  "status": "completed",
+  "slide_blueprint": {
+    "schema_version": "1.0.0",
+    "blueprint_id": "EXT-PPT-SOP-ENG-047-SINGLE:3.0:external",
+    "sop_id": "SOP-ENG-047",
+    "version": "3.0",
+    "source_sha256": "",
+    "watermark_banner": "",
+    "slide_size_emu": {
+      "width_emu": 12192000,
+      "height_emu": 6858000
+    },
+    "slides": [
+      {
+        "slide_id": "slide-001",
+        "slide_number": 1,
+        "slide_title": "Safety Isolation and Routine Inspection",
+        "lesson_kind": "module",
+        "module_id": "M02",
+        "part_indicator": "Single Slide",
+        "elements": [
+          {
+            "element_id": "slide-001:el-01",
+            "ppt_shape_name": "safety_warning_01",
+            "element_type": "warning",
+            "reading_order": 1,
+            "text": "Isolate electrical, pneumatic, and utility energy sources and apply personal LOTO devices before opening equipment guards.",
+            "req_ids": [
+              "M02-REQ-001"
+            ],
+            "source_citations": [
+              {
+                "section": "5.1 \u2014 Energy Isolation",
+                "page": 3,
+                "page_end": null
+              }
+            ],
+            "coordinates": {
+              "x": 548640.0,
+              "y": 1353312.0,
+              "width": 11091672.0,
+              "height": 1200000.0,
+              "unit": "emu"
+            }
+          },
+          {
+            "element_id": "slide-001:el-02",
+            "ppt_shape_name": "table_row_02",
+            "element_type": "table_row",
+            "reading_order": 2,
+            "text": "Equipment: EQ-PRD-014 Rotary Tablet Press; Torque: 25 Nm (+/- 2 Nm); Grace Window: +/- 5 days",
+            "req_ids": [
+              "M05-REQ-001"
+            ],
+            "source_citations": [
+              {
+                "section": "7.3 \u2014 Maintenance Frequencies",
+                "page": 4,
+                "page_end": null
+              }
+            ],
+            "coordinates": null
+          },
+          {
+            "element_id": "slide-001:el-03",
+            "ppt_shape_name": "checklist_03",
+            "element_type": "requirement",
+            "reading_order": 3,
+            "text": "Confirm equipment is idle and batch-free; Verify calibration sticker validity on torque wrench",
+            "req_ids": [
+              "M03-REQ-001"
+            ],
+            "source_citations": [
+              {
+                "section": "6.1 \u2014 Pre-Maintenance Readiness",
+                "page": 3,
+                "page_end": null
+              }
+            ],
+            "coordinates": null
+          }
+        ]
+      }
+    ]
+  },
+  "narration_manifest": {
+    "schema_version": "1.0.0",
+    "presentation_id": "EXT-PPT-SOP-ENG-047-SINGLE",
+    "input_mode": "slide_blueprint",
+    "sop_id": "SOP-ENG-047",
+    "version": "3.0",
+    "source_sha256": "",
+    "blueprint_id": "EXT-PPT-SOP-ENG-047-SINGLE:3.0:external",
+    "provider_id": "kokoro_onnx",
+    "voice_id": "af_heart",
+    "license_spdx": "MIT (kokoro-onnx) / Apache-2.0 (Kokoro-82M weights & voices); GPL-3.0 runtime G2P (phonemizer/espeakng-loader)",
+    "watermark_banner": "",
+    "content_notice": "",
+    "no_question_rule_passed": true,
+    "pronunciation_lexicon_applied": [
+      {
+        "token": "LOTO",
+        "spoken_form": "lockout tagout",
+        "category": "acronym"
+      },
+      {
+        "token": "EQ-PRD-014",
+        "spoken_form": "E Q, P R D, 0 1 4",
+        "category": "identifier"
+      },
+      {
+        "token": "+/-",
+        "spoken_form": "plus or minus",
+        "category": "symbol"
+      },
+      {
+        "token": "Nm",
+        "spoken_form": "Newton meters",
+        "category": "unit"
+      }
+    ],
+    "total_duration_ms": 40018,
+    "generation_time_ms": 14971,
+    "combined_wav_path": "SOP-ENG-047_FULL_NARRATION.wav",
+    "combined_mp3_path": "SOP-ENG-047_FULL_NARRATION.mp3",
+    "validation_report": {
+      "validation_status": "PASS",
+      "is_sop_training_validated": true,
+      "no_question_rule_passed": true,
+      "eligibility_passed": true,
+      "source_traceability_complete": true,
+      "edited_narration_revalidated": true,
+      "unsupported_visual_count": 0,
+      "issues": [],
+      "limitations": []
+    },
+    "segments": [
+      {
+        "segment_id": "seg-001-01",
+        "slide_id": "slide-001",
+        "slide_number": 1,
+        "granularity": "element",
+        "target_element_id": "slide-001:el-01",
+        "script_raw": "Safety Isolation and Routine Inspection. Safety precaution: Isolate electrical, pneumatic, and utility energy sources and apply personal LOTO devices before opening equipment guards. Follow all stated safeguards before proceeding.",
+        "script_spoken": "Safety Isolation and Routine Inspection. Safety precaution: Isolate electrical, pneumatic, and utility energy sources and apply personal lockout tagout devices before opening equipment guards. Follow all stated safeguards before proceeding.",
+        "req_ids": [
+          "M02-REQ-001"
+        ],
+        "source_citations": [
+          {
+            "section": "5.1 \u2014 Energy Isolation",
+            "page": 3,
+            "page_end": null
+          }
+        ],
+        "audio_asset_id": "seg-001-01",
+        "audio_wav_path": "segments/seg-001-01.wav",
+        "audio_mp3_path": "segments/seg-001-01.mp3",
+        "audio_sha256": "972120d1aa1dc1523bac57dcb230bc099e6a6aa40770eac55e45e7bb104f30fe",
+        "sample_rate_hz": 24000,
+        "duration_ms": 16339,
+        "start_ms": 0,
+        "end_ms": 16339,
+        "slide_start_ms": 0,
+        "slide_end_ms": 16339,
+        "voice_id": "af_heart",
+        "provider_id": "kokoro_onnx",
+        "generation_status": "generated"
+      },
+      {
+        "segment_id": "seg-001-02",
+        "slide_id": "slide-001",
+        "slide_number": 1,
+        "granularity": "element",
+        "target_element_id": "slide-001:el-02",
+        "script_raw": "Specification entry: Equipment: EQ-PRD-014 Rotary Tablet Press; Torque: 25 Nm (+/- 2 Nm); Grace Window: +/- 5 days.",
+        "script_spoken": "Specification entry: Equipment: E Q, P R D, 0 1 4 Rotary Tablet Press; Torque: 25 Newton meters (plus or minus 2 Newton meters); Grace Window: plus or minus 5 days.",
+        "req_ids": [
+          "M05-REQ-001"
+        ],
+        "source_citations": [
+          {
+            "section": "7.3 \u2014 Maintenance Frequencies",
+            "page": 4,
+            "page_end": null
+          }
+        ],
+        "audio_asset_id": "seg-001-02",
+        "audio_wav_path": "segments/seg-001-02.wav",
+        "audio_mp3_path": "segments/seg-001-02.mp3",
+        "audio_sha256": "16219692fcf762039301a1cff70d0636d0bdf540de4013a6b56cfd0dfabd00d3",
+        "sample_rate_hz": 24000,
+        "duration_ms": 14263,
+        "start_ms": 16589,
+        "end_ms": 30852,
+        "slide_start_ms": 16589,
+        "slide_end_ms": 30852,
+        "voice_id": "af_heart",
+        "provider_id": "kokoro_onnx",
+        "generation_status": "generated"
+      },
+      {
+        "segment_id": "seg-001-03",
+        "slide_id": "slide-001",
+        "slide_number": 1,
+        "granularity": "element",
+        "target_element_id": "slide-001:el-03",
+        "script_raw": "Before proceeding, complete this readiness check: Confirm equipment is idle and batch-free; Verify calibration sticker validity on torque wrench.",
+        "script_spoken": "Before proceeding, complete this readiness check: Confirm equipment is idle and batch-free; Verify calibration sticker validity on torque wrench.",
+        "req_ids": [
+          "M03-REQ-001"
+        ],
+        "source_citations": [
+          {
+            "section": "6.1 \u2014 Pre-Maintenance Readiness",
+            "page": 3,
+            "page_end": null
+          }
+        ],
+        "audio_asset_id": "seg-001-03",
+        "audio_wav_path": "segments/seg-001-03.wav",
+        "audio_mp3_path": "segments/seg-001-03.mp3",
+        "audio_sha256": "a5c3319a358a24269888b4cf689317743d51ca7648cca7411167a6a2ff41dfb1",
+        "sample_rate_hz": 24000,
+        "duration_ms": 8915,
+        "start_ms": 31102,
+        "end_ms": 40017,
+        "slide_start_ms": 31102,
+        "slide_end_ms": 40017,
+        "voice_id": "af_heart",
+        "provider_id": "kokoro_onnx",
+        "generation_status": "generated"
+      }
+    ]
+  },
+  "audio_timing_manifest": {
+    "schema_version": "1.0.0",
+    "presentation_id": "EXT-PPT-SOP-ENG-047-SINGLE",
+    "sop_id": "SOP-ENG-047",
+    "blueprint_id": "EXT-PPT-SOP-ENG-047-SINGLE:3.0:external",
+    "provider_id": "kokoro_onnx",
+    "sample_rate_hz": 24000,
+    "total_duration_ms": 40018,
+    "generation_time_ms": 14971,
+    "slide_timings": [
+      {
+        "slide_id": "slide-001",
+        "slide_number": 1,
+        "start_ms": 0,
+        "end_ms": 40017,
+        "duration_ms": 40017,
+        "segment_ids": [
+          "seg-001-01",
+          "seg-001-02",
+          "seg-001-03"
+        ]
+      }
+    ],
+    "segment_timings": [
+      {
+        "segment_id": "seg-001-01",
+        "slide_id": "slide-001",
+        "target_element_id": "slide-001:el-01",
+        "start_ms": 0,
+        "end_ms": 16339,
+        "slide_start_ms": 0,
+        "slide_end_ms": 16339,
+        "duration_ms": 16339,
+        "word_timings": []
+      },
+      {
+        "segment_id": "seg-001-02",
+        "slide_id": "slide-001",
+        "target_element_id": "slide-001:el-02",
+        "start_ms": 16589,
+        "end_ms": 30852,
+        "slide_start_ms": 16589,
+        "slide_end_ms": 30852,
+        "duration_ms": 14263,
+        "word_timings": []
+      },
+      {
+        "segment_id": "seg-001-03",
+        "slide_id": "slide-001",
+        "target_element_id": "slide-001:el-03",
+        "start_ms": 31102,
+        "end_ms": 40017,
+        "slide_start_ms": 31102,
+        "slide_end_ms": 40017,
+        "duration_ms": 8915,
+        "word_timings": []
+      }
+    ],
+    "sync_events": []
+  }
+}

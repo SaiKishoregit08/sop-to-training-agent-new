@@ -1,0 +1,21 @@
+[
+  ["Do not lower the platform until the landing is clear.", "prohibition"],
+  ["Never extend the boom.", "prohibition"],
+  ["The crane operator must not raise the boom while the spotter is inside the marked zone.", "prohibition"],
+  ["Unless the inspector has cleared the bay, do not move the pallet.", "prohibition"],
+  ["The loader may move the pallet only after the spotter confirms clearance.", "authorization"],
+  ["Do not lift the crate above 20 cm until the guide is in position.", "prohibition"],
+  ["Do not raise the tray except when the tray is empty.", "prohibition"],
+  ["The clamp does not hold the basket.", "unresolved"],
+  ["Operators should not normally move the tray.", "unresolved"],
+  ["Do not specify the full condition until it is known.", "unresolved"],
+  ["The operator may consult the diagram for illustrations.", "reference"],
+  ["The operator must consult the load chart before lifting the crate.", "consultation"],
+  ["Former typesetting credits.", "administration"],
+  ["The dispatcher must record the seal number.", "duty"],
+  ["Guard clearance means the space between the gate and the rail.", "explanation"],
+  ["Do not move the crate unless approved.", "unresolved"],
+  ["Do not lift the tray or move the pallet unless the rail is clear.", "unresolved"],
+  ["The operator or inspector must not lift the crate.", "unresolved"],
+  ["Archive catalogue entry.", "administration"]
+]

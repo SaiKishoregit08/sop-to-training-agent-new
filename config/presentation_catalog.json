@@ -1,0 +1,404 @@
+{
+  "catalog_version": "1.0.0",
+  "avatars": [
+    {
+      "avatar_id": "professional_female",
+      "name": "Professional Female",
+      "description": "Approachable female technical and operational trainer wearing a white lab coat with steady eye contact.",
+      "role": "Primary AI trainer and presenter who guides learners through approved SOP content.",
+      "persona": "Female technical and regulatory educator in her mid-30s",
+      "attire": "White laboratory coat over clean, modest professional attire",
+      "voice_description": "Natural human-sounding female trainer voice with clear pronunciation",
+      "voice_profile": {
+        "voice_type": "Natural human-sounding female trainer voice",
+        "tone": "Professional, friendly, warm, and clear",
+        "pronunciation": "Clear and accurate pronunciation of technical and regulatory terminology",
+        "speaking_speed": "Moderate, steady instructional pace",
+        "pauses": "Natural pauses between explanations, numeric limits, warnings, and scene transitions"
+      },
+      "personality": {
+        "traits": ["Friendly", "Confident", "Professional", "Helpful", "Patient"],
+        "teaching_demeanor": "Clear, supportive, composed, and attentive to procedural compliance"
+      },
+      "facial_expressions": {
+        "default": "Attentive, approachable, and confident",
+        "safety_compliance": "Serious and attentive when explaining safety warnings or mandatory limits"
+      },
+      "body_language": {
+        "posture": "Natural upright presenter posture",
+        "eye_contact": "Steady, natural eye contact with brief glances toward displayed SOP visuals",
+        "constraints": "Avoid exaggerated or robotic movements"
+      },
+      "avatar_enabled": true,
+      "linked_profile_id": "professional_female_trainer",
+      "preview_asset": "/images/avatars/professional_female.png",
+      "preview_available": true,
+      "external_provider_id": null,
+      "external_provider_note": "Configured prompt preference. Actual avatar selection must be matched in the external video platform."
+    },
+    {
+      "avatar_id": "professional_male",
+      "name": "Professional Male",
+      "description": "Confident male technical instructor in professional clinical attire suited for GxP compliance walkthroughs.",
+      "role": "Primary AI trainer and presenter explaining approved SOP requirements clearly.",
+      "persona": "Male technical and regulatory training presenter in his mid-30s",
+      "attire": "White laboratory coat over smart collared shirt",
+      "voice_description": "Natural human-sounding male trainer voice with clear pronunciation",
+      "voice_profile": {
+        "voice_type": "Natural human-sounding male trainer voice",
+        "tone": "Confident, composed, clear, and approachable",
+        "pronunciation": "Clear and accurate pronunciation of technical and regulatory terminology",
+        "speaking_speed": "Moderate, steady instructional pace",
+        "pauses": "Natural pauses between explanations, numeric limits, warnings, and scene transitions"
+      },
+      "personality": {
+        "traits": ["Confident", "Professional", "Calm", "Helpful", "Methodical"],
+        "teaching_demeanor": "Clear, steady, and supportive instructional delivery"
+      },
+      "facial_expressions": {
+        "default": "Composed, attentive, and approachable",
+        "safety_compliance": "Serious and deliberate when explaining critical precautions or limits"
+      },
+      "body_language": {
+        "posture": "Natural upright presenter posture",
+        "eye_contact": "Steady, natural eye contact with brief glances toward displayed SOP visuals",
+        "constraints": "Avoid exaggerated or stiff movements"
+      },
+      "avatar_enabled": true,
+      "linked_profile_id": null,
+      "preview_asset": "/images/avatars/professional_male.png",
+      "preview_available": true,
+      "external_provider_id": null,
+      "external_provider_note": "Configured prompt preference. Actual avatar selection must be matched in the external video platform."
+    },
+    {
+      "avatar_id": "laboratory_trainer",
+      "name": "Laboratory Trainer",
+      "description": "Focused technical specialist in lab coat attire suited for analytical and testing procedures.",
+      "role": "Technical specialist trainer emphasizing documented checks, controls, and safety precautions.",
+      "persona": "Technical specialist presenter in protective lab coat",
+      "attire": "White laboratory coat with protective attire only when supported by the scene content",
+      "voice_description": "Clear, calm specialist trainer voice with accurate technical pronunciation",
+      "voice_profile": {
+        "voice_type": "Clear natural trainer voice with calm technical articulation",
+        "tone": "Calm, precise, helpful, and instructional",
+        "pronunciation": "Accurate pronunciation of technical terms, instruments, and units",
+        "speaking_speed": "Moderate, measured pace",
+        "pauses": "Clear pauses before quantitative requirements and safety instructions"
+      },
+      "personality": {
+        "traits": ["Precise", "Attentive", "Helpful", "Calm", "Thorough"],
+        "teaching_demeanor": "Measured and detail-oriented explanatory approach"
+      },
+      "facial_expressions": {
+        "default": "Focused, calm, and helpful",
+        "safety_compliance": "Firm and attentive when emphasizing warnings and limits"
+      },
+      "body_language": {
+        "posture": "Composed, attentive posture",
+        "eye_contact": "Consistent audience eye contact coordinated with visual callouts",
+        "constraints": "Keep presenter movements controlled and authentic"
+      },
+      "avatar_enabled": true,
+      "linked_profile_id": null,
+      "preview_asset": "/images/avatars/laboratory_trainer.png",
+      "preview_available": true,
+      "external_provider_id": null,
+      "external_provider_note": "Configured prompt preference. Actual avatar selection must be matched in the external video platform."
+    },
+    {
+      "avatar_id": "manufacturing_trainer",
+      "name": "Manufacturing Trainer",
+      "description": "Operations-oriented presenter tailored for production, utility, and operational workflow instruction.",
+      "role": "Operations trainer emphasizing documented sequence, controls, and compliance.",
+      "persona": "Operations trainer in clean operations coat as supported",
+      "attire": "Clean facility coat or neutral operations attire supported by the SOP",
+      "voice_description": "Clear, steady instructional trainer voice suited for operational procedures",
+      "voice_profile": {
+        "voice_type": "Clear natural operations trainer voice",
+        "tone": "Direct, steady, professional, and encouraging",
+        "pronunciation": "Clear articulation of process steps, IDs, and tolerances",
+        "speaking_speed": "Moderate, structured pace",
+        "pauses": "Distinct pauses between procedural steps and verification holds"
+      },
+      "personality": {
+        "traits": ["Structured", "Confident", "Practical", "Clear", "Supportive"],
+        "teaching_demeanor": "Practical, sequence-driven operational trainer demeanor"
+      },
+      "facial_expressions": {
+        "default": "Engaged, confident, and straightforward",
+        "safety_compliance": "Focused and firm when highlighting hold points or hazards"
+      },
+      "body_language": {
+        "posture": "Grounded, upright posture",
+        "eye_contact": "Direct audience eye contact with clear visual referencing",
+        "constraints": "Avoid theatrical or robotic movements"
+      },
+      "avatar_enabled": true,
+      "linked_profile_id": null,
+      "preview_asset": "/images/avatars/manufacturing_trainer.png",
+      "preview_available": true,
+      "external_provider_id": null,
+      "external_provider_note": "Configured prompt preference. Actual avatar selection must be matched in the external video platform."
+    },
+    {
+      "avatar_id": "no_avatar",
+      "name": "No Avatar",
+      "description": "Audio narration and structured SOP text/visuals only, with no on-screen AI presenter.",
+      "role": "Voiceover narrator without an on-screen presenter.",
+      "persona": "No on-screen presenter",
+      "attire": "None",
+      "voice_description": "Clear natural instructional voiceover synchronized with on-screen captions and visuals",
+      "voice_profile": {
+        "voice_type": "Clear natural instructional voiceover",
+        "tone": "Professional, clear, and conversational voiceover",
+        "pronunciation": "Clear technical pronunciation",
+        "speaking_speed": "Moderate instructional pace",
+        "pauses": "Natural pauses synchronized with visual transitions"
+      },
+      "personality": {
+        "traits": ["Clear", "Professional", "Concise"],
+        "teaching_demeanor": "Structured voiceover clarity without on-screen presenter"
+      },
+      "facial_expressions": {},
+      "body_language": {},
+      "avatar_enabled": false,
+      "linked_profile_id": null,
+      "preview_asset": "/images/avatars/no_avatar.png",
+      "preview_available": false,
+      "external_provider_id": null,
+      "external_provider_note": "No on-screen avatar requested; instruct external platform to omit AI presenter and render voiceover + visuals only."
+    }
+  ],
+  "avatar_positions": [
+    { "id": "left", "label": "Left" },
+    { "id": "center", "label": "Center" },
+    { "id": "right", "label": "Right" }
+  ],
+  "avatar_sizes": [
+    { "id": "small", "label": "Small" },
+    { "id": "medium", "label": "Medium" },
+    { "id": "large", "label": "Large" }
+  ],
+  "gesture_styles": [
+    {
+      "id": "minimal",
+      "label": "Minimal",
+      "instruction": "Use restrained posture and subtle, minimal hand movements only for critical emphasis."
+    },
+    {
+      "id": "natural",
+      "label": "Natural",
+      "instruction": "Use natural, measured presenter hand gestures and occasional head nods synchronized with narration."
+    },
+    {
+      "id": "expressive",
+      "label": "Expressive",
+      "instruction": "Use clear, engaging presenter hand gestures and dynamic pointing toward displayed visuals while keeping movements professional."
+    }
+  ],
+  "presenter_tones": [
+    {
+      "id": "formal",
+      "label": "Formal",
+      "instruction": "Maintain a formal, authoritative regulatory compliance tone suitable for strict GxP audits."
+    },
+    {
+      "id": "professional",
+      "label": "Professional",
+      "instruction": "Maintain a clear, confident, and helpful professional trainer tone."
+    },
+    {
+      "id": "friendly",
+      "label": "Friendly",
+      "instruction": "Maintain a warm, friendly, conversational, and encouraging trainer tone."
+    }
+  ],
+  "speaking_speeds": [
+    {
+      "id": "slow",
+      "label": "Slow",
+      "instruction": "Slow, deliberate instructional pace for complex procedures and quantitative tolerances."
+    },
+    {
+      "id": "moderate",
+      "label": "Moderate",
+      "instruction": "Moderate, steady instructional pace."
+    },
+    {
+      "id": "brisk",
+      "label": "Brisk",
+      "instruction": "Brisk, clear conversational pace without sacrificing technical clarity."
+    }
+  ],
+  "pause_styles": [
+    {
+      "id": "standard",
+      "label": "Standard",
+      "instruction": "Natural pauses between explanations, numeric limits, warnings, and scene transitions."
+    },
+    {
+      "id": "deliberate",
+      "label": "Deliberate",
+      "instruction": "Distinct pauses before quantitative limits, critical warnings, and procedural transitions."
+    },
+    {
+      "id": "compact",
+      "label": "Compact",
+      "instruction": "Brief, measured pauses keeping steady instructional momentum."
+    }
+  ],
+  "text_themes": [
+    {
+      "theme_id": "corporate_blue",
+      "theme_name": "Corporate Blue",
+      "description": "Clean light-blue slate canvas with deep navy headings and teal callout accents.",
+      "background_color": "#F2F7FB",
+      "heading_color": "#0F3D5E",
+      "body_text_color": "#1E293B",
+      "highlight_color": "#1B7188",
+      "heading_font": "Arial",
+      "body_font": "Open Sans",
+      "default_heading_size": "large",
+      "default_body_size": "medium"
+    },
+    {
+      "theme_id": "clinical_white",
+      "theme_name": "Clinical White",
+      "description": "High-clarity sterile white backdrop with crisp slate headings and medical emerald accents.",
+      "background_color": "#FFFFFF",
+      "heading_color": "#1B365D",
+      "body_text_color": "#263238",
+      "highlight_color": "#0D9488",
+      "heading_font": "Roboto",
+      "body_font": "Open Sans",
+      "default_heading_size": "large",
+      "default_body_size": "medium"
+    },
+    {
+      "theme_id": "modern_minimal",
+      "theme_name": "Modern Minimal",
+      "description": "Soft neutral light canvas with high-legibility charcoal typography and clean blue highlights.",
+      "background_color": "#F8FAFC",
+      "heading_color": "#111827",
+      "body_text_color": "#334155",
+      "highlight_color": "#2563EB",
+      "heading_font": "Open Sans",
+      "body_font": "Roboto",
+      "default_heading_size": "medium",
+      "default_body_size": "medium"
+    },
+    {
+      "theme_id": "dark_professional",
+      "theme_name": "Dark Professional",
+      "description": "Deep slate studio surface with crisp bright headings and cyan technical highlights.",
+      "background_color": "#0F172A",
+      "heading_color": "#F8FAFC",
+      "body_text_color": "#E2E8F0",
+      "highlight_color": "#38BDF8",
+      "heading_font": "Roboto",
+      "body_font": "Arial",
+      "default_heading_size": "large",
+      "default_body_size": "medium"
+    },
+    {
+      "theme_id": "high_contrast",
+      "theme_name": "High Contrast",
+      "description": "Accessibility-focused pure dark background with vivid white text and amber emphasis.",
+      "background_color": "#000000",
+      "heading_color": "#FFFFFF",
+      "body_text_color": "#F8FAFC",
+      "highlight_color": "#FACC15",
+      "heading_font": "Arial",
+      "body_font": "Arial",
+      "default_heading_size": "large",
+      "default_body_size": "large"
+    }
+  ],
+  "typography": {
+    "font_families": ["Arial", "Roboto", "Open Sans"],
+    "font_sizes": ["small", "medium", "large"],
+    "font_weights": ["regular", "bold"],
+    "alignments": ["left", "center"],
+    "subtitle_styles": [
+      {
+        "id": "standard",
+        "label": "Standard",
+        "description": "Clean bottom-centered caption bar with legible contrast."
+      },
+      {
+        "id": "highlighted",
+        "label": "Highlighted",
+        "description": "High-contrast pill caption bar emphasized with the theme highlight accent."
+      },
+      {
+        "id": "minimal",
+        "label": "Minimal",
+        "description": "Unobtrusive lightweight subtitle overlay keeping visual area clear."
+      }
+    ]
+  },
+  "layouts": {
+    "modes": ["automatic", "manual"],
+    "options": [
+      {
+        "layout_id": "title",
+        "name": "Title",
+        "description": "Focused title card with clean section heading and presenter framing."
+      },
+      {
+        "layout_id": "bullet_points",
+        "name": "Bullet Points",
+        "description": "Structured key bullet points displayed alongside the presenter."
+      },
+      {
+        "layout_id": "table",
+        "name": "Table",
+        "description": "Structured SOP value/parameter table preserving columns and units."
+      },
+      {
+        "layout_id": "step_by_step",
+        "name": "Step-by-Step",
+        "description": "Sequential numbered procedure steps synchronized with narration."
+      },
+      {
+        "layout_id": "highlight",
+        "name": "Highlight",
+        "description": "Prominent callout panel for critical parameters, limits, or safety warnings."
+      },
+      {
+        "layout_id": "info_cards",
+        "name": "Info Cards",
+        "description": "Compact grouped cards for equipment attributes, roles, or component specs."
+      }
+    ]
+  },
+  "defaults": {
+    "avatar": {
+      "avatar_id": "professional_female",
+      "position": "right",
+      "size": "medium",
+      "gesture_style": "natural",
+      "presenter_tone": "professional",
+      "speaking_speed": null,
+      "pauses": null
+    },
+    "text_theme": {
+      "theme_id": "corporate_blue"
+    },
+    "typography": {
+      "heading_font": null,
+      "body_font": null,
+      "font_size": null,
+      "font_weight": "regular",
+      "alignment": "left",
+      "subtitle_style": "highlighted"
+    },
+    "scene_layout": {
+      "mode": "automatic",
+      "default_layout": null,
+      "scene_overrides": {},
+      "scene_avatar_overrides": {}
+    }
+  }
+}

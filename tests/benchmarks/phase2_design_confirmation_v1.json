@@ -1,0 +1,15 @@
+[
+  {
+    "document": "fixture-changeover",
+    "items": [
+      ["The technician shall log the alignment result in the equipment register.", "teach", "Document"],
+      ["Keep the test carriage at 35 °C for 15 minutes.", "teach", "Recognize"],
+      ["The coordinator must retain the inspection report for 2 years.", "teach", "Document"],
+      ["The operator must inspect the retaining pin before starting the changeover.", "teach", "Perform"],
+      ["Do not remove the fixture until the drive is isolated.", "teach", "Avoid"],
+      ["If the clamp shifts, stop the carriage and notify the lead.", "teach", "Respond"],
+      ["An optional illustration catalogue is available for comparison.", "reference", null],
+      ["Former edition typography credits.", "exclude", null]
+    ]
+  }
+]

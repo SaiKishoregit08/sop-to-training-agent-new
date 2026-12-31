@@ -1,0 +1,469 @@
+{
+  "schema_version": "1.0.0",
+  "strategies": [
+    {
+      "strategy_id": "I01",
+      "name": "Click-to-Reveal",
+      "description": "Selecting an object, card, or material tile reveals structured SOP details, specifications, or definitions while keeping mandatory facts visible.",
+      "applicable_content_buckets": [
+        "materials_and_consumables",
+        "frequency_and_schedule",
+        "references_and_definitions"
+      ],
+      "suitable_learning_objectives": [
+        "Identify approved materials, tools, and consumables",
+        "Clarify defined SOP terms, schedules, and supporting references"
+      ],
+      "applicable_criticality": ["K1", "K2", "K3"],
+      "applicable_complexity": ["X1", "X2"],
+      "required_visual_elements": [
+        "Illustrated object cards or equipment gallery",
+        "Clickable callout badges",
+        "Expandable explanation panel with Close control"
+      ],
+      "supported_learner_actions": ["click_object", "close_panel", "replay_scene"],
+      "click_modes": ["click_to_reveal", "click_to_popup", "click_to_highlight", "click_to_close", "click_to_reset"],
+      "expected_visual_responses": [
+        "Highlight selected card",
+        "Display explanation panel with specifications and citation",
+        "Restore gallery overview on close"
+      ],
+      "animation_behaviour": "Fade-in explanation panel (300 ms) with subtle border highlight; fade-out on close.",
+      "feedback_behaviour": "Displays SOP-grounded clarification, applicability scope, and source citation.",
+      "navigation_and_reset_behaviour": "Includes Close button returning to initial gallery state and Reset/Replay scene option.",
+      "vendor_capability_requirements": ["native_hyperlinks", "click_triggered_animations", "linked_detail_slides"],
+      "supported_fallback_implementation": "linked_detail_slide"
+    },
+    {
+      "strategy_id": "I02",
+      "name": "Visual Hotspots",
+      "description": "Selecting distinct components on an illustrated equipment, container, or safety scene reveals targeted inspection rules, hazards, and limits.",
+      "applicable_content_buckets": [
+        "safety_and_precautions",
+        "materials_and_consumables",
+        "procedure_steps"
+      ],
+      "suitable_learning_objectives": [
+        "Locate critical components, safety guards, or inspection points",
+        "Connect physical parts to exact SOP acceptance limits and precautions"
+      ],
+      "applicable_criticality": ["K2", "K3", "K4"],
+      "applicable_complexity": ["X1", "X2", "X3"],
+      "required_visual_elements": [
+        "Conceptual equipment or hazard scene illustration",
+        "Numbered clickable hotspot markers on distinct components",
+        "Anchored detail panel with always-visible safety banner"
+      ],
+      "supported_learner_actions": ["click_hotspot", "switch_hotspot", "close_panel", "replay_scene"],
+      "click_modes": ["click_to_zoom", "click_to_popup", "click_to_highlight", "click_to_close", "click_to_reset"],
+      "expected_visual_responses": [
+        "Accentuate clicked component and dim non-selected hotspots",
+        "Show component-specific SOP instruction and limits",
+        "Return to clean scene overview when closed"
+      ],
+      "animation_behaviour": "Highlight hotspot marker and component outline, zoom-emphasis or fade-in callout card (350 ms).",
+      "feedback_behaviour": "Explains inspection requirement, numerical limit, and hazard control with training-only disclaimer.",
+      "navigation_and_reset_behaviour": "Independent Close button per hotspot returns to neutral scene; explored-hotspot visual badge persists until Replay.",
+      "vendor_capability_requirements": ["ai_generated_illustrations", "click_triggered_animations", "linked_detail_slides"],
+      "supported_fallback_implementation": "linked_detail_slide"
+    },
+    {
+      "strategy_id": "I03",
+      "name": "Guided Conversation",
+      "description": "Selecting predefined learner inquiry topics produces role-grounded SOP explanations from an illustrated trainer, supervisor, or QA character without scored testing.",
+      "applicable_content_buckets": [
+        "responsibilities",
+        "references_and_definitions",
+        "safety_and_precautions"
+      ],
+      "suitable_learning_objectives": [
+        "Clarify role boundaries, accountability, and escalation handoffs",
+        "Explore practical rationale and applicability rules via guided dialogue"
+      ],
+      "applicable_criticality": ["K1", "K2", "K3", "K4"],
+      "applicable_complexity": ["X1", "X2", "X3"],
+      "required_visual_elements": [
+        "Illustrated role/trainer character(s) in workplace setting",
+        "Selectable predefined inquiry topic buttons",
+        "Speech-bubble response panel with SOP evidence"
+      ],
+      "supported_learner_actions": ["select_inquiry_topic", "select_followup_topic", "return_to_topics", "replay_scene"],
+      "click_modes": ["click_to_popup", "click_to_highlight", "click_to_reveal", "click_to_close", "click_to_reset"],
+      "expected_visual_responses": [
+        "Highlight selected topic button and active speaker character",
+        "Reveal character explanation speech bubble and supporting visual cue",
+        "Offer Return to Topics and follow-up topic links"
+      ],
+      "animation_behaviour": "Appear speech bubble and subtle speaker highlight (300 ms); smooth swap between inquiry responses.",
+      "feedback_behaviour": "Delivers SOP-grounded explanation, mandatory warnings, and source citation; explicitly non-evaluative and not a live chatbot.",
+      "navigation_and_reset_behaviour": "Return-to-topics and Reset Conversation buttons restore initial trainer greeting.",
+      "vendor_capability_requirements": ["ai_generated_illustrations", "native_hyperlinks", "linked_detail_slides"],
+      "supported_fallback_implementation": "linked_detail_slide"
+    },
+    {
+      "strategy_id": "I04",
+      "name": "Sequential Animation",
+      "description": "Learner steps forward stage by stage through a mandatory SOP procedure, seeing animated transitions and maintaining strict step order.",
+      "applicable_content_buckets": [
+        "procedure_steps",
+        "frequency_and_schedule"
+      ],
+      "suitable_learning_objectives": [
+        "Execute multi-step procedures in mandatory SOP sequence",
+        "Verify prerequisites before advancing to subsequent execution steps"
+      ],
+      "applicable_criticality": ["K2", "K3", "K4"],
+      "applicable_complexity": ["X2", "X3", "X4"],
+      "required_visual_elements": [
+        "Ordered process rail or multi-stage illustrated scene",
+        "Next Step and Replay Sequence controls",
+        "Animated flow arrows and step-status badges"
+      ],
+      "supported_learner_actions": ["advance_next_step", "inspect_active_step", "replay_sequence"],
+      "click_modes": ["click_to_demonstrate", "click_to_highlight", "click_to_popup", "click_to_close", "click_to_reset"],
+      "expected_visual_responses": [
+        "Advance active highlight strictly from Step N to Step N+1",
+        "Animate directional flow arrows and update component status",
+        "Lock future steps until current prerequisite step is viewed"
+      ],
+      "animation_behaviour": "Click-triggered sequential fade/appear and animated connector arrows (400 ms per transition); accelerated demo clearly distinguished from SOP duration.",
+      "feedback_behaviour": "States step instruction, prerequisites, exact limits, and why order cannot be bypassed.",
+      "navigation_and_reset_behaviour": "Mandatory forward order lock; Replay Sequence resets to Step 1.",
+      "vendor_capability_requirements": ["click_triggered_animations", "motion_paths", "linked_detail_slides"],
+      "supported_fallback_implementation": "step_sequence_slides"
+    },
+    {
+      "strategy_id": "I05",
+      "name": "Interactive Simulation",
+      "description": "Objects change visual states in a training-only guided demonstration as the learner triggers controlled operational actions in valid order.",
+      "applicable_content_buckets": [
+        "procedure_steps",
+        "safety_and_precautions"
+      ],
+      "suitable_learning_objectives": [
+        "Demonstrate state changes across isolation, transfer, or trial-run operations",
+        "Observe safety interlock and containment responses in a simulated environment"
+      ],
+      "applicable_criticality": ["K3", "K4"],
+      "applicable_complexity": ["X3", "X4"],
+      "required_visual_elements": [
+        "Multi-state illustrated process scene (equipment/airlock/LOTO/controls)",
+        "State indicator badges (e.g., Energized -> Isolated -> Verified)",
+        "Action trigger buttons locked to SOP order"
+      ],
+      "supported_learner_actions": ["trigger_state_action", "inspect_state_indicator", "reset_simulation"],
+      "click_modes": ["click_to_demonstrate", "click_to_highlight", "click_to_popup", "click_to_close", "click_to_reset"],
+      "expected_visual_responses": [
+        "Transition objects between defined visual states (e.g., lock applied, seal closed, airlock door interlocked)",
+        "Update status indicator color and instructor observation note",
+        "Block out-of-order transitions with clear SOP guardrail message"
+      ],
+      "animation_behaviour": "Motion-path or Morph-style object state transitions (450 ms) with status indicator color change; accelerated instructional timing.",
+      "feedback_behaviour": "Explains observed physical state change, monitoring criteria, and training-only simulation boundary.",
+      "navigation_and_reset_behaviour": "Strict forward state lock; Reset Simulation returns all objects to initial state.",
+      "vendor_capability_requirements": ["morph_transitions", "motion_paths", "click_triggered_animations", "linked_detail_slides"],
+      "supported_fallback_implementation": "linked_state_slides"
+    },
+    {
+      "strategy_id": "I06",
+      "name": "Scenario Branching",
+      "description": "Selecting an observed operational condition or excursion displays the SOP-mandated response, hold/tag action, and escalation path.",
+      "applicable_content_buckets": [
+        "deviations_and_exceptions",
+        "safety_and_precautions"
+      ],
+      "suitable_learning_objectives": [
+        "Select the correct SOP response when an excursion, defect, or alarm occurs",
+        "Differentiate routine continuation from immediate hold, quarantine, or QA escalation"
+      ],
+      "applicable_criticality": ["K3", "K4"],
+      "applicable_complexity": ["X2", "X3", "X4"],
+      "required_visual_elements": [
+        "Condition/symptom cards or illustrated fault scene",
+        "Branch connector arrows to consequence/response panels",
+        "High-contrast warning and escalation badges"
+      ],
+      "supported_learner_actions": ["select_condition_branch", "compare_alternative_condition", "return_to_conditions", "replay_scene"],
+      "click_modes": ["click_to_branch", "click_to_popup", "click_to_highlight", "click_to_close", "click_to_reset"],
+      "expected_visual_responses": [
+        "Reveal corresponding SOP response, hold tag, and notification target",
+        "Highlight mandatory escalation timeline and critical warning",
+        "Allow switching between conditions or resetting"
+      ],
+      "animation_behaviour": "Branch path highlight and response card fade-in (350 ms).",
+      "feedback_behaviour": "Provides exact conditional logic (If -> Then -> Escalate), timeline SLA, and source citation without scored grading.",
+      "navigation_and_reset_behaviour": "Return-to-Branches link and Replay button restore initial condition selector.",
+      "vendor_capability_requirements": ["native_hyperlinks", "branching_navigation", "linked_detail_slides"],
+      "supported_fallback_implementation": "linked_detail_slide"
+    },
+    {
+      "strategy_id": "I07",
+      "name": "Interactive Checklist",
+      "description": "Selecting pre-work or verification checklist items marks training review progress and displays SOP rationale and acceptance criteria (training-only, never a GMP record).",
+      "applicable_content_buckets": [
+        "procedure_steps",
+        "safety_and_precautions",
+        "acceptance_criteria"
+      ],
+      "suitable_learning_objectives": [
+        "Confirm all readiness and verification checks before execution",
+        "Recognize why each pre-check item prevents downstream nonconformance"
+      ],
+      "applicable_criticality": ["K2", "K3", "K4"],
+      "applicable_complexity": ["X1", "X2", "X3"],
+      "required_visual_elements": [
+        "Interactive visual verification board with toggleable check icons",
+        "Side explanation panel showing verification method and rejection trigger",
+        "Explicit Training-Only Simulation badge"
+      ],
+      "supported_learner_actions": ["toggle_check_item", "view_verification_detail", "reset_checklist"],
+      "click_modes": ["click_to_check", "click_to_highlight", "click_to_popup", "click_to_close", "click_to_reset"],
+      "expected_visual_responses": [
+        "Highlight selected checklist card and animate checkmark from unchecked (☐) to checked (☑)",
+        "Highlight corresponding component or zone in the instructional illustration",
+        "Update training progress indicator (e.g., 1 of N reviewed) and display SOP verification standard"
+      ],
+      "animation_behaviour": "Card emphasis highlight, checkmark Wipe/Appear transition from unchecked to checked (250 ms), paired illustration region glow, and detail card fade-in.",
+      "feedback_behaviour": "Explains verification criteria, paired visual check, failure consequence, and explicit training-only notice (not an operational GMP sign-off).",
+      "navigation_and_reset_behaviour": "Replay/Reset button restores all checklist items to unchecked, resets progress to 0 of N, and clears active highlights.",
+      "vendor_capability_requirements": ["click_triggered_animations", "linked_detail_slides", "progress_indicator"],
+      "supported_fallback_implementation": "linked_detail_slide"
+    },
+    {
+      "strategy_id": "I08",
+      "name": "Parameter Exploration",
+      "description": "Selecting illustrated gauges, meters, or parameter bands reveals exact numerical limits, comparators, tolerances, monitoring instruments, and excursion actions.",
+      "applicable_content_buckets": [
+        "parameters_and_limits",
+        "acceptance_criteria"
+      ],
+      "suitable_learning_objectives": [
+        "Interpret quantitative operating limits, tolerances, and grace windows",
+        "Link each monitored parameter to its instrument and out-of-spec action"
+      ],
+      "applicable_criticality": ["K2", "K3", "K4"],
+      "applicable_complexity": ["X2", "X3", "X4"],
+      "required_visual_elements": [
+        "Illustrated gauges, thermometers, pressure/torque dials, or range bars",
+        "Highlighted in-spec vs out-of-spec zone markers",
+        "Parameter inspection detail panel"
+      ],
+      "supported_learner_actions": ["select_gauge_or_band", "inspect_tolerance_threshold", "close_panel", "replay_scene"],
+      "click_modes": ["click_to_reveal", "click_to_zoom", "click_to_popup", "click_to_highlight", "click_to_close", "click_to_reset"],
+      "expected_visual_responses": [
+        "Animate gauge needle/bar indicator to target operating zone",
+        "Display exact verbatim limit, comparator, monitoring tool, and excursion rule",
+        "Return to multi-gauge dashboard on close"
+      ],
+      "animation_behaviour": "Gauge indicator highlight and zone bar reveal (350 ms); preserves exact SOP numbers and operators.",
+      "feedback_behaviour": "Explains nominal band, boundary comparator, and required escalation if exceeded.",
+      "navigation_and_reset_behaviour": "Close/Return to Dashboard and Reset View controls.",
+      "vendor_capability_requirements": ["ai_generated_illustrations", "click_triggered_animations", "linked_detail_slides"],
+      "supported_fallback_implementation": "linked_detail_slide"
+    },
+    {
+      "strategy_id": "I09",
+      "name": "Visual Comparison",
+      "description": "Selecting condition states side by side contrasts permitted vs prohibited actions, pass vs fail criteria, or normal vs abnormal equipment/material states.",
+      "applicable_content_buckets": [
+        "safety_and_precautions",
+        "acceptance_criteria"
+      ],
+      "suitable_learning_objectives": [
+        "Distinguish compliant vs prohibited practices or acceptable vs defective conditions",
+        "Apply pass/fail boundaries without ambiguity"
+      ],
+      "applicable_criticality": ["K2", "K3", "K4"],
+      "applicable_complexity": ["X1", "X2", "X3"],
+      "required_visual_elements": [
+        "Split comparison panels (Permitted / In-Spec vs Prohibited / Out-of-Spec)",
+        "Selectable condition toggles or contrast cards",
+        "Clear amber/red warning markers on prohibited side"
+      ],
+      "supported_learner_actions": ["select_comparison_side", "toggle_condition_state", "reset_comparison"],
+      "click_modes": ["click_to_highlight", "click_to_branch", "click_to_reveal", "click_to_close", "click_to_reset"],
+      "expected_visual_responses": [
+        "Emphasize selected side while keeping prohibited warning visible",
+        "Reveal SOP rule, consequence, and required action",
+        "Reset comparison to neutral split view"
+      ],
+      "animation_behaviour": "Side-panel highlight and contrast callout fade-in (300 ms).",
+      "feedback_behaviour": "Explains why one condition passes/is permitted and why the contrasting condition is prohibited or rejected.",
+      "navigation_and_reset_behaviour": "Reset Comparison control restores balanced view.",
+      "vendor_capability_requirements": ["click_triggered_animations", "linked_detail_slides"],
+      "supported_fallback_implementation": "linked_detail_slide"
+    },
+    {
+      "strategy_id": "I10",
+      "name": "Interactive Document",
+      "description": "Selecting fields on an illustrated controlled form, logbook, or status tag reveals contemporaneous recording, sign-off, and retention rules (training simulation only).",
+      "applicable_content_buckets": [
+        "records_and_logs"
+      ],
+      "suitable_learning_objectives": [
+        "Identify mandatory fields, ink/entry rules, and dual-verification sign-offs",
+        "Understand review SLAs and record retention requirements"
+      ],
+      "applicable_criticality": ["K2", "K3", "K4"],
+      "applicable_complexity": ["X1", "X2", "X3"],
+      "required_visual_elements": [
+        "Conceptual illustrated form/logbook preview (no fabricated GMP form data)",
+        "Clickable field-zone highlights (Entry, Sign-off, Review SLA, Retention)",
+        "Training-Only Illustration badge"
+      ],
+      "supported_learner_actions": ["click_form_zone", "close_field_note", "replay_scene"],
+      "click_modes": ["click_to_reveal", "click_to_popup", "click_to_highlight", "click_to_close", "click_to_reset"],
+      "expected_visual_responses": [
+        "Highlight selected form region",
+        "Display exact recording timing, responsible role, and retention period",
+        "Return to full illustrated document view on close"
+      ],
+      "animation_behaviour": "Field highlight box and callout panel fade-in (300 ms).",
+      "feedback_behaviour": "Clarifies documentation standard and explicitly notes simulation does not generate an electronic signature or GMP record.",
+      "navigation_and_reset_behaviour": "Close field overlay and Reset Document View controls.",
+      "vendor_capability_requirements": ["ai_generated_illustrations", "click_triggered_animations", "linked_detail_slides"],
+      "supported_fallback_implementation": "linked_detail_slide"
+    }
+  ],
+  "content_bucket_mappings": {
+    "responsibilities": {
+      "visual_strategy": "Illustrated personnel",
+      "preferred_strategies": ["I03"],
+      "secondary_strategies": ["I01"],
+      "allow_static_when_simple": false
+    },
+    "procedure_steps": {
+      "visual_strategy": "Sequential visual scenes",
+      "preferred_strategies": ["I04", "I05"],
+      "secondary_strategies": ["I02", "I07"],
+      "allow_static_when_simple": false
+    },
+    "safety_and_precautions": {
+      "visual_strategy": "Hazard illustrations",
+      "preferred_strategies": ["I02", "I06", "I09"],
+      "secondary_strategies": ["I05"],
+      "allow_static_when_simple": false
+    },
+    "materials_and_consumables": {
+      "visual_strategy": "Equipment gallery",
+      "preferred_strategies": ["I01", "I02"],
+      "secondary_strategies": ["I08"],
+      "allow_static_when_simple": true
+    },
+    "parameters_and_limits": {
+      "visual_strategy": "Gauges and measurement scales",
+      "preferred_strategies": ["I08"],
+      "secondary_strategies": ["I09", "I02"],
+      "allow_static_when_simple": false
+    },
+    "records_and_logs": {
+      "visual_strategy": "Illustrated documents",
+      "preferred_strategies": ["I10"],
+      "secondary_strategies": ["I01"],
+      "allow_static_when_simple": false
+    },
+    "deviations_and_exceptions": {
+      "visual_strategy": "Scenario illustrations",
+      "preferred_strategies": ["I06"],
+      "secondary_strategies": ["I09", "I03"],
+      "allow_static_when_simple": false
+    },
+    "frequency_and_schedule": {
+      "visual_strategy": "Calendar and timeline",
+      "preferred_strategies": ["I01", "I04"],
+      "secondary_strategies": ["I08"],
+      "allow_static_when_simple": true
+    },
+    "acceptance_criteria": {
+      "visual_strategy": "Comparison dashboard",
+      "preferred_strategies": ["I08", "I09"],
+      "secondary_strategies": ["I07"],
+      "allow_static_when_simple": false
+    },
+    "references_and_definitions": {
+      "visual_strategy": "Visual glossary",
+      "preferred_strategies": ["I01", "I03"],
+      "secondary_strategies": [],
+      "allow_static_when_simple": true
+    }
+  },
+  "vendor_profiles": {
+    "microsoft_powerpoint_copilot": {
+      "vendor_id": "microsoft_powerpoint_copilot",
+      "display_name": "Microsoft PowerPoint Copilot",
+      "capabilities": {
+        "ai_generated_illustrations": "supported",
+        "native_hyperlinks": "supported",
+        "click_triggered_animations": "supported",
+        "motion_paths": "supported",
+        "morph_transitions": "supported",
+        "slide_zoom": "supported",
+        "interactive_overlays": "unverified",
+        "linked_detail_slides": "supported",
+        "branching_navigation": "supported",
+        "progress_indicator": "unverified",
+        "editable_pptx_export": "supported"
+      },
+      "preferred_fallback": "linked_detail_slide",
+      "notes": "Copilot can generate slides, conceptual illustrations, native hyperlinks, Morph transitions, and click-triggered animations; arbitrary-order multi-trigger overlays and live dynamic progress counters without VBA macros are marked unverified and paired with linked visual-state detail slides or sequential milestone bars with explicit Return links."
+    },
+    "copilot_create_interactive_slide": {
+      "vendor_id": "copilot_create_interactive_slide",
+      "display_name": "Microsoft PowerPoint Copilot (@Create Interactive Slide Skill)",
+      "capabilities": {
+        "copilot_create_interactive_slide_skill": "unverified",
+        "ai_generated_illustrations": "supported",
+        "click_to_highlight_dynamic_details": "unverified",
+        "hover_tooltips": "unverified",
+        "deck_wide_context_retrieval": "unverified",
+        "html_interactive_rendering": "unverified",
+        "native_hyperlinks": "supported",
+        "click_triggered_animations": "supported",
+        "morph_transitions": "supported",
+        "linked_detail_slides": "supported",
+        "branching_navigation": "supported",
+        "editable_pptx_export": "supported"
+      },
+      "preferred_fallback": "linked_detail_slide",
+      "notes": "Targets Copilot's @Create Interactive Slide skill with natural-language interactive visual scenes, click-to-highlight objects, dynamic details panel, and deck-wide context lookup. Because skill availability, HTML rendering, hover tooltips, and dynamic overlays depend on the target Copilot runtime, those capabilities are marked UNVERIFIED and paired with native On-Click animations or linked visual-state fallback slides with working Return links."
+    },
+    "gamma_ppt_api": {
+      "vendor_id": "gamma_ppt_api",
+      "display_name": "External Gamma / Deck API",
+      "capabilities": {
+        "ai_generated_illustrations": "supported",
+        "native_hyperlinks": "unverified",
+        "click_triggered_animations": "unsupported",
+        "motion_paths": "unsupported",
+        "morph_transitions": "unsupported",
+        "slide_zoom": "unsupported",
+        "interactive_overlays": "unsupported",
+        "linked_detail_slides": "unverified",
+        "branching_navigation": "unsupported",
+        "progress_indicator": "unsupported",
+        "editable_pptx_export": "supported"
+      },
+      "preferred_fallback": "static_visual_storyboard",
+      "notes": "Web deck APIs typically flatten slides without native PowerPoint click-triggers or motion paths; fallback renders visual scenes, callout cards, and explicit step/condition diagrams honestly without decorative non-working controls."
+    },
+    "python_pptx_direct": {
+      "vendor_id": "python_pptx_direct",
+      "display_name": "Direct Local PPTX Builder",
+      "capabilities": {
+        "ai_generated_illustrations": "unsupported",
+        "native_hyperlinks": "supported",
+        "click_triggered_animations": "unverified",
+        "motion_paths": "unsupported",
+        "morph_transitions": "unsupported",
+        "slide_zoom": "unsupported",
+        "interactive_overlays": "unsupported",
+        "linked_detail_slides": "supported",
+        "branching_navigation": "supported",
+        "progress_indicator": "unverified",
+        "editable_pptx_export": "supported"
+      },
+      "preferred_fallback": "linked_detail_slide",
+      "notes": "Local python-pptx supports native slide hyperlinks and linked detail/state slides cleanly; advanced desktop animations require the optional Windows PowerPoint COM step."
+    }
+  }
+}

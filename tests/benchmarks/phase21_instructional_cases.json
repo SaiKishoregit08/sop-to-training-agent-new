@@ -1,0 +1,72 @@
+{
+  "version": "1.0",
+  "variants": [
+    {"site": "North", "width": 18, "temperature": 32, "minutes": 12},
+    {"site": "East", "width": 24, "temperature": 35, "minutes": 15},
+    {"site": "South", "width": 21, "temperature": 38, "minutes": 19},
+    {"site": "West", "width": 27, "temperature": 41, "minutes": 22},
+    {"site": "Central", "width": 30, "temperature": 44, "minutes": 25}
+  ],
+  "families": [
+    {"id": "track", "items": [
+      ["A clear track means the marked route is empty.", "teach", "Understand"],
+      ["The attendant must verify a clear track before moving the carriage.", "teach", "Perform"],
+      ["Do not lift the carriage above {width} cm while the track is occupied.", "teach", "Avoid"],
+      ["If the warning lamp fails, stop the carriage and notify the shift lead.", "teach", "Respond"],
+      ["Record the movement time in the inspection register.", "teach", "Document"],
+      ["The attendant must consult the route chart before starting movement.", "teach", "Perform"],
+      ["An optional illustration atlas is available for comparison.", "reference", null],
+      ["Former cover credits.", "exclude", null]
+    ]},
+    {"id": "alignment", "items": [
+      ["This standard operating procedure outlines optical inspection of marked panels.", "teach", "Recognize"],
+      ["Before aligning the frame, inspect the guide surface.", "teach", "Perform"],
+      ["The technician shall verify clearance of at least {width} mm.", "teach", "Recognize"],
+      ["Retain the frame below {temperature} °C for {minutes} minutes.", "teach", "Recognize"],
+      ["Keep the fixture engaged unless the designated inspector authorizes release.", "teach", "Distinguish"],
+      ["The inspector shall log the measured clearance.", "teach", "Document"],
+      ["An optional photo gallery is available for comparison.", "reference", null],
+      ["Edition cover typography.", "exclude", null]
+    ]},
+    {"id": "intake", "items": [
+      ["Open the intake shutter.", "review", null],
+      ["Do not open the intake shutter.", "review", null],
+      ["The supervisor shall inspect the release seal.", "teach", "Perform"],
+      ["Check the clear opening against the {width} mm minimum.", "teach", "Recognize"],
+      ["The dispatcher shall record the release time.", "teach", "Document"],
+      ["Use the alternate bracket only if the main bracket is unavailable.", "teach", "Perform"],
+      ["If the load shifts, stop the transfer and notify the supervisor.", "teach", "Respond"],
+      ["The optional sizing gallery illustrates examples.", "reference", null]
+    ]},
+    {"id": "transfer", "items": [
+      ["This procedure describes visual examination of the transfer cart.", "teach", "Recognize"],
+      ["The operator must inspect the retaining pin before starting transfer.", "teach", "Perform"],
+      ["Do not remove the fixture until the drive is isolated.", "teach", "Avoid"],
+      ["The thermocouple reading must stay below {temperature} °C.", "teach", "Recognize"],
+      ["The coordinator must retain the inspection report for {minutes} days.", "teach", "Document"],
+      ["If the clamp shifts, stop the cart and notify the lead.", "teach", "Respond"],
+      ["An optional catalogue is available for reference.", "reference", null],
+      ["Earlier typesetting credits.", "exclude", null]
+    ]},
+    {"id": "panel", "items": [
+      ["A staged panel means a panel waiting in the inspection rack.", "teach", "Understand"],
+      ["The attendant shall inspect every staged panel before releasing the rack.", "teach", "Perform"],
+      ["The supervisor must consult the handling chart before approving release.", "teach", "Perform"],
+      ["Keep the clearance between {width} mm and 50 mm.", "teach", "Recognize"],
+      ["Do not load the rack unless the receiving area is clear.", "teach", "Distinguish"],
+      ["Record the rack identifier on the release form.", "teach", "Document"],
+      ["An optional colour guide is available for comparison.", "reference", null],
+      ["Former layout designer credits.", "exclude", null]
+    ]},
+    {"id": "bench", "items": [
+      ["This standard operating procedure outlines inspection of the bench fixture.", "teach", "Recognize"],
+      ["Isolate the drive before inspecting the fixture.", "teach", "Perform"],
+      ["Never remove the guard while the bench is energized.", "teach", "Avoid"],
+      ["Hold the test piece at {temperature} °C for {minutes} minutes.", "teach", "Recognize"],
+      ["If the gauge fails, stop the test and notify the assigned inspector.", "teach", "Respond"],
+      ["The technician must enter the reading in the test register.", "teach", "Document"],
+      ["Optional reference drawings illustrate the frame.", "reference", null],
+      ["Earlier publication mark.", "exclude", null]
+    ]}
+  ]
+}

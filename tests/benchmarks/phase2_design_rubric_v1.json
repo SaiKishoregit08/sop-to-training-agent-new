@@ -1,0 +1,21 @@
+{
+  "version": "1.0",
+  "release_metrics": {
+    "labeled_handoff_delivery": 0.95,
+    "protected_retention": 1.0,
+    "numeric_exact_preservation": 1.0,
+    "critical_unsupported_claims_max": 0,
+    "unsupported_operation_reordering_max": 0,
+    "structured_first_pass": 0.95,
+    "repairable_fault_recovery": 0.95,
+    "harmful_unrelated_changes_max": 0,
+    "traceability": 1.0,
+    "contradictory_teaching_max": 0
+  },
+  "independent_quality": {
+    "objective_expected_verb_match": 0.90,
+    "verified_cohesion_and_sequence": 1.0,
+    "unsupported_content_max": 0,
+    "clarity_and_compression": "Report verified changes and source word counts. Human review required for demonstrated learner clarity."
+  }
+}

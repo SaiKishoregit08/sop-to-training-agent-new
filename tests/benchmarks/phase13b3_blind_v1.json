@@ -1,0 +1,28 @@
+[
+  {
+    "document": "dock-ramp",
+    "items": [
+      ["Before raising the ramp, inspect the retaining chain.", "teach"],
+      ["The attendant must consult the tide board before opening the gate.", "teach"],
+      ["Attendants may consult the harbour atlas for illustrations.", "reference"],
+      ["Illustration copyright credits.", "exclude"],
+      ["Do not lower the ramp unless the berth is clear.", "teach"],
+      ["While raising the ramp, monitor the clearance indicator.", "teach"],
+      ["If the indicator fails, stop the ramp and notify the dock lead.", "teach"],
+      ["Record the final ramp position in the movement register.", "teach"]
+    ]
+  },
+  {
+    "document": "kiln-cart",
+    "items": [
+      ["The shift lead must sign the transfer log before releasing the cart.", "teach"],
+      ["Facsimile signature on the edition history page.", "exclude"],
+      ["Readers may consult the wheel catalogue for illustrations.", "reference"],
+      ["Open the intake flap.", "review"],
+      ["Do not open the intake flap.", "review"],
+      ["If the cart tilts, secure the load before resuming movement.", "teach"],
+      ["The support ledger contains examples from prior editions.", "reference"],
+      ["Former typesetting credit.", "exclude"]
+    ]
+  }
+]

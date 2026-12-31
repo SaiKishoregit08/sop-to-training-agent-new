@@ -1,0 +1,20 @@
+{
+  "version": "1.0",
+  "cases": [
+    {"name":"pdf-static","input":"pdf","outputs":["static"],"invoked":["source","selection","instruction","presentation","static"],"status":"verified"},
+    {"name":"pdf-interactive","input":"pdf","outputs":["interactive"],"invoked":["source","selection","instruction","presentation","interactive"],"status":"verified"},
+    {"name":"json-static","input":"json","outputs":["static"],"invoked":["source","selection","instruction","presentation","static"],"status":"verified"},
+    {"name":"verified-handoff","input":"instruction","outputs":["interactive"],"invoked":["source","presentation","interactive"],"status":"verified"},
+    {"name":"verified-presentation","input":"presentation","outputs":["static"],"invoked":["source","static"],"status":"verified"},
+    {"name":"assessment-only","input":"json","outputs":["assessment"],"invoked":["source","assessment"],"status":"verified"},
+    {"name":"uploaded-pptx","input":"pptx","outputs":["narration"],"invoked":["narration"],"status":"verified"},
+    {"name":"shared-multiple","input":"json","outputs":["static","interactive","assessment","narration"],"invoked":["source","selection","instruction","presentation","static","interactive","assessment","narration"],"status":"verified"},
+    {"name":"explicit-draft","input":"draft","outputs":["static"],"invoked":["source","selection","instruction","presentation","static"],"status":"verified"},
+    {"name":"source-conflict","input":"conflict","outputs":["static"],"invoked":["source"],"status":"blocked"},
+    {"name":"draft-denied","input":"draft-denied","outputs":["static"],"invoked":["source"],"status":"blocked"}
+  ],
+  "holdout":[
+    {"name":"interactive-and-deck-voice","input":"json-pptx","outputs":["interactive","narration"],"invoked":["source","selection","instruction","presentation","interactive","narration"],"status":"verified"},
+    {"name":"valid-static-broken-voice","input":"json-bad-pptx","outputs":["static","narration"],"invoked":["source","selection","instruction","presentation","static","narration"],"status":"partial"}
+  ]
+}

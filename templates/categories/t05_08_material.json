@@ -1,0 +1,268 @@
+{
+  "schema_version": "1.2.0",
+  "document_metadata": {
+    "sop_id": "SOP-MFG-T0508-TEMPLATE",
+    "title": "Raw Material and In-Process Product Handling and Transfer (Template)",
+    "version": "1.0",
+    "effective_date": "2026-01-01",
+    "department": "Warehouse & Manufacturing Operations",
+    "total_pages": 14,
+    "source_filename": "SOP-MFG-T0508-TEMPLATE.pdf",
+    "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "extraction_provenance": {
+    "parser": "docling",
+    "extracted_at": null,
+    "extractor_version": "1.2.0",
+    "model_id": null
+  },
+  "classification": {
+    "category_code": "C05",
+    "structure_code": "T05",
+    "category_name": "Manufacturing and Laboratory",
+    "subcategory_code": "T05-08",
+    "subcategory_name": "Material and Product Handling",
+    "training_rigor": "TR3",
+    "matched_topics": [
+      "Raw Material Handling",
+      "Material Transfer",
+      "Product Handling"
+    ],
+    "confidence": 1.0,
+    "rationale": "Template skeleton for C05/T05-08 Material and Product Handling SOPs."
+  },
+  "review_status": {
+    "approval_status": "APPROVED",
+    "approved_by": [
+      "Quality Assurance Manager (Placeholder)"
+    ],
+    "approval_date": "2026-01-01",
+    "is_training_eligible": true,
+    "watermark_required": false,
+    "blocking_reasons": []
+  },
+  "modules": [
+    {
+      "module_id": "M01",
+      "module_key": "equipment",
+      "module_title": "Equipment, Tools & Materials",
+      "requirements": [
+        {
+          "req_id": "M01-REQ-001",
+          "group_label": "Transfer & Handling Hardware",
+          "statement": "Use dedicated stainless steel 316L transfer containers, tamper-evident seals, and calibrated floor/bench scales designated for the material grade.",
+          "verbatim_limits": [
+            "316L stainless steel"
+          ],
+          "exceptions": [],
+          "source": {
+            "section": "Section 4.1",
+            "page": 3,
+            "page_end": 3
+          },
+          "presentation": "table",
+          "visual_asset_ids": [],
+          "eligibility": {
+            "include_in_ppt": true,
+            "reason": null
+          }
+        }
+      ]
+    },
+    {
+      "module_id": "M02",
+      "module_key": "safety",
+      "module_title": "Safety, PPE & Hazards",
+      "requirements": [
+        {
+          "req_id": "M02-REQ-001",
+          "group_label": "Containment & Operator PPE",
+          "statement": "Wear cleanroom coveralls, double nitrile gloves, safety goggles, and respiratory protection specified by the material SDS prior to handling or staging primary containers.",
+          "verbatim_limits": [],
+          "exceptions": [
+            "Potent APIs (OEB 4/5) require closed isolator containment."
+          ],
+          "source": {
+            "section": "Section 5.2",
+            "page": 5,
+            "page_end": 5
+          },
+          "presentation": "warning_callout",
+          "visual_asset_ids": [],
+          "eligibility": {
+            "include_in_ppt": true,
+            "reason": null
+          }
+        }
+      ]
+    },
+    {
+      "module_id": "M03",
+      "module_key": "pre_checks",
+      "module_title": "Pre-Execution Checks & Readiness",
+      "requirements": [
+        {
+          "req_id": "M03-REQ-001",
+          "group_label": "Release Label & Container Integrity",
+          "statement": "Confirm green 'RELEASED' QA status label, intact tamper-evident seal, valid retest/expiry date, and completed line clearance prior to transfer.",
+          "verbatim_limits": [],
+          "exceptions": [
+            "Materials under 'QUARANTINE' or 'REJECTED' status must never enter production staging."
+          ],
+          "source": {
+            "section": "Section 6.1",
+            "page": 6,
+            "page_end": 6
+          },
+          "presentation": "checklist",
+          "visual_asset_ids": [],
+          "eligibility": {
+            "include_in_ppt": true,
+            "reason": null
+          }
+        }
+      ]
+    },
+    {
+      "module_id": "M04",
+      "module_key": "practical_sequence",
+      "module_title": "Practical Execution Sequence",
+      "requirements": [
+        {
+          "req_id": "M04-REQ-001",
+          "group_label": "Airlock Material Transfer",
+          "statement": "Sanitize exterior container surfaces with approved 70% IPA wipe-down, place onto clean transfer pallet inside Material Airlock, and move to receiving suite after interlock clearance.",
+          "verbatim_limits": [
+            "70% IPA wipe-down"
+          ],
+          "exceptions": [],
+          "source": {
+            "section": "Section 7.3",
+            "page": 8,
+            "page_end": 8
+          },
+          "presentation": "step_sequence",
+          "visual_asset_ids": [
+            "VIS-001"
+          ],
+          "eligibility": {
+            "include_in_ppt": true,
+            "reason": null
+          }
+        }
+      ]
+    },
+    {
+      "module_id": "M05",
+      "module_key": "parameters",
+      "module_title": "Critical Parameters & Limits",
+      "requirements": [
+        {
+          "req_id": "M05-REQ-001",
+          "group_label": "Environmental & Hold-Time Limits",
+          "statement": "Maintain cold-chain product containers between 2°C and 8°C and complete ambient airlock transfer within 30 minutes of cold-storage removal.",
+          "verbatim_limits": [
+            "2°C to 8°C",
+            "within 30 minutes"
+          ],
+          "exceptions": [],
+          "source": {
+            "section": "Section 8.2",
+            "page": 10,
+            "page_end": 10
+          },
+          "presentation": "timeline_sla",
+          "visual_asset_ids": [],
+          "eligibility": {
+            "include_in_ppt": true,
+            "reason": null
+          }
+        }
+      ]
+    },
+    {
+      "module_id": "M06",
+      "module_key": "controls",
+      "module_title": "In-Process Controls & Deviation Handling",
+      "requirements": [
+        {
+          "req_id": "M06-REQ-001",
+          "group_label": "Damaged Container or Excursion Response",
+          "statement": "If a container seal is broken, leaking, or exceeds the 30-minute transfer window, halt transfer, segregate into Quarantine Area, and initiate a Deviation Report.",
+          "verbatim_limits": [
+            "30-minute transfer window"
+          ],
+          "exceptions": [],
+          "source": {
+            "section": "Section 9.1",
+            "page": 11,
+            "page_end": 11
+          },
+          "presentation": "decision_flowchart",
+          "visual_asset_ids": [],
+          "eligibility": {
+            "include_in_ppt": true,
+            "reason": null
+          }
+        }
+      ]
+    },
+    {
+      "module_id": "M07",
+      "module_key": "records",
+      "module_title": "Documentation & Records",
+      "requirements": [
+        {
+          "req_id": "M07-REQ-001",
+          "group_label": "Chain of Custody & Reconciliation",
+          "statement": "Log material lot number, gross/net weight, transfer timestamps, and dual-operator signatures in the Material Transfer Log.",
+          "verbatim_limits": [],
+          "exceptions": [],
+          "source": {
+            "section": "Section 10.1",
+            "page": 12,
+            "page_end": 12
+          },
+          "presentation": "checklist",
+          "visual_asset_ids": [],
+          "eligibility": {
+            "include_in_ppt": true,
+            "reason": null
+          }
+        }
+      ]
+    }
+  ],
+  "annexures": [
+    {
+      "annexure_id": "FORM-MFG-204",
+      "title": "Material & Product Transfer Chain-of-Custody Log",
+      "annexure_type": "logbook_template",
+      "purpose": "Blank transfer log used by warehouse and production operators to record lot reconciliation and timestamps.",
+      "source": {
+        "section": "Annexure 1",
+        "page": 13,
+        "page_end": 14
+      },
+      "related_module_ids": [
+        "M03",
+        "M04",
+        "M07"
+      ]
+    }
+  ],
+  "visual_asset_manifest": [
+    {
+      "asset_id": "VIS-001",
+      "asset_type": "flowchart",
+      "caption": "Material Airlock Sanitization and Unidirectional Transfer Flow",
+      "source": {
+        "section": "Section 7.3",
+        "page": 8,
+        "page_end": 8
+      },
+      "file_ref": null
+    }
+  ],
+  "warnings": []
+}

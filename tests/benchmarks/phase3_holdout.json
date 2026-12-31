@@ -1,0 +1,12 @@
+[
+  {"document":"fixture-return","items":[
+    ["A cleared stand means a stand with the retention pin fully engaged.","teach","Understand"],
+    ["The technician must verify a cleared stand before returning the fixture.","teach","Perform"],
+    ["Do not lift the fixture above 14 cm until the spotter confirms clearance.","teach","Avoid"],
+    ["If the pin shifts, stop the return and notify the shift supervisor.","teach","Respond"],
+    ["The supervisor must consult the return chart before releasing the stand.","teach","Perform"],
+    ["Record the fixture identifier on the return sheet.","teach","Document"],
+    ["An optional illustration atlas is available for comparison.","reference",null],
+    ["Previous edition cover credit.","exclude",null]
+  ]}
+]

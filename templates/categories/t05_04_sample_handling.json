@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.2.0",
+  "document_metadata": {
+    "sop_id": "TEMPLATE-T05-04",
+    "title": "Sample Collection and Handling Category Template",
+    "version": "1.0",
+    "effective_date": null,
+    "department": "Manufacturing and Laboratory",
+    "total_pages": 1,
+    "source_filename": "t05_04_sample_handling.json",
+    "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "extraction_provenance": {
+    "parser": "template",
+    "extracted_at": null,
+    "extractor_version": "1.2.0",
+    "model_id": null
+  },
+  "classification": {
+    "category_code": "C05",
+    "structure_code": "T05",
+    "category_name": "Manufacturing and Laboratory",
+    "subcategory_code": "T05-04",
+    "subcategory_name": "Sample Collection and Handling",
+    "training_rigor": null,
+    "matched_topics": [],
+    "confidence": 1.0,
+    "rationale": "Validated template skeleton for T05-04 Sample Collection and Handling."
+  },
+  "review_status": {
+    "approval_status": "UNKNOWN",
+    "approved_by": [],
+    "approval_date": null,
+    "is_training_eligible": false,
+    "watermark_required": true,
+    "blocking_reasons": [
+      "Static category template; not an approved SOP."
+    ]
+  },
+  "modules": [
+    {
+      "module_id": "M01",
+      "module_key": "equipment",
+      "module_title": "Sampling Tools, Containers & Materials",
+      "requirements": []
+    },
+    {
+      "module_id": "M02",
+      "module_key": "safety",
+      "module_title": "Sampling Safety & PPE",
+      "requirements": []
+    },
+    {
+      "module_id": "M03",
+      "module_key": "pre_checks",
+      "module_title": "Pre-Collection Readiness & Identification",
+      "requirements": []
+    },
+    {
+      "module_id": "M04",
+      "module_key": "practical_sequence",
+      "module_title": "Collection, Preparation & Transport Sequence",
+      "requirements": []
+    },
+    {
+      "module_id": "M05",
+      "module_key": "parameters",
+      "module_title": "Sampling Parameters & Conditions",
+      "requirements": []
+    },
+    {
+      "module_id": "M06",
+      "module_key": "controls",
+      "module_title": "Sample Integrity & Deviation Controls",
+      "requirements": []
+    },
+    {
+      "module_id": "M07",
+      "module_key": "records",
+      "module_title": "Chain-of-Custody & Sample Records",
+      "requirements": []
+    }
+  ],
+  "annexures": [],
+  "visual_asset_manifest": [],
+  "warnings": []
+}

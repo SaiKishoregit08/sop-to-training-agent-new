@@ -1,0 +1,28 @@
+[
+  {
+    "document": "inspection-platform",
+    "items": [
+      ["A clear bay means the marked floor area is empty.", "teach", "Understand"],
+      ["The attendant must verify a clear bay before moving the platform.", "teach", "Perform"],
+      ["Do not lift the platform above 20 cm while the bay is occupied.", "teach", "Avoid"],
+      ["If the indicator fails, stop the platform and notify the inspection lead.", "teach", "Respond"],
+      ["Record the test result in the movement register.", "teach", "Document"],
+      ["The attendant must consult the clearance chart before opening the gate.", "teach", "Perform"],
+      ["An optional illustration atlas is available for comparison.", "reference", null],
+      ["Former typesetting credits.", "exclude", null]
+    ]
+  },
+  {
+    "document": "transfer-frame",
+    "items": [
+      ["Open the loading shutter.", "review", null],
+      ["Do not open the loading shutter.", "review", null],
+      ["The supervisor shall verify the release seal.", "teach", "Perform"],
+      ["The dispatcher shall record the release time.", "teach", "Document"],
+      ["Use the alternate bracket only if the main bracket is unavailable.", "teach", "Perform"],
+      ["Retain the frame below 45 °C for 30 minutes.", "teach", "Recognize"],
+      ["Keep the clamp engaged unless the designated inspector authorizes release.", "teach", "Distinguish"],
+      ["Consult the optional diagram for examples.", "reference", null]
+    ]
+  }
+]

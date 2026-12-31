@@ -1,0 +1,16 @@
+{
+  "document": "chamber-preparation",
+  "items": [
+    ["A clear cradle means the fixture space is empty.", "teach", "Understand"],
+    ["The lead must verify a clear cradle before loading the frame.", "teach", "Perform"],
+    ["Never unlock the chamber while the pressure indicator is active.", "teach", "Avoid"],
+    ["If the gauge fails, stop the frame and notify the supervisor.", "teach", "Respond"],
+    ["Record the inspection result in the chamber register.", "teach", "Document"],
+    ["The lead must consult the chamber chart before loading the frame.", "teach", "Perform"],
+    ["Open the staging gate.", "review", null],
+    ["Do not open the staging gate.", "review", null]
+  ],
+  "required_groups": [[1,2,6]],
+  "isolated": [3],
+  "visuals": {"2":"independent_checks","3":"warning","4":"conditional_response","5":"record_cards"}
+}

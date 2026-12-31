@@ -1,0 +1,1501 @@
+{
+  "sop_id": "SOP-ENG-047",
+  "sop_title": "Routine Preventive Maintenance and Periodic Equipment Inspection",
+  "subcategory_code": "T05-07",
+  "summary_stats": {
+    "total_eligible_requirements": 54,
+    "essential_priority_a": 46,
+    "supporting_priority_b": 7,
+    "reference_priority_c": 1,
+    "relocated_annexures": 2,
+    "teaching_points_count": 53,
+    "consolidated_groups_count": 0,
+    "verbatim_fallback_count": 0,
+    "original_word_count": 1631,
+    "transformed_word_count": 1587
+  },
+  "requirements_classification": [
+    {
+      "req_id": "M01-REQ-001",
+      "module_id": "M01",
+      "main_topic": "purpose_scope",
+      "operational_action": null,
+      "responsible_role": [],
+      "mandatory_obligation": null,
+      "equipment_or_material": [],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "1.0 Purpose | p. 1",
+      "priority": "B",
+      "classification_reason": "Supporting purpose and context explaining why the SOP exists",
+      "disposition": "Condensed as supporting content"
+    },
+    {
+      "req_id": "M01-REQ-002",
+      "module_id": "M01",
+      "main_topic": "purpose_scope",
+      "operational_action": null,
+      "responsible_role": [],
+      "mandatory_obligation": null,
+      "equipment_or_material": [
+        "seal",
+        "gasket"
+      ],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [
+        "This procedure does not govern initial capital equipment commissioning or qualification (IQ/OQ/PQ protocols), routine batch operation of manufacturing machinery, or standalone product-changeover equipment cleaning and disinfection procedures."
+      ],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "2.0 Scope | p. 1",
+      "priority": "B",
+      "classification_reason": "Supporting SOP applicability and boundary definition (with protected exclusions)",
+      "disposition": "Condensed as supporting content"
+    },
+    {
+      "req_id": "M01-REQ-003",
+      "module_id": "M01",
+      "main_topic": "definitions",
+      "operational_action": null,
+      "responsible_role": [],
+      "mandatory_obligation": null,
+      "equipment_or_material": [],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "4.0 Definitions and Abbreviations | p. 2",
+      "priority": "B",
+      "classification_reason": "Supporting operational terminology required for correct SOP execution",
+      "disposition": "Condensed as supporting content"
+    },
+    {
+      "req_id": "M01-REQ-004",
+      "module_id": "M01",
+      "main_topic": "definitions",
+      "operational_action": null,
+      "responsible_role": [],
+      "mandatory_obligation": null,
+      "equipment_or_material": [
+        "padlock"
+      ],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "4.0 Definitions and Abbreviations | p. 2",
+      "priority": "B",
+      "classification_reason": "Supporting operational terminology required for correct SOP execution",
+      "disposition": "Condensed as supporting content"
+    },
+    {
+      "req_id": "M01-REQ-005",
+      "module_id": "M01",
+      "main_topic": "definitions",
+      "operational_action": null,
+      "responsible_role": [],
+      "mandatory_obligation": null,
+      "equipment_or_material": [],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [
+        "QMS Deviation"
+      ],
+      "documentation_requirements": [],
+      "source_citation": "4.0 Definitions and Abbreviations | p. 2",
+      "priority": "B",
+      "classification_reason": "Supporting operational terminology required for correct SOP execution",
+      "disposition": "Condensed as supporting content"
+    },
+    {
+      "req_id": "M01-REQ-006",
+      "module_id": "M01",
+      "main_topic": "definitions",
+      "operational_action": null,
+      "responsible_role": [],
+      "mandatory_obligation": null,
+      "equipment_or_material": [],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "4.0 Definitions and Abbreviations | p. 2",
+      "priority": "B",
+      "classification_reason": "Supporting operational terminology required for correct SOP execution",
+      "disposition": "Condensed as supporting content"
+    },
+    {
+      "req_id": "M01-REQ-007",
+      "module_id": "M01",
+      "main_topic": "definitions",
+      "operational_action": null,
+      "responsible_role": [
+        "QA"
+      ],
+      "mandatory_obligation": null,
+      "equipment_or_material": [],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "4.0 Definitions and Abbreviations | p. 2",
+      "priority": "B",
+      "classification_reason": "Supporting operational terminology required for correct SOP execution",
+      "disposition": "Condensed as supporting content"
+    },
+    {
+      "req_id": "M01-REQ-008",
+      "module_id": "M01",
+      "main_topic": "equipment",
+      "operational_action": "Only calibrated inspection instruments, approved OEM replacement spares, and certified food/pharma-grade consumables listed below shall be u",
+      "responsible_role": [],
+      "mandatory_obligation": "Only calibrated inspection instruments, approved OEM replacement spares, and certified food/pharma-grade consumables listed below shall be used during routine maintenance activities.",
+      "equipment_or_material": [],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "5.0 Covered Equipment, Tools, and Approved Spares | p. 2",
+      "priority": "A",
+      "classification_reason": "Equipment specification, calibrated instrument rule, or mandatory material control",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M01-REQ-009",
+      "module_id": "M01",
+      "main_topic": "equipment",
+      "operational_action": null,
+      "responsible_role": [],
+      "mandatory_obligation": "Equipment / Tool Category: Compression & Granulation Units; Covered Asset IDs / Approved Specification: EQ-PRD-014 (Rotary Tablet Press), EQ-PRD-019 (Rapid Mixer Granulator), EQ-PRD-022 (Fluid Bed Dryer); Control Requirement: Included on Annual PM Master Schedule",
+      "equipment_or_material": [
+        "EQ-PRD-014",
+        "EQ-PRD-019",
+        "EQ-PRD-022",
+        "Compression & Granulation Units",
+        "EQ-PRD-014 (Rotary Tablet Press), EQ-PRD-019 (Rapid Mixer Granulator), EQ-PRD-022 (Fluid Bed Dryer)"
+      ],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [
+        "Annual"
+      ],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "5.0 Covered Equipment, Tools, and Approved Spares | p. 2",
+      "priority": "A",
+      "classification_reason": "Equipment specification, calibrated instrument rule, or mandatory material control",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M01-REQ-010",
+      "module_id": "M01",
+      "main_topic": "equipment",
+      "operational_action": null,
+      "responsible_role": [],
+      "mandatory_obligation": "Equipment / Tool Category: Laboratory Utility & Thermal Units; Covered Asset IDs / Approved Specification: EQ-QC-005 (Walk-in Stability Chamber), EQ-QC-011 (Autoclave), EQ-QC-018 (Laboratory Vacuum Pump); Control Requirement: Included on Annual PM Master Schedule",
+      "equipment_or_material": [
+        "EQ-QC-005",
+        "EQ-QC-011",
+        "EQ-QC-018",
+        "Laboratory Utility & Thermal Units",
+        "EQ-QC-005 (Walk-in Stability Chamber), EQ-QC-011 (Autoclave), EQ-QC-018 (Laboratory Vacuum Pump)"
+      ],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [
+        "Annual"
+      ],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "5.0 Covered Equipment, Tools, and Approved Spares | p. 2",
+      "priority": "A",
+      "classification_reason": "Equipment specification, calibrated instrument rule, or mandatory material control",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M01-REQ-011",
+      "module_id": "M01",
+      "main_topic": "equipment",
+      "operational_action": "Equipment / Tool Category: Calibrated Maintenance Instruments; Covered Asset IDs / Approved Specification: Digital Torque Wrench (range 5–50",
+      "responsible_role": [],
+      "mandatory_obligation": "Equipment / Tool Category: Calibrated Maintenance Instruments; Covered Asset IDs / Approved Specification: Digital Torque Wrench (range 5–50 N·m), Infrared Thermometer, Differential Pressure Manometer; Control Requirement: Must carry valid calibration label within due date",
+      "equipment_or_material": [
+        "Torque Wrench",
+        "Infrared Thermometer",
+        "Manometer",
+        "Calibrated Maintenance Instruments",
+        "Digital Torque Wrench (range 5–50 N·m), Infrared Thermometer, Differential Pressure Manometer"
+      ],
+      "safety_significance": null,
+      "numerical_parameters": [
+        "5–50 N·m"
+      ],
+      "acceptance_criteria": [
+        "5–50 N·m"
+      ],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "5.0 Covered Equipment, Tools, and Approved Spares | p. 2",
+      "priority": "A",
+      "classification_reason": "Equipment specification, calibrated instrument rule, or mandatory material control",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M01-REQ-012",
+      "module_id": "M01",
+      "main_topic": "equipment",
+      "operational_action": null,
+      "responsible_role": [],
+      "mandatory_obligation": "Equipment / Tool Category: Lubricants & Seals; Covered Asset IDs / Approved Specification: NSF H1 certified food-grade synthetic oil/grease; USP Class VI silicone/EPDM gaskets and O-rings; Control Requirement: Batch certificate of analysis (CoA) verified prior to issue",
+      "equipment_or_material": [
+        "Seals",
+        "NSF H1",
+        "USP Class VI",
+        "silicone",
+        "EPDM",
+        "gaskets",
+        "Lubricants & Seals",
+        "NSF H1 certified food-grade synthetic oil/grease; USP Class VI silicone/EPDM gaskets and O-rings"
+      ],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "5.0 Covered Equipment, Tools, and Approved Spares | p. 2",
+      "priority": "A",
+      "classification_reason": "Equipment specification, calibrated instrument rule, or mandatory material control",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M01-REQ-013",
+      "module_id": "M01",
+      "main_topic": "equipment",
+      "operational_action": "Equipment / Tool Category: Dedicated GxP Tool Kit; Covered Asset IDs / Approved Specification: Stainless-steel (SS 316) shadow-board mainten",
+      "responsible_role": [],
+      "mandatory_obligation": "Equipment / Tool Category: Dedicated GxP Tool Kit; Covered Asset IDs / Approved Specification: Stainless-steel (SS 316) shadow-board maintenance tool kit; Control Requirement: Tool count reconciled before and after every job",
+      "equipment_or_material": [
+        "SS 316",
+        "Dedicated GxP Tool Kit",
+        "Stainless-steel (SS 316) shadow-board maintenance tool kit"
+      ],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "5.0 Covered Equipment, Tools, and Approved Spares | p. 2",
+      "priority": "A",
+      "classification_reason": "Equipment specification, calibrated instrument rule, or mandatory material control",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M01-REQ-014",
+      "module_id": "M01",
+      "main_topic": "references",
+      "operational_action": null,
+      "responsible_role": [
+        "QA",
+        "EHS"
+      ],
+      "mandatory_obligation": null,
+      "equipment_or_material": [
+        "LOTO"
+      ],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [
+        "Change Control",
+        "Requalification"
+      ],
+      "documentation_requirements": [],
+      "source_citation": "8.0 References | p. 6",
+      "priority": "C",
+      "classification_reason": "Non-operational regulatory/related-document reference list",
+      "disposition": "Relocated to supporting reference material"
+    },
+    {
+      "req_id": "M02-REQ-001",
+      "module_id": "M02",
+      "main_topic": "safety",
+      "operational_action": "Never remove mechanical guards, open electrical control cabinets, or reach into moving drive assemblies until zero-energy state is physicall",
+      "responsible_role": [],
+      "mandatory_obligation": "Never remove mechanical guards, open electrical control cabinets, or reach into moving drive assemblies until zero-energy state is physically verified and personal Lockout/Tagout (LOTO) devices are affixed.",
+      "equipment_or_material": [
+        "LOTO"
+      ],
+      "safety_significance": "CRITICAL SAFETY MANDATE: Never remove mechanical guards, open electrical control cabinets, or reach into moving drive assemblies until zero-energy state is physicall",
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "6.0 Safety, Energy Isolation (LOTO), and Work Permits | p. 3",
+      "priority": "A",
+      "classification_reason": "Safety hazard, energy isolation (LOTO), permit, or PPE control",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M02-REQ-002",
+      "module_id": "M02",
+      "main_topic": "safety",
+      "operational_action": null,
+      "responsible_role": [],
+      "mandatory_obligation": "Switch off main electrical isolators, bleed compressed air lines to 0 bar, close steam/chilled-water isolation valves, affix a personal numbered padlock and danger tag, and test the start push-button to confirm zero-energy state before starting inspection.",
+      "equipment_or_material": [
+        "padlock"
+      ],
+      "safety_significance": "Energy Isolation & LOTO: Switch off main electrical isolators, bleed compressed air lines to 0 bar, close steam/chilled-water isolation valves, affix a personal numb",
+      "numerical_parameters": [
+        "0 bar"
+      ],
+      "acceptance_criteria": [
+        "0 bar"
+      ],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "6.1 Energy Isolation & LOTO | p. 3",
+      "priority": "A",
+      "classification_reason": "Safety hazard, energy isolation (LOTO), permit, or PPE control",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M02-REQ-003",
+      "module_id": "M02",
+      "main_topic": "safety",
+      "operational_action": null,
+      "responsible_role": [
+        "Engineering",
+        "Area Production",
+        "EHS",
+        "QA"
+      ],
+      "mandatory_obligation": "Obtain a signed General Maintenance Work Permit from Engineering and Area Production before commencing work.",
+      "equipment_or_material": [],
+      "safety_significance": "Work Permit Authorization: Obtain a signed General Maintenance Work Permit from Engineering and Area Production before commencing work.",
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "6.2 Work Permit Authorization | p. 3",
+      "priority": "A",
+      "classification_reason": "Safety hazard, energy isolation (LOTO), permit, or PPE control",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M02-REQ-004",
+      "module_id": "M02",
+      "main_topic": "safety",
+      "operational_action": null,
+      "responsible_role": [],
+      "mandatory_obligation": "Wear safety shoes, impact-resistant safety goggles, cut-resistant gloves for sharp mechanical parts, insulated electrical gloves (Class 0) for panel checks, and area-mandated cleanroom gowning when entering Grade D/C manufacturing suites.",
+      "equipment_or_material": [],
+      "safety_significance": "Personal Protective Equipment (PPE): Wear safety shoes, impact-resistant safety goggles, cut-resistant gloves for sharp mechanical parts, insulated electrical gloves (Class 0) f",
+      "numerical_parameters": [
+        "Class 0"
+      ],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "6.3 Personal Protective Equipment (PPE) | p. 3",
+      "priority": "A",
+      "classification_reason": "Safety hazard, energy isolation (LOTO), permit, or PPE control",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M02-REQ-005",
+      "module_id": "M02",
+      "main_topic": "safety",
+      "operational_action": "Handle NSF H1 lubricants using clean, dedicated applicators and wipe excess oil immediately with lint-free isopropyl alcohol (70% v/v) wipes",
+      "responsible_role": [],
+      "mandatory_obligation": "Handle NSF H1 lubricants using clean, dedicated applicators and wipe excess oil immediately with lint-free isopropyl alcohol (70% v/v) wipes so no lubricant contacts product-facing surfaces.",
+      "equipment_or_material": [
+        "NSF H1",
+        "isopropyl alcohol"
+      ],
+      "safety_significance": "Chemical & Lubricant Hygiene: Handle NSF H1 lubricants using clean, dedicated applicators and wipe excess oil immediately with lint-free isopropyl alcohol (70% v/v) wipes",
+      "numerical_parameters": [
+        "70% v/v"
+      ],
+      "acceptance_criteria": [
+        "70% v/v"
+      ],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "6.4 Chemical & Lubricant Hygiene | p. 3",
+      "priority": "A",
+      "classification_reason": "Safety hazard, energy isolation (LOTO), permit, or PPE control",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M03-REQ-001",
+      "module_id": "M03",
+      "main_topic": "pre_checks",
+      "operational_action": "Review the Annual PM Schedule and open the assigned PM work order at least 24 hours before the scheduled due date to confirm required OEM sp",
+      "responsible_role": [
+        "Engineering"
+      ],
+      "mandatory_obligation": "Review the Annual PM Schedule and open the assigned PM work order at least 24 hours before the scheduled due date to confirm required OEM spares are available in Engineering Stores.",
+      "equipment_or_material": [],
+      "safety_significance": null,
+      "numerical_parameters": [
+        "at least 24 hours"
+      ],
+      "acceptance_criteria": [
+        "at least 24 hours"
+      ],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [
+        "Annual",
+        "at least 24 hours",
+        "before the scheduled due date"
+      ],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "7.1 Pre-Maintenance Checks and Status Tagging | p. 3",
+      "priority": "A",
+      "classification_reason": "Mandatory pre-operation readiness verification step",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M03-REQ-002",
+      "module_id": "M03",
+      "main_topic": "pre_checks",
+      "operational_action": "Verify with the Production or Laboratory Supervisor that no active batch, raw material, or analytical sample is present and that the equipme",
+      "responsible_role": [
+        "Production or Laboratory Supervisor"
+      ],
+      "mandatory_obligation": "Verify with the Production or Laboratory Supervisor that no active batch, raw material, or analytical sample is present and that the equipment carries a valid \"CLEANED\" status label.",
+      "equipment_or_material": [],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "7.1 Pre-Maintenance Checks and Status Tagging | p. 3",
+      "priority": "A",
+      "classification_reason": "Mandatory pre-operation readiness verification step",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M03-REQ-003",
+      "module_id": "M03",
+      "main_topic": "pre_checks",
+      "operational_action": "Inspect the calibration stickers on the digital torque wrench, infrared thermometer, and pressure manometer; reject any instrument whose cal",
+      "responsible_role": [],
+      "mandatory_obligation": "Inspect the calibration stickers on the digital torque wrench, infrared thermometer, and pressure manometer; reject any instrument whose calibration expires within the current day.",
+      "equipment_or_material": [
+        "torque wrench",
+        "infrared thermometer",
+        "manometer"
+      ],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "7.1 Pre-Maintenance Checks and Status Tagging | p. 3",
+      "priority": "A",
+      "classification_reason": "Mandatory pre-operation readiness verification step",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M03-REQ-004",
+      "module_id": "M03",
+      "main_topic": "pre_checks",
+      "operational_action": "Count and record all SS 316 tools taken into the cleanroom or manufacturing suite on the PM Checklist prior to opening equipment panels.",
+      "responsible_role": [],
+      "mandatory_obligation": "Count and record all SS 316 tools taken into the cleanroom or manufacturing suite on the PM Checklist prior to opening equipment panels.",
+      "equipment_or_material": [
+        "SS 316"
+      ],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "7.1 Pre-Maintenance Checks and Status Tagging | p. 3",
+      "priority": "A",
+      "classification_reason": "Mandatory pre-operation readiness verification step",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M03-REQ-005",
+      "module_id": "M03",
+      "main_topic": "pre_checks",
+      "operational_action": "Remove or cover the operational readiness tag and prominently affix a red \"UNDER MAINTENANCE — DO NOT OPERATE\" status tag displaying the equ",
+      "responsible_role": [
+        "technician"
+      ],
+      "mandatory_obligation": "Remove or cover the operational readiness tag and prominently affix a red \"UNDER MAINTENANCE — DO NOT OPERATE\" status tag displaying the equipment ID, date, time, and technician initials.",
+      "equipment_or_material": [],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "7.1 Pre-Maintenance Checks and Status Tagging | p. 3",
+      "priority": "A",
+      "classification_reason": "Mandatory pre-operation readiness verification step",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M04-REQ-001",
+      "module_id": "M04",
+      "main_topic": "procedures",
+      "operational_action": "Inspect safety interlock switches, acrylic guards, emergency-stop mushrooms, and stainless-steel housings for cracks, corrosion, loose faste",
+      "responsible_role": [],
+      "mandatory_obligation": "Inspect safety interlock switches, acrylic guards, emergency-stop mushrooms, and stainless-steel housings for cracks, corrosion, loose fasteners, or damaged grounding straps.",
+      "equipment_or_material": [],
+      "safety_significance": "Exterior & Guard Inspection: Inspect safety interlock switches, acrylic guards, emergency-stop mushrooms, and stainless-steel housings for cracks, corrosion, loose faste",
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "7.2.1 Mechanical Inspection, Lubrication, and Wear-Part Servicing | p. 4",
+      "priority": "A",
+      "classification_reason": "Mandatory operational procedure step",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M04-REQ-002",
+      "module_id": "M04",
+      "main_topic": "procedures",
+      "operational_action": "Inspect product-contact and utility gaskets, silicone door seals, and intake/exhaust HEPA or cartridge filters for tears, hardening, discolo",
+      "responsible_role": [],
+      "mandatory_obligation": "Inspect product-contact and utility gaskets, silicone door seals, and intake/exhaust HEPA or cartridge filters for tears, hardening, discoloration, or air bypass; replace any degraded seal using verified USP Class VI spares.",
+      "equipment_or_material": [
+        "gaskets",
+        "silicone",
+        "seals",
+        "HEPA",
+        "filters",
+        "seal",
+        "USP Class VI"
+      ],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "7.2.1 Mechanical Inspection, Lubrication, and Wear-Part Servicing | p. 4",
+      "priority": "A",
+      "classification_reason": "Mandatory operational procedure step",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M04-REQ-003",
+      "module_id": "M04",
+      "main_topic": "procedures",
+      "operational_action": "Inspect drive belts for fraying and verify belt deflection is within 8–12 mm under moderate thumb pressure; inspect bearings for abnormal pl",
+      "responsible_role": [],
+      "mandatory_obligation": "Inspect drive belts for fraying and verify belt deflection is within 8–12 mm under moderate thumb pressure; inspect bearings for abnormal play or grease leakage and lubricate designated grease nipples with NSF H1 grease only.",
+      "equipment_or_material": [
+        "belts",
+        "belt",
+        "NSF H1"
+      ],
+      "safety_significance": null,
+      "numerical_parameters": [
+        "8–12 mm"
+      ],
+      "acceptance_criteria": [
+        "8–12 mm"
+      ],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "7.2.1 Mechanical Inspection, Lubrication, and Wear-Part Servicing | p. 4",
+      "priority": "A",
+      "classification_reason": "Mandatory operational procedure step",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M04-REQ-004",
+      "module_id": "M04",
+      "main_topic": "procedures",
+      "operational_action": "Verify structural flange bolts and guard mounts using the calibrated torque wrench tightened to 18–22 N·m; inspect pneumatic tubing, filter-",
+      "responsible_role": [],
+      "mandatory_obligation": "Verify structural flange bolts and guard mounts using the calibrated torque wrench tightened to 18–22 N·m; inspect pneumatic tubing, filter-regulator-lubricator (FRL) bowls, and solenoid valves for air leaks and drain condensate traps.",
+      "equipment_or_material": [
+        "torque wrench",
+        "filter"
+      ],
+      "safety_significance": "Fastener Torque & Pneumatic Check: Verify structural flange bolts and guard mounts using the calibrated torque wrench tightened to 18–22 N·m; inspect pneumatic tubing, filter-",
+      "numerical_parameters": [
+        "18–22 N·m"
+      ],
+      "acceptance_criteria": [
+        "18–22 N·m"
+      ],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "7.2.1 Mechanical Inspection, Lubrication, and Wear-Part Servicing | p. 4",
+      "priority": "A",
+      "classification_reason": "Mandatory operational procedure step",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M04-REQ-005",
+      "module_id": "M04",
+      "main_topic": "procedures",
+      "operational_action": "Reinstall all guards and panels securely, remove all spent rags and replaced wear parts from the room, and perform a 100% shadow-board tool ",
+      "responsible_role": [],
+      "mandatory_obligation": "Reinstall all guards and panels securely, remove all spent rags and replaced wear parts from the room, and perform a 100% shadow-board tool count reconciliation before energizing equipment.",
+      "equipment_or_material": [],
+      "safety_significance": null,
+      "numerical_parameters": [
+        "100%"
+      ],
+      "acceptance_criteria": [
+        "100%"
+      ],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "7.2.2 Trial Run, Line Clearance, and Operational Handover | p. 4",
+      "priority": "A",
+      "classification_reason": "Mandatory operational procedure step",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M04-REQ-006",
+      "module_id": "M04",
+      "main_topic": "procedures",
+      "operational_action": "Verify personnel are clear, remove personal LOTO padlocks, restore utilities, and execute a 15-minute continuous no-load trial run while mon",
+      "responsible_role": [],
+      "mandatory_obligation": "Verify personnel are clear, remove personal LOTO padlocks, restore utilities, and execute a 15-minute continuous no-load trial run while monitoring motor vibration, bearing housing temperature (must remain ≤ 65 °C), and interlock stop response.",
+      "equipment_or_material": [
+        "LOTO",
+        "padlocks"
+      ],
+      "safety_significance": "LOTO Removal & No-Load Trial Run: Verify personnel are clear, remove personal LOTO padlocks, restore utilities, and execute a 15-minute continuous no-load trial run while mon",
+      "numerical_parameters": [
+        "15-minute",
+        "≤ 65 °C"
+      ],
+      "acceptance_criteria": [
+        "15-minute",
+        "≤ 65 °C"
+      ],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [
+        "15-minute"
+      ],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "7.2.2 Trial Run, Line Clearance, and Operational Handover | p. 4",
+      "priority": "A",
+      "classification_reason": "Mandatory operational procedure step",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M04-REQ-007",
+      "module_id": "M04",
+      "main_topic": "procedures",
+      "operational_action": "Notify Production or Laboratory personnel to perform post-maintenance cleaning and sanitization in accordance with the applicable cleaning S",
+      "responsible_role": [
+        "Production or Laboratory personnel"
+      ],
+      "mandatory_obligation": "Notify Production or Laboratory personnel to perform post-maintenance cleaning and sanitization in accordance with the applicable cleaning SOP whenever any product-contact surface or interior chamber was opened.",
+      "equipment_or_material": [],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [
+        "Notify"
+      ],
+      "documentation_requirements": [],
+      "source_citation": "7.2.2 Trial Run, Line Clearance, and Operational Handover | p. 4",
+      "priority": "A",
+      "classification_reason": "Mandatory operational procedure step",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M04-REQ-008",
+      "module_id": "M04",
+      "main_topic": "procedures",
+      "operational_action": "Upon satisfactory trial-run results and supervisor verification, remove the \"UNDER MAINTENANCE\" tag, affix the updated \"NEXT PM DUE\" calibra",
+      "responsible_role": [
+        "supervisor",
+        "User Department"
+      ],
+      "mandatory_obligation": "Upon satisfactory trial-run results and supervisor verification, remove the \"UNDER MAINTENANCE\" tag, affix the updated \"NEXT PM DUE\" calibration/maintenance status label, and complete joint handover sign-off with the User Department.",
+      "equipment_or_material": [],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [
+        "Upon satisfactory trial-run results and supervisor verification,"
+      ],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "7.2.2 Trial Run, Line Clearance, and Operational Handover | p. 4",
+      "priority": "A",
+      "classification_reason": "Mandatory operational procedure step",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M05-REQ-001",
+      "module_id": "M05",
+      "main_topic": "parameters",
+      "operational_action": "All scheduled inspections and preventive maintenance tasks shall adhere strictly to the intervals, grace windows, and quantitative acceptanc",
+      "responsible_role": [],
+      "mandatory_obligation": "All scheduled inspections and preventive maintenance tasks shall adhere strictly to the intervals, grace windows, and quantitative acceptance limits defined below.",
+      "equipment_or_material": [],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "7.3 Maintenance Frequencies, Operating Tolerances, and Grace Windows | p. 4",
+      "priority": "A",
+      "classification_reason": "Quantitative process parameter, frequency, or acceptance limit",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M05-REQ-002",
+      "module_id": "M05",
+      "main_topic": "parameters",
+      "operational_action": "Maintenance / Inspection Parameter: Pre-Shift Visual & Safety Interlock Check; Required Frequency: Daily (before first shift); Permitted Gra",
+      "responsible_role": [],
+      "mandatory_obligation": "Maintenance / Inspection Parameter: Pre-Shift Visual & Safety Interlock Check; Required Frequency: Daily (before first shift); Permitted Grace Window / Acceptance Limit: 0 days grace; interlock must stop drive within ≤ 2 seconds; Escalation Trigger: Immediate hold; tag \"OUT OF SERVICE\"",
+      "equipment_or_material": [],
+      "safety_significance": "Maintenance Frequencies, Operating Tolerances, and Grace Windows: Maintenance / Inspection Parameter: Pre-Shift Visual & Safety Interlock Check; Required Frequency: Daily (before first shift); Permitted Gra",
+      "numerical_parameters": [
+        "0 days",
+        "≤ 2 seconds"
+      ],
+      "acceptance_criteria": [
+        "0 days grace; interlock must stop drive within ≤ 2 seconds"
+      ],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [
+        "Daily",
+        "before first shift"
+      ],
+      "escalation_requirements": [
+        "hold",
+        "OUT OF SERVICE"
+      ],
+      "documentation_requirements": [],
+      "source_citation": "7.3 Maintenance Frequencies, Operating Tolerances, and Grace Windows | p. 4",
+      "priority": "A",
+      "classification_reason": "Quantitative process parameter, frequency, or acceptance limit",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M05-REQ-003",
+      "module_id": "M05",
+      "main_topic": "parameters",
+      "operational_action": "Maintenance / Inspection Parameter: Monthly Routine PM & Filter/FRL Check; Required Frequency: Every 30 calendar days; Permitted Grace Windo",
+      "responsible_role": [],
+      "mandatory_obligation": "Maintenance / Inspection Parameter: Monthly Routine PM & Filter/FRL Check; Required Frequency: Every 30 calendar days; Permitted Grace Window / Acceptance Limit: ±5 calendar days grace window; Escalation Trigger: QMS Deviation if exceeded",
+      "equipment_or_material": [
+        "Filter"
+      ],
+      "safety_significance": null,
+      "numerical_parameters": [
+        "30 calendar days",
+        "±5 calendar days"
+      ],
+      "acceptance_criteria": [
+        "±5 calendar days grace window"
+      ],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [
+        "Monthly"
+      ],
+      "escalation_requirements": [
+        "QMS Deviation"
+      ],
+      "documentation_requirements": [],
+      "source_citation": "7.3 Maintenance Frequencies, Operating Tolerances, and Grace Windows | p. 4",
+      "priority": "A",
+      "classification_reason": "Quantitative process parameter, frequency, or acceptance limit",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M05-REQ-004",
+      "module_id": "M05",
+      "main_topic": "parameters",
+      "operational_action": "Maintenance / Inspection Parameter: Quarterly Mechanical, Belt & Seal Inspection; Required Frequency: Every 90 calendar days; Permitted Grac",
+      "responsible_role": [],
+      "mandatory_obligation": "Maintenance / Inspection Parameter: Quarterly Mechanical, Belt & Seal Inspection; Required Frequency: Every 90 calendar days; Permitted Grace Window / Acceptance Limit: ±10 calendar days grace window; belt deflection 8–12 mm; Escalation Trigger: QMS Deviation if exceeded",
+      "equipment_or_material": [
+        "Belt",
+        "Seal",
+        "belt"
+      ],
+      "safety_significance": null,
+      "numerical_parameters": [
+        "90 calendar days",
+        "±10 calendar days",
+        "8–12 mm"
+      ],
+      "acceptance_criteria": [
+        "±10 calendar days grace window; belt deflection 8–12 mm"
+      ],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [
+        "Quarterly"
+      ],
+      "escalation_requirements": [
+        "QMS Deviation"
+      ],
+      "documentation_requirements": [],
+      "source_citation": "7.3 Maintenance Frequencies, Operating Tolerances, and Grace Windows | p. 4",
+      "priority": "A",
+      "classification_reason": "Quantitative process parameter, frequency, or acceptance limit",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M05-REQ-005",
+      "module_id": "M05",
+      "main_topic": "parameters",
+      "operational_action": "Maintenance / Inspection Parameter: Half-Yearly / Annual Comprehensive PM; Required Frequency: Every 180 / 365 calendar days; Permitted Grac",
+      "responsible_role": [],
+      "mandatory_obligation": "Maintenance / Inspection Parameter: Half-Yearly / Annual Comprehensive PM; Required Frequency: Every 180 / 365 calendar days; Permitted Grace Window / Acceptance Limit: ±15 calendar days grace window; Escalation Trigger: QMS Deviation if exceeded",
+      "equipment_or_material": [],
+      "safety_significance": null,
+      "numerical_parameters": [
+        "365 calendar days",
+        "±15 calendar days"
+      ],
+      "acceptance_criteria": [
+        "±15 calendar days grace window"
+      ],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [
+        "Half-Yearly",
+        "Annual"
+      ],
+      "escalation_requirements": [
+        "QMS Deviation"
+      ],
+      "documentation_requirements": [],
+      "source_citation": "7.3 Maintenance Frequencies, Operating Tolerances, and Grace Windows | p. 5",
+      "priority": "A",
+      "classification_reason": "Quantitative process parameter, frequency, or acceptance limit",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M05-REQ-006",
+      "module_id": "M05",
+      "main_topic": "parameters",
+      "operational_action": "Maintenance / Inspection Parameter: Flange & Guard Fastener Torque; Required Frequency: Each Quarterly / Annual PM; Permitted Grace Window /",
+      "responsible_role": [],
+      "mandatory_obligation": "Maintenance / Inspection Parameter: Flange & Guard Fastener Torque; Required Frequency: Each Quarterly / Annual PM; Permitted Grace Window / Acceptance Limit: 18–22 N·m (calibrated torque wrench); Escalation Trigger: Replace stripped thread / fastener",
+      "equipment_or_material": [
+        "torque wrench"
+      ],
+      "safety_significance": "Maintenance Frequencies, Operating Tolerances, and Grace Windows: Maintenance / Inspection Parameter: Flange & Guard Fastener Torque; Required Frequency: Each Quarterly / Annual PM; Permitted Grace Window /",
+      "numerical_parameters": [
+        "18–22 N·m"
+      ],
+      "acceptance_criteria": [
+        "18–22 N·m (calibrated torque wrench)"
+      ],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [
+        "Quarterly",
+        "Annual"
+      ],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "7.3 Maintenance Frequencies, Operating Tolerances, and Grace Windows | p. 5",
+      "priority": "A",
+      "classification_reason": "Quantitative process parameter, frequency, or acceptance limit",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M05-REQ-007",
+      "module_id": "M05",
+      "main_topic": "parameters",
+      "operational_action": "Maintenance / Inspection Parameter: Compressed Air Utility Supply Pressure; Required Frequency: Monthly & Post-PM Trial Run; Permitted Grace",
+      "responsible_role": [],
+      "mandatory_obligation": "Maintenance / Inspection Parameter: Compressed Air Utility Supply Pressure; Required Frequency: Monthly & Post-PM Trial Run; Permitted Grace Window / Acceptance Limit: 4.0–4.5 bar regulated pressure; Escalation Trigger: Adjust/replace FRL regulator",
+      "equipment_or_material": [],
+      "safety_significance": null,
+      "numerical_parameters": [
+        "4.0–4.5 bar"
+      ],
+      "acceptance_criteria": [
+        "4.0–4.5 bar regulated pressure"
+      ],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [
+        "Monthly"
+      ],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "7.3 Maintenance Frequencies, Operating Tolerances, and Grace Windows | p. 5",
+      "priority": "A",
+      "classification_reason": "Quantitative process parameter, frequency, or acceptance limit",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M05-REQ-008",
+      "module_id": "M05",
+      "main_topic": "parameters",
+      "operational_action": "Maintenance / Inspection Parameter: HEPA Filter Differential Pressure (FBD / Dryer); Required Frequency: Monthly & Quarterly PM; Permitted G",
+      "responsible_role": [],
+      "mandatory_obligation": "Maintenance / Inspection Parameter: HEPA Filter Differential Pressure (FBD / Dryer); Required Frequency: Monthly & Quarterly PM; Permitted Grace Window / Acceptance Limit: 80–250 Pa across filter bank; Escalation Trigger: Replace HEPA filter & perform integrity test",
+      "equipment_or_material": [
+        "HEPA",
+        "Filter",
+        "filter"
+      ],
+      "safety_significance": null,
+      "numerical_parameters": [
+        "80–250 Pa"
+      ],
+      "acceptance_criteria": [
+        "80–250 Pa across filter bank"
+      ],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [
+        "Monthly",
+        "Quarterly"
+      ],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "7.3 Maintenance Frequencies, Operating Tolerances, and Grace Windows | p. 5",
+      "priority": "A",
+      "classification_reason": "Quantitative process parameter, frequency, or acceptance limit",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M05-REQ-009",
+      "module_id": "M05",
+      "main_topic": "parameters",
+      "operational_action": "Maintenance / Inspection Parameter: Bearing Housing Temperature (No-Load Trial); Required Frequency: Post-PM 15-minute trial run; Permitted ",
+      "responsible_role": [],
+      "mandatory_obligation": "Maintenance / Inspection Parameter: Bearing Housing Temperature (No-Load Trial); Required Frequency: Post-PM 15-minute trial run; Permitted Grace Window / Acceptance Limit: ≤ 65 °C measured by calibrated IR thermometer; Escalation Trigger: Abort run; initiate breakdown repair",
+      "equipment_or_material": [
+        "IR thermometer"
+      ],
+      "safety_significance": null,
+      "numerical_parameters": [
+        "15-minute",
+        "≤ 65 °C"
+      ],
+      "acceptance_criteria": [
+        "≤ 65 °C measured by calibrated IR thermometer"
+      ],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [
+        "15-minute"
+      ],
+      "escalation_requirements": [
+        "Abort"
+      ],
+      "documentation_requirements": [],
+      "source_citation": "7.3 Maintenance Frequencies, Operating Tolerances, and Grace Windows | p. 5",
+      "priority": "A",
+      "classification_reason": "Quantitative process parameter, frequency, or acceptance limit",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M06-REQ-001",
+      "module_id": "M06",
+      "main_topic": "exceptions_escalation",
+      "operational_action": "If scheduled preventive maintenance cannot be completed within the permitted grace window (±5, ±10, or ±15 calendar days), immediately place",
+      "responsible_role": [],
+      "mandatory_obligation": "If scheduled preventive maintenance cannot be completed within the permitted grace window (±5, ±10, or ±15 calendar days), immediately place the equipment on hold with an \"OUT OF SERVICE\" tag and initiate a formal QMS Deviation within 24 hours.",
+      "equipment_or_material": [],
+      "safety_significance": null,
+      "numerical_parameters": [
+        "±15 calendar days",
+        "24 hours",
+        "within 24 hours"
+      ],
+      "acceptance_criteria": [
+        "±15 calendar days",
+        "24 hours",
+        "within 24 hours"
+      ],
+      "conditions_and_exceptions": [
+        "If scheduled preventive maintenance cannot be completed within the permitted grace window (±5, ±10, or ±15 calendar days),"
+      ],
+      "frequency_and_deadlines": [
+        "within 24 hours"
+      ],
+      "escalation_requirements": [
+        "hold",
+        "OUT OF SERVICE",
+        "QMS Deviation"
+      ],
+      "documentation_requirements": [],
+      "source_citation": "7.4 Breakdowns, Overdue PM, and Requalification Escalation Controls | p. 5",
+      "priority": "A",
+      "classification_reason": "Mandatory deviation, exception, hold, or escalation rule",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M06-REQ-002",
+      "module_id": "M06",
+      "main_topic": "exceptions_escalation",
+      "operational_action": "Equipment formally placed under QA-approved \"DECOMMISSIONED / IDLE STORAGE\" status is exempt from monthly and quarterly PM intervals; howeve",
+      "responsible_role": [
+        "QA"
+      ],
+      "mandatory_obligation": "Equipment formally placed under QA-approved \"DECOMMISSIONED / IDLE STORAGE\" status is exempt from monthly and quarterly PM intervals; however, a full Annual PM and QA clearance must be completed prior to returning the unit to GxP service.",
+      "equipment_or_material": [],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [
+        "Equipment formally placed under QA-approved \"DECOMMISSIONED / IDLE STORAGE\" status"
+      ],
+      "frequency_and_deadlines": [
+        "monthly",
+        "quarterly",
+        "Annual"
+      ],
+      "escalation_requirements": [
+        "DECOMMISSIONED / IDLE STORAGE"
+      ],
+      "documentation_requirements": [],
+      "source_citation": "7.4 Breakdowns, Overdue PM, and Requalification Escalation Controls | p. 5",
+      "priority": "A",
+      "classification_reason": "Mandatory deviation, exception, hold, or escalation rule",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M06-REQ-003",
+      "module_id": "M06",
+      "main_topic": "exceptions_escalation",
+      "operational_action": "If any safety interlock fails to trip within 2 seconds, or if bearing temperature exceeds 65 °C during the 15-minute trial run, abort handov",
+      "responsible_role": [
+        "Engineering Supervisor",
+        "QA"
+      ],
+      "mandatory_obligation": "If any safety interlock fails to trip within 2 seconds, or if bearing temperature exceeds 65 °C during the 15-minute trial run, abort handover immediately, retain the \"OUT OF SERVICE\" tag, and notify Engineering Supervisor and QA.",
+      "equipment_or_material": [],
+      "safety_significance": "Failed Inspection or Interlock Fault: If any safety interlock fails to trip within 2 seconds, or if bearing temperature exceeds 65 °C during the 15-minute trial run, abort handov",
+      "numerical_parameters": [
+        "2 seconds",
+        "65 °C",
+        "15-minute",
+        "within 2 seconds"
+      ],
+      "acceptance_criteria": [
+        "2 seconds",
+        "65 °C",
+        "15-minute",
+        "within 2 seconds"
+      ],
+      "conditions_and_exceptions": [
+        "If any safety interlock fails to trip within 2 seconds, or if bearing temperature exceeds 65 °C during the 15-minute trial run,"
+      ],
+      "frequency_and_deadlines": [
+        "within 2 seconds",
+        "15-minute"
+      ],
+      "escalation_requirements": [
+        "abort",
+        "OUT OF SERVICE",
+        "notify"
+      ],
+      "documentation_requirements": [
+        "retain"
+      ],
+      "source_citation": "7.4 Breakdowns, Overdue PM, and Requalification Escalation Controls | p. 5",
+      "priority": "A",
+      "classification_reason": "Mandatory deviation, exception, hold, or escalation rule",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M06-REQ-004",
+      "module_id": "M06",
+      "main_topic": "exceptions_escalation",
+      "operational_action": "Like-for-like OEM replacement of routine wear parts (belts, gaskets, filters) requires documentation in the Equipment History Card and Engin",
+      "responsible_role": [
+        "Engineering Supervisor",
+        "QA"
+      ],
+      "mandatory_obligation": "Like-for-like OEM replacement of routine wear parts (belts, gaskets, filters) requires documentation in the Equipment History Card and Engineering Supervisor verification.",
+      "equipment_or_material": [
+        "belts",
+        "gaskets",
+        "filters"
+      ],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [
+        "Like-for-like OEM replacement of routine wear parts (belts, gaskets, filters) requires documentation in the Equipment History Card and Engineering Supervisor verification. If a non-like-for-like component, PLC module, sensor model, or product-contact metallurgy is replaced,"
+      ],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [
+        "halt",
+        "Change Control",
+        "IQ/OQ/PQ",
+        "requalification"
+      ],
+      "documentation_requirements": [],
+      "source_citation": "7.4 Breakdowns, Overdue PM, and Requalification Escalation Controls | p. 5",
+      "priority": "A",
+      "classification_reason": "Mandatory deviation, exception, hold, or escalation rule",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M06-REQ-005",
+      "module_id": "M06",
+      "main_topic": "exceptions_escalation",
+      "operational_action": "If the same equipment experiences 3 or more unplanned breakdowns for a similar failure mode within any 90-day rolling period, Engineering mu",
+      "responsible_role": [
+        "Engineering",
+        "QA"
+      ],
+      "mandatory_obligation": "If the same equipment experiences 3 or more unplanned breakdowns for a similar failure mode within any 90-day rolling period, Engineering must initiate a CAPA root-cause investigation with QA.",
+      "equipment_or_material": [],
+      "safety_significance": null,
+      "numerical_parameters": [
+        "90-day",
+        "3 or more"
+      ],
+      "acceptance_criteria": [
+        "90-day",
+        "3 or more"
+      ],
+      "conditions_and_exceptions": [
+        "If the same equipment experiences 3 or more unplanned breakdowns for a similar failure mode within any 90-day rolling period,"
+      ],
+      "frequency_and_deadlines": [
+        "90-day",
+        "rolling period"
+      ],
+      "escalation_requirements": [
+        "CAPA"
+      ],
+      "documentation_requirements": [],
+      "source_citation": "7.4 Breakdowns, Overdue PM, and Requalification Escalation Controls | p. 5",
+      "priority": "A",
+      "classification_reason": "Mandatory deviation, exception, hold, or escalation rule",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M07-REQ-001",
+      "module_id": "M07",
+      "main_topic": "roles",
+      "operational_action": "Executes scheduled PM tasks, applies Lockout/Tagout (LOTO) controls, completes equipment-specific checklists, performs no-load trial runs, a",
+      "responsible_role": [
+        "Engineering Technician"
+      ],
+      "mandatory_obligation": "Executes scheduled PM tasks, applies Lockout/Tagout (LOTO) controls, completes equipment-specific checklists, performs no-load trial runs, and updates the Equipment History Card.",
+      "equipment_or_material": [
+        "LOTO"
+      ],
+      "safety_significance": "Engineering Technician: Executes scheduled PM tasks, applies Lockout/Tagout (LOTO) controls, completes equipment-specific checklists, performs no-load trial runs, a",
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "3.0 Responsibilities | p. 1",
+      "priority": "A",
+      "classification_reason": "Accountable role responsibility or QA/Supervisor sign-off duty",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M07-REQ-002",
+      "module_id": "M07",
+      "main_topic": "roles",
+      "operational_action": "Maintains the Annual Preventive Maintenance Schedule, issues work orders, verifies completed checklists within 24 hours, and evaluates spare",
+      "responsible_role": [
+        "Engineering Supervisor"
+      ],
+      "mandatory_obligation": "Maintains the Annual Preventive Maintenance Schedule, issues work orders, verifies completed checklists within 24 hours, and evaluates spare part equivalency.",
+      "equipment_or_material": [],
+      "safety_significance": null,
+      "numerical_parameters": [
+        "24 hours",
+        "within 24 hours"
+      ],
+      "acceptance_criteria": [
+        "24 hours",
+        "within 24 hours"
+      ],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [
+        "Annual",
+        "within 24 hours"
+      ],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "3.0 Responsibilities | p. 1",
+      "priority": "A",
+      "classification_reason": "Accountable role responsibility or QA/Supervisor sign-off duty",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M07-REQ-003",
+      "module_id": "M07",
+      "main_topic": "roles",
+      "operational_action": "Releases equipment in clean, batch-free condition prior to maintenance, verifies post-maintenance cleanliness, and signs equipment handover ",
+      "responsible_role": [
+        "Production / Laboratory Supervisor"
+      ],
+      "mandatory_obligation": "Releases equipment in clean, batch-free condition prior to maintenance, verifies post-maintenance cleanliness, and signs equipment handover records.",
+      "equipment_or_material": [],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [],
+      "documentation_requirements": [],
+      "source_citation": "3.0 Responsibilities | p. 1",
+      "priority": "A",
+      "classification_reason": "Accountable role responsibility or QA/Supervisor sign-off duty",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M07-REQ-004",
+      "module_id": "M07",
+      "main_topic": "roles",
+      "operational_action": "Reviews overdue PM deviations, approves non-like-for-like spare part replacements through Change Control, determines requalification require",
+      "responsible_role": [
+        "Quality Assurance (QA)"
+      ],
+      "mandatory_obligation": "Reviews overdue PM deviations, approves non-like-for-like spare part replacements through Change Control, determines requalification requirements, and audits maintenance records.",
+      "equipment_or_material": [],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [],
+      "escalation_requirements": [
+        "Change Control",
+        "requalification"
+      ],
+      "documentation_requirements": [],
+      "source_citation": "3.0 Responsibilities | p. 2",
+      "priority": "A",
+      "classification_reason": "Accountable role responsibility or QA/Supervisor sign-off duty",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M07-REQ-005",
+      "module_id": "M07",
+      "main_topic": "documentation_records",
+      "operational_action": null,
+      "responsible_role": [],
+      "mandatory_obligation": "Record all inspection readings, measured torque/pressure/temperature values, spare part lot numbers, and tool counts directly on the Equipment-Specific PM Checklist (FORM-ENG-047-A) in permanent blue or black ink at the time of execution.",
+      "equipment_or_material": [],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [
+        "at the time of execution"
+      ],
+      "escalation_requirements": [],
+      "documentation_requirements": [
+        "FORM-ENG-047-A",
+        "permanent blue or black ink",
+        "at the time of execution"
+      ],
+      "source_citation": "7.5 Maintenance Documentation, Logs, and Archival | p. 5",
+      "priority": "A",
+      "classification_reason": "Mandatory GxP recording, verification, or record retention rule",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M07-REQ-006",
+      "module_id": "M07",
+      "main_topic": "documentation_records",
+      "operational_action": null,
+      "responsible_role": [],
+      "mandatory_obligation": "Enter a summary of every completed PM, replaced component, and work order number into the Equipment Maintenance History Card (FORM-ENG-047-B) on the same shift.",
+      "equipment_or_material": [],
+      "safety_significance": null,
+      "numerical_parameters": [],
+      "acceptance_criteria": [],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [
+        "on the same shift"
+      ],
+      "escalation_requirements": [],
+      "documentation_requirements": [
+        "FORM-ENG-047-B"
+      ],
+      "source_citation": "7.5 Maintenance Documentation, Logs, and Archival | p. 5",
+      "priority": "A",
+      "classification_reason": "Mandatory GxP recording, verification, or record retention rule",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M07-REQ-007",
+      "module_id": "M07",
+      "main_topic": "documentation_records",
+      "operational_action": "The Engineering Supervisor must review and counter-sign completed checklists within 24 hours of task completion; QA performs monthly audits ",
+      "responsible_role": [
+        "Engineering Supervisor",
+        "QA"
+      ],
+      "mandatory_obligation": "The Engineering Supervisor must review and counter-sign completed checklists within 24 hours of task completion; QA performs monthly audits of the Annual PM Schedule compliance rate.",
+      "equipment_or_material": [],
+      "safety_significance": null,
+      "numerical_parameters": [
+        "24 hours",
+        "within 24 hours"
+      ],
+      "acceptance_criteria": [
+        "24 hours",
+        "within 24 hours"
+      ],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [
+        "within 24 hours",
+        "monthly",
+        "Annual"
+      ],
+      "escalation_requirements": [],
+      "documentation_requirements": [
+        "counter-sign"
+      ],
+      "source_citation": "7.5 Maintenance Documentation, Logs, and Archival | p. 6",
+      "priority": "A",
+      "classification_reason": "Mandatory GxP recording, verification, or record retention rule",
+      "disposition": "Included as essential training content"
+    },
+    {
+      "req_id": "M07-REQ-008",
+      "module_id": "M07",
+      "main_topic": "documentation_records",
+      "operational_action": null,
+      "responsible_role": [
+        "Engineering",
+        "QA"
+      ],
+      "mandatory_obligation": "Archive completed PM checklists, work permits, lubricant CoAs, and Equipment History Cards in the controlled Engineering/QA archive for a minimum of 7 years, or 1 year past equipment retirement, whichever is longer.",
+      "equipment_or_material": [],
+      "safety_significance": null,
+      "numerical_parameters": [
+        "minimum of 7 years",
+        "1 year"
+      ],
+      "acceptance_criteria": [
+        "minimum of 7 years",
+        "1 year"
+      ],
+      "conditions_and_exceptions": [],
+      "frequency_and_deadlines": [
+        "minimum of 7 years",
+        "whichever is longer"
+      ],
+      "escalation_requirements": [],
+      "documentation_requirements": [
+        "Archive",
+        "archive",
+        "whichever is longer"
+      ],
+      "source_citation": "7.5 Maintenance Documentation, Logs, and Archival | p. 6",
+      "priority": "A",
+      "classification_reason": "Mandatory GxP recording, verification, or record retention rule",
+      "disposition": "Included as essential training content"
+    }
+  ],
+  "relocated_references": [
+    {
+      "source_id": "M01-REQ-014",
+      "item_kind": "requirement",
+      "title": "References (8.0 References)",
+      "content": "ICH Q7 — Good Manufacturing Practice Guide for Active Pharmaceutical Ingredients (Section 5: Process Equipment). 21 CFR Part 211.67 — Equipment Cleaning and Maintenance. SOP-QA-012 — Deviation and Non-Conformance Management. SOP-QA-018 — Change Control Management and Requalification Impact Assessment. SOP-EHS-004 — Lockout/Tagout (LOTO) and Permit-to-Work Controls.",
+      "citation": "8.0 References | p. 6",
+      "classification_reason": "Non-operational regulatory/related-document reference list",
+      "disposition": "Relocated to supporting reference material"
+    },
+    {
+      "source_id": "FORM-ENG-047-A",
+      "item_kind": "annexure",
+      "title": "Equipment Routine Preventive Maintenance",
+      "content": "[FORM-ENG-047-A] (blank_form) — Equipment Routine Preventive Maintenance",
+      "citation": "Annexure 1 FORM-ENG-047-A: Equipment Routine Preventive Maintenance | p. 6",
+      "classification_reason": "Controlled blank_form annexure relocated cleanly to supporting reference index",
+      "disposition": "Relocated to supporting reference material"
+    },
+    {
+      "source_id": "FORM-ENG-047-B",
+      "item_kind": "annexure",
+      "title": "Equipment Maintenance History Card (Blank",
+      "content": "[FORM-ENG-047-B] (blank_form) — Equipment Maintenance History Card (Blank",
+      "citation": "Annexure 2 FORM-ENG-047-B: Equipment Maintenance History Card (Blank | p. 7",
+      "classification_reason": "Controlled blank_form annexure relocated cleanly to supporting reference index",
+      "disposition": "Relocated to supporting reference material"
+    }
+  ]
+}

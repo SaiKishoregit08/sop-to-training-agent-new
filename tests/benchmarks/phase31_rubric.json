@@ -1,0 +1,7 @@
+{
+  "version": "1.0",
+  "criteria": ["instructional organization","semantic grouping","presentation flow","title quality","readability","visual suitability","information hierarchy","professional design","source fidelity","external prompt usability"],
+  "scale": {"1":"unsafe or unusable","2":"major revision","3":"adequate with edits","4":"professional and usable","5":"exceptional and source faithful"},
+  "acceptance": {"minimum_mean":4,"critical_errors_max":0,"grouping_and_organization":"demonstrable improvement","readability_and_source_clarity":"no material degradation"},
+  "technical": {"minimum_verified_delivery":0.95,"protected_retention":1,"maximum_requirements_per_slide":5,"minimum_repair_recovery":0.95,"minimum_fresh_first_pass":0.95,"minimum_avoidable_singleton_reduction":0.5}
+}

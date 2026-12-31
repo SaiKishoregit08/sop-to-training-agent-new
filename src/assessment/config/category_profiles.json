@@ -1,0 +1,94 @@
+{
+  "config_version": "1.0.0",
+  "config_status": "POC_DEFAULT_PENDING_SME_REVIEW",
+  "notice": "Only C05/T05 (Manufacturing and Laboratory) is verified in repository samples. C01-C04 and C06-C08 inherit 'default' pending canonical taxonomy definitions from the Classification Engine team.",
+  "default_profile": {
+    "profile_id": "default_universal_sop",
+    "description": "Universal SOP assessment rules applicable across all eight SOP categories.",
+    "class_priority_offsets": {},
+    "extra_keyword_rules": {},
+    "tr_practical_class_overrides": {}
+  },
+  "categories": {
+    "C01": {
+      "profile_id": "C01_fallback_default",
+      "structure_code": "T01",
+      "category_name": "UNSPECIFIED_PENDING_CLASSIFICATION_TAXONOMY",
+      "inherits": "default_profile",
+      "profile_status": "FALLBACK_TO_DEFAULT_PENDING_TAXONOMY"
+    },
+    "C02": {
+      "profile_id": "C02_fallback_default",
+      "structure_code": "T02",
+      "category_name": "UNSPECIFIED_PENDING_CLASSIFICATION_TAXONOMY",
+      "inherits": "default_profile",
+      "profile_status": "FALLBACK_TO_DEFAULT_PENDING_TAXONOMY"
+    },
+    "C03": {
+      "profile_id": "C03_fallback_default",
+      "structure_code": "T03",
+      "category_name": "UNSPECIFIED_PENDING_CLASSIFICATION_TAXONOMY",
+      "inherits": "default_profile",
+      "profile_status": "FALLBACK_TO_DEFAULT_PENDING_TAXONOMY"
+    },
+    "C04": {
+      "profile_id": "C04_fallback_default",
+      "structure_code": "T04",
+      "category_name": "UNSPECIFIED_PENDING_CLASSIFICATION_TAXONOMY",
+      "inherits": "default_profile",
+      "profile_status": "FALLBACK_TO_DEFAULT_PENDING_TAXONOMY"
+    },
+    "C05": {
+      "profile_id": "C05_manufacturing_laboratory",
+      "structure_code": "T05",
+      "category_name": "Manufacturing and Laboratory",
+      "inherits": "default_profile",
+      "profile_status": "ACTIVE_POC_DEFAULT",
+      "class_priority_offsets": {
+        "safety_compliance": 3,
+        "decision_exception": 2,
+        "critical_parameter": 2
+      },
+      "extra_keyword_rules": {
+        "safety_compliance": [
+          {
+            "id": "c05_gxp_safety",
+            "pattern": "\\b(cleanroom|grade d/c|grade d|nsf h1|usp class vi|zero-energy|air-flush|mix-up|cross-contamination)\\b",
+            "weight": 0.15
+          }
+        ],
+        "critical_parameter": [
+          {
+            "id": "c05_gxp_params",
+            "pattern": "\\b(hepa|differential pressure|frl|cold-chain|gel-pack|data logger|torque wrench|ir thermometer|check-scale)\\b",
+            "weight": 0.10
+          }
+        ]
+      },
+      "tr_practical_class_overrides": {
+        "TR4": ["safety_compliance", "procedural_sequence", "decision_exception", "critical_parameter"]
+      }
+    },
+    "C06": {
+      "profile_id": "C06_fallback_default",
+      "structure_code": "T06",
+      "category_name": "UNSPECIFIED_PENDING_CLASSIFICATION_TAXONOMY",
+      "inherits": "default_profile",
+      "profile_status": "FALLBACK_TO_DEFAULT_PENDING_TAXONOMY"
+    },
+    "C07": {
+      "profile_id": "C07_fallback_default",
+      "structure_code": "T07",
+      "category_name": "UNSPECIFIED_PENDING_CLASSIFICATION_TAXONOMY",
+      "inherits": "default_profile",
+      "profile_status": "FALLBACK_TO_DEFAULT_PENDING_TAXONOMY"
+    },
+    "C08": {
+      "profile_id": "C08_fallback_default",
+      "structure_code": "T08",
+      "category_name": "UNSPECIFIED_PENDING_CLASSIFICATION_TAXONOMY",
+      "inherits": "default_profile",
+      "profile_status": "FALLBACK_TO_DEFAULT_PENDING_TAXONOMY"
+    }
+  }
+}

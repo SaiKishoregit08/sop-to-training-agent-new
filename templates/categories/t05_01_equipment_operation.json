@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.2.0",
+  "document_metadata": {
+    "sop_id": "TEMPLATE-T05-01",
+    "title": "Equipment Operation Category Template",
+    "version": "1.0",
+    "effective_date": null,
+    "department": "Manufacturing and Laboratory",
+    "total_pages": 1,
+    "source_filename": "t05_01_equipment_operation.json",
+    "source_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "extraction_provenance": {
+    "parser": "template",
+    "extracted_at": null,
+    "extractor_version": "1.2.0",
+    "model_id": null
+  },
+  "classification": {
+    "category_code": "C05",
+    "structure_code": "T05",
+    "category_name": "Manufacturing and Laboratory",
+    "subcategory_code": "T05-01",
+    "subcategory_name": "Equipment Operation",
+    "training_rigor": null,
+    "matched_topics": [],
+    "confidence": 1.0,
+    "rationale": "Validated template skeleton for T05-01 Equipment Operation."
+  },
+  "review_status": {
+    "approval_status": "UNKNOWN",
+    "approved_by": [],
+    "approval_date": null,
+    "is_training_eligible": false,
+    "watermark_required": true,
+    "blocking_reasons": [
+      "Static category template; not an approved SOP."
+    ]
+  },
+  "modules": [
+    {
+      "module_id": "M01",
+      "module_key": "equipment",
+      "module_title": "Equipment, Instruments & Operating Materials",
+      "requirements": []
+    },
+    {
+      "module_id": "M02",
+      "module_key": "safety",
+      "module_title": "Operational Safety, PPE & Hazards",
+      "requirements": []
+    },
+    {
+      "module_id": "M03",
+      "module_key": "pre_checks",
+      "module_title": "Pre-Operation Checks & Readiness",
+      "requirements": []
+    },
+    {
+      "module_id": "M04",
+      "module_key": "practical_sequence",
+      "module_title": "Equipment Operating Sequence",
+      "requirements": []
+    },
+    {
+      "module_id": "M05",
+      "module_key": "parameters",
+      "module_title": "Operating Parameters & Limits",
+      "requirements": []
+    },
+    {
+      "module_id": "M06",
+      "module_key": "controls",
+      "module_title": "Alarms, Deviations & Shutdown Controls",
+      "requirements": []
+    },
+    {
+      "module_id": "M07",
+      "module_key": "records",
+      "module_title": "Operation Records & Logs",
+      "requirements": []
+    }
+  ],
+  "annexures": [],
+  "visual_asset_manifest": [],
+  "warnings": []
+}

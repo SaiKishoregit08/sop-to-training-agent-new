@@ -1,0 +1,176 @@
+{
+  "authority": "Provisional engineering labels frozen before candidate scoring",
+  "cases": [
+    {
+      "id": "shared-heading",
+      "holdout": false,
+      "slides": [
+        {
+          "title": "Equipment inspection",
+          "wording": "Verify the inlet screen is clean.",
+          "anchor": "inlet screen"
+        },
+        {
+          "title": "Equipment inspection",
+          "wording": "Inspect the drive belt for wear.",
+          "anchor": "drive belt"
+        }
+      ]
+    },
+    {
+      "id": "different-activities",
+      "holdout": false,
+      "slides": [
+        {
+          "title": "Procedure",
+          "wording": "Attach the intake label before sealing the tote.",
+          "anchor": "intake label"
+        },
+        {
+          "title": "Procedure",
+          "wording": "Check the transfer cart brakes.",
+          "anchor": "transfer cart brakes"
+        }
+      ]
+    },
+    {
+      "id": "scoped-safety",
+      "holdout": false,
+      "slides": [
+        {
+          "title": "Safety",
+          "wording": "Do not open the press guard while the platen is moving.",
+          "anchor": "while the platen is moving"
+        },
+        {
+          "title": "Safety",
+          "wording": "Do not release the pallet unless the retaining strap is fitted.",
+          "anchor": "unless the retaining strap is fitted"
+        }
+      ]
+    },
+    {
+      "id": "equipment-subject",
+      "holdout": false,
+      "slides": [
+        {
+          "title": "Pump operation",
+          "wording": "Inspect the pump inlet strainer.",
+          "anchor": "pump inlet strainer"
+        },
+        {
+          "title": "Pump operation",
+          "wording": "Record the pump outlet pressure.",
+          "anchor": "pump outlet pressure"
+        }
+      ]
+    },
+    {
+      "id": "role-duties",
+      "holdout": false,
+      "slides": [
+        {
+          "title": "Responsibilities",
+          "wording": "The shift lead shall sign the release sheet.",
+          "anchor": "shift lead"
+        },
+        {
+          "title": "Responsibilities",
+          "wording": "The technician shall record the alignment result.",
+          "anchor": "technician"
+        }
+      ]
+    },
+    {
+      "id": "definition-and-action",
+      "holdout": false,
+      "slides": [
+        {
+          "title": "Receiving overview",
+          "wording": "An acceptance seal identifies an approved container.",
+          "anchor": "acceptance seal"
+        },
+        {
+          "title": "Receiving overview",
+          "wording": "Verify the acceptance seal before opening the container.",
+          "anchor": "verify the acceptance seal"
+        }
+      ]
+    },
+    {
+      "id": "records",
+      "holdout": false,
+      "slides": [
+        {
+          "title": "Documentation",
+          "wording": "Record the calibration tag in the fixture index.",
+          "anchor": "fixture index"
+        },
+        {
+          "title": "Documentation",
+          "wording": "Retain the calibration certificate in the archive.",
+          "anchor": "calibration certificate"
+        }
+      ]
+    },
+    {
+      "id": "generic-title",
+      "holdout": false,
+      "slides": [
+        {
+          "title": "Instructions",
+          "wording": "Consult the tubing compatibility chart for a replacement fitting.",
+          "anchor": "tubing compatibility chart"
+        }
+      ]
+    },
+    {
+      "id": "justified-repetition",
+      "holdout": false,
+      "slides": [
+        {
+          "title": "Vent indicator status",
+          "wording": "Observe the vent indicator while the tray cools.",
+          "anchor": "vent indicator"
+        },
+        {
+          "title": "Vent indicator status",
+          "wording": "Observe the vent indicator while the tray cools.",
+          "anchor": "vent indicator"
+        }
+      ]
+    },
+    {
+      "id": "no-new-requirement",
+      "holdout": false,
+      "slides": [
+        {
+          "title": "Operation",
+          "wording": "The illustrated setup matrix may be consulted for optional background.",
+          "anchor": "may be consulted"
+        }
+      ]
+    },
+    {
+      "id": "holdout",
+      "holdout": true,
+      "slides": [
+        {
+          "title": "Sorting bay",
+          "wording": "Before moving a map drawer, verify the latch is fully closed.",
+          "anchor": "latch is fully closed"
+        },
+        {
+          "title": "Sorting bay",
+          "wording": "The archival clerk shall file the returned map in its assigned sleeve.",
+          "anchor": "archival clerk"
+        },
+        {
+          "title": "Sorting bay",
+          "wording": "Use the humidity log only for the photographic map cabinet.",
+          "anchor": "only for the photographic map cabinet"
+        }
+      ]
+    }
+  ]
+}

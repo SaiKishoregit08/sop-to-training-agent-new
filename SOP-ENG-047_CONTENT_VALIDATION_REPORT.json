@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0.0",
+  "sop_id": "SOP-ENG-047",
+  "passed": true,
+  "total_eligible_requirements": 54,
+  "covered_requirements": 54,
+  "essential_obligations_total": 46,
+  "essential_obligations_covered": 46,
+  "protected_facts_checked": 197,
+  "protected_facts_passed": 197,
+  "relocated_items_verified": 3,
+  "checks_performed": [
+    "disposition_completeness",
+    "essential_obligation_coverage",
+    "protected_fact_integrity",
+    "comparator_and_unit_fidelity",
+    "prohibition_and_exception_preservation",
+    "role_and_escalation_preservation",
+    "procedure_sequence_ordering",
+    "gamma_card_and_citation_presence",
+    "unsupported_quantity_guard",
+    "no_question_rule",
+    "supporting_reference_relocation"
+  ],
+  "findings": []
+}

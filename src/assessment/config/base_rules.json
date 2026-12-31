@@ -1,0 +1,507 @@
+{
+  "config_version": "1.0.0",
+  "config_status": "POC_DEFAULT_PENDING_SME_REVIEW",
+  "notice": "All classification weights, keyword patterns, TR/K/X strategies, Bloom distributions, and selection thresholds are configurable POC defaults subject to SME/QA approval.",
+  "content_classes": {
+    "ordered_classes": [
+      "safety_compliance",
+      "decision_exception",
+      "procedural_sequence",
+      "critical_parameter",
+      "documentation_record",
+      "role_responsibility",
+      "foundational_knowledge"
+    ],
+    "legacy_aliases": {
+      "safety_compliance": "safety",
+      "decision_exception": "decision",
+      "procedural_sequence": "procedure",
+      "critical_parameter": "parameter",
+      "documentation_record": "knowledge",
+      "role_responsibility": "knowledge",
+      "foundational_knowledge": "knowledge"
+    },
+    "min_primary_score": 0.25,
+    "fallback_class": "foundational_knowledge",
+    "secondary_min_score": 0.35,
+    "secondary_min_ratio_to_primary": 0.40,
+    "max_class_score": 1.0
+  },
+  "classification_signals": {
+    "module_key_weights": {
+      "safety": { "safety_compliance": 0.35 },
+      "controls": { "decision_exception": 0.35 },
+      "parameters": { "critical_parameter": 0.35 },
+      "practical_sequence": { "procedural_sequence": 0.35 },
+      "pre_checks": { "procedural_sequence": 0.25, "documentation_record": 0.10 },
+      "records": { "documentation_record": 0.35 },
+      "equipment": { "foundational_knowledge": 0.25 }
+    },
+    "presentation_weights": {
+      "decision_flowchart": { "decision_exception": 0.35 },
+      "warning_callout": { "safety_compliance": 0.25 },
+      "step_sequence": { "procedural_sequence": 0.30 },
+      "timeline_sla": { "critical_parameter": 0.25, "documentation_record": 0.20 },
+      "checklist": { "procedural_sequence": 0.20, "documentation_record": 0.15 },
+      "table": { "critical_parameter": 0.20 }
+    },
+    "structured_field_weights": {
+      "has_structured_parameters": { "critical_parameter": 0.30 },
+      "multi_structured_parameters_threshold": 2,
+      "multi_structured_parameters_bonus": { "critical_parameter": 0.05 },
+      "has_verbatim_limits_only": { "critical_parameter": 0.20 },
+      "has_failure_action_any_level": { "decision_exception": 0.40 },
+      "has_non_scope_exceptions": { "decision_exception": 0.30 },
+      "has_preconditions": { "procedural_sequence": 0.20, "decision_exception": 0.10 },
+      "has_responsible_role": { "role_responsibility": 0.35 }
+    },
+    "parameter_kind_weights": {
+      "escalation_deadline": { "decision_exception": 0.20, "critical_parameter": 0.10 },
+      "acceptance_criteria": { "decision_exception": 0.20, "critical_parameter": 0.10 },
+      "retention_period": { "documentation_record": 0.20, "critical_parameter": 0.10 },
+      "review_timeline": { "documentation_record": 0.15, "critical_parameter": 0.15 },
+      "temperature": { "critical_parameter": 0.15 },
+      "pressure": { "critical_parameter": 0.15 },
+      "weight": { "critical_parameter": 0.15 },
+      "percentage": { "critical_parameter": 0.15 },
+      "equipment_limit": { "critical_parameter": 0.15 },
+      "holding_time": { "critical_parameter": 0.15 },
+      "grace_period": { "critical_parameter": 0.15 },
+      "frequency": { "critical_parameter": 0.10 },
+      "duration": { "critical_parameter": 0.10 }
+    },
+    "keyword_caps": {
+      "safety_compliance": 0.45,
+      "decision_exception": 0.45,
+      "procedural_sequence": 0.45,
+      "critical_parameter": 0.30,
+      "documentation_record": 0.45,
+      "role_responsibility": 0.35,
+      "foundational_knowledge": 0.45
+    },
+    "keyword_rules": {
+      "safety_compliance": [
+        {
+          "id": "kw_prohibition_hazard",
+          "pattern": "\\b(never|prohibited|must not|hazard|zero-energy|lockout|tagout|loto|interlock|emergency-stop|ppe|safety shoes|goggles|gloves|coverall|spill kit|quarantine|reject|leaking|flammable|corrosive|hpapi|contamination)\\b",
+          "weight": 0.30
+        },
+        {
+          "id": "kw_safety_controls",
+          "pattern": "\\b(electrical isolators|danger tag|padlock|guard|safety data sheet|sds|secondary spill|carboys|solvent drums|airlock|door interlock)\\b",
+          "weight": 0.15
+        }
+      ],
+      "decision_exception": [
+        {
+          "id": "kw_conditional_escalation",
+          "pattern": "\\b(if |unless|fails to|exceeds|exceeded|drift|dropped|punctured|missing its|abort|halt|immediate hold|out of service|deviation|capa|change control|requalification|breakdown|excursion|disposition|retain the)\\b",
+          "weight": 0.35
+        },
+        {
+          "id": "kw_exception_boundary_action",
+          "pattern": "\\b(notify qa|qms event|qms deviation|escalat|quarantine cage|pending qa review|exempt|exception)\\b",
+          "weight": 0.15
+        }
+      ],
+      "procedural_sequence": [
+        {
+          "id": "kw_sequence_markers",
+          "pattern": "\\b(first|then|next|followed by|before starting|prior to opening|before opening|before commencing|until|upon arrival|handover|after completion)\\b",
+          "weight": 0.20
+        },
+        {
+          "id": "kw_execution_actions",
+          "pattern": "\\b(switch off|bleed|affix|reinstall|remove|restore|execute|de-dust|vacuum|wipe|double-tie|snap-lock|seal|transfer|stage|trial run)\\b",
+          "weight": 0.25
+        }
+      ],
+      "critical_parameter": [
+        {
+          "id": "kw_numeric_tolerance",
+          "pattern": "\\b(tolerance|grace window|calibration|calibrated|readability|deflection|torque|differential pressure|relative humidity|controlled room temperature|holding|within|not exceed|minimum of|at least|maximum of)\\b",
+          "weight": 0.20
+        }
+      ],
+      "documentation_record": [
+        {
+          "id": "kw_forms_records_gdp",
+          "pattern": "\\b(form-[a-z0-9-]+|checklist|history card|transfer log|logbook|21 cfr part 11|electronic signature|handwritten|permanent blue or black ink|counter-sign|archive|retain|retention|wms|erp|printout|coa|certificate of analysis|record)\\b",
+          "weight": 0.35
+        },
+        {
+          "id": "kw_tags_labels",
+          "pattern": "\\b(status label|status tag|identification label|placard|reconciliation|audit)\\b",
+          "weight": 0.15
+        }
+      ],
+      "role_responsibility": [
+        {
+          "id": "kw_role_ownership",
+          "pattern": "\\b(supervisor|technician|operator|material handler|quality assurance|qa|ehs|user department)\\b",
+          "weight": 0.25
+        }
+      ],
+      "foundational_knowledge": [
+        {
+          "id": "kw_purpose_scope_definitions",
+          "pattern": "\\b(this sop establishes|this sop defines|this sop applies to|purpose|scope|annual pm master schedule|covered equipment|cleanroom pallets must be|cleanroom transfer trolleys must be)\\b",
+          "weight": 0.30
+        }
+      ]
+    },
+    "disambiguation_rules": {
+      "scope_section_pattern": "^(1\\.0|2\\.0)\\b|\\b(purpose|scope|applicability)\\b",
+      "scope_exception_pattern": "\\b(does not govern|does not cover|is not covered|excluded from|restricted to external)\\b",
+      "scope_adjustments": {
+        "foundational_knowledge": 0.45,
+        "decision_exception": -0.50,
+        "safety_compliance": -0.15
+      },
+      "purpose_intro_section_pattern": "^1\\.0\\b|\\bpurpose\\b",
+      "purpose_intro_adjustments": {
+        "foundational_knowledge": 0.65,
+        "safety_compliance": -0.35,
+        "decision_exception": -0.35
+      },
+      "exception_prohibition_pattern": "\\b(never|prohibited|quarantine|rejected|must not)\\b",
+      "exception_prohibition_safety_boost": 0.15,
+      "records_module_keys": ["records"],
+      "records_step_sequence_suppression": -0.25,
+      "responsibility_group_pattern": "\\bresponsibilities\\b",
+      "responsibility_adjustments": {
+        "role_responsibility": 0.25,
+        "procedural_sequence": -0.25
+      },
+      "equipment_table_knowledge_boost": {
+        "module_key": "equipment",
+        "presentation": "table",
+        "foundational_knowledge": 0.15
+      }
+    }
+  },
+  "procedural_order_rules": {
+    "excluded_module_keys": ["records"],
+    "excluded_group_label_patterns": ["responsibilities", "purpose", "scope"],
+    "explicit_order_pattern": "\\b(first|then|next|followed by|before starting|prior to opening|before opening|before entering|before loading|before signaling|before energizing|upon satisfactory|until|step\\s*\\d+|sequentially|in order)\\b",
+    "conditional_gate_pattern": "^\\s*(if|unless|whenever)\\b",
+    "parallel_clause_separator": ";",
+    "imperative_action_verbs": [
+      "switch", "bleed", "close", "affix", "test", "open", "roll", "wait",
+      "verify", "inspect", "place", "move", "vacuum", "wipe", "double-tie",
+      "snap-lock", "apply", "attach", "reinstall", "remove", "restore",
+      "execute", "download", "review", "halt", "contain", "quarantine",
+      "log", "seal", "confirm", "count", "record", "check", "notify",
+      "complete", "clean", "wear", "don", "adjust", "replace", "segregate",
+      "return", "transfer", "tighten", "drain", "monitor"
+    ],
+    "min_action_clauses_with_explicit_marker": 3,
+    "min_action_clauses_without_explicit_marker": 3
+  },
+  "question_type_rules": {
+    "supported_types": ["single_choice", "multiple_select", "scenario", "sequence", "short_answer"],
+    "multi_item_pattern": "(,|; and |\\band\\b)",
+    "min_multi_items_for_multiselect": 3,
+    "rules": [
+      {
+        "id": "qt_decision_scenario",
+        "primary": ["decision_exception"],
+        "question_type": "scenario",
+        "rationale": "Conditional trigger, excursion, or failure escalation best assessed via operational scenario."
+      },
+      {
+        "id": "qt_param_with_decision_scenario",
+        "primary": ["critical_parameter"],
+        "secondary": ["decision_exception"],
+        "question_type": "scenario",
+        "rationale": "Critical limit paired with failure/hold escalation action requires applied scenario judgment."
+      },
+      {
+        "id": "qt_safety_procedural_sequence",
+        "primary": ["safety_compliance", "procedural_sequence"],
+        "requires_procedural_order": true,
+        "question_type": "sequence",
+        "rationale": "Source establishes an explicit multi-step execution or LOTO isolation order."
+      },
+      {
+        "id": "qt_safety_decision_scenario",
+        "primary": ["safety_compliance"],
+        "secondary": ["decision_exception"],
+        "question_type": "scenario",
+        "rationale": "Safety rule paired with hazard/excursion response assessed via scenario."
+      },
+      {
+        "id": "qt_safety_multiselect",
+        "primary": ["safety_compliance"],
+        "requires_multi_item": true,
+        "question_type": "multiple_select",
+        "rationale": "Multiple safety prohibitions, PPE items, or containment controls in requirement."
+      },
+      {
+        "id": "qt_safety_single",
+        "primary": ["safety_compliance"],
+        "question_type": "single_choice",
+        "rationale": "Single focused safety requirement."
+      },
+      {
+        "id": "qt_proc_no_order_multiselect",
+        "primary": ["procedural_sequence"],
+        "requires_procedural_order": false,
+        "requires_multi_item": true,
+        "question_type": "multiple_select",
+        "rationale": "Checklist/verification items without strict sequential order assessed via multiple_select."
+      },
+      {
+        "id": "qt_proc_no_order_single",
+        "primary": ["procedural_sequence"],
+        "requires_procedural_order": false,
+        "question_type": "single_choice",
+        "rationale": "Single-action check without multi-step sequence assessed via single_choice."
+      },
+      {
+        "id": "qt_param_multi_limit",
+        "primary": ["critical_parameter"],
+        "min_structured_parameters": 2,
+        "min_rigor": "TR3",
+        "question_type": "multiple_select",
+        "rationale": "Multiple distinct quantitative limits/conditions under TR3+ rigor."
+      },
+      {
+        "id": "qt_param_single",
+        "primary": ["critical_parameter"],
+        "question_type": "single_choice",
+        "rationale": "Exact numeric threshold, frequency, or tolerance best assessed via single_choice."
+      },
+      {
+        "id": "qt_doc_multiselect",
+        "primary": ["documentation_record", "role_responsibility"],
+        "requires_multi_item": true,
+        "question_type": "multiple_select",
+        "rationale": "Multiple required log fields, signatures, or role duties."
+      },
+      {
+        "id": "qt_default_single",
+        "primary": ["documentation_record", "role_responsibility", "foundational_knowledge"],
+        "question_type": "single_choice",
+        "rationale": "Foundational knowledge, single SLA, or role fact assessed via single_choice."
+      }
+    ]
+  },
+  "priority_rules": {
+    "k_weights": {
+      "K4": 40,
+      "K3": 30,
+      "K2": 20,
+      "K1": 10
+    },
+    "class_risk_weights": {
+      "safety_compliance": 45,
+      "decision_exception": 42,
+      "critical_parameter": 32,
+      "procedural_sequence": 28,
+      "documentation_record": 22,
+      "role_responsibility": 18,
+      "foundational_knowledge": 12
+    },
+    "signal_bonuses": {
+      "has_failure_action": 10,
+      "warning_callout": 8,
+      "decision_flowchart": 10,
+      "has_structured_parameters": 6,
+      "has_non_scope_exceptions": 6,
+      "secondary_risk_class": 6
+    },
+    "secondary_risk_classes": ["safety_compliance", "decision_exception", "critical_parameter"],
+    "max_heuristic_score_when_k_missing": 95,
+    "tier_thresholds": {
+      "CRITICAL": 85,
+      "HIGH": 65,
+      "MEDIUM": 40,
+      "LOW": 0
+    },
+    "tier_to_legacy_priority": {
+      "CRITICAL": 3,
+      "HIGH": 3,
+      "MEDIUM": 2,
+      "LOW": 1
+    },
+    "k_to_coverage_mandate": {
+      "K4": "MANDATORY",
+      "K3": "HIGH",
+      "K2": "STANDARD",
+      "K1": "LOW"
+    }
+  },
+  "complexity_and_difficulty_rules": {
+    "x_tier_difficulty_targets": {
+      "X1": { "basic": 0.80, "intermediate": 0.20, "advanced": 0.00 },
+      "X2": { "basic": 0.40, "intermediate": 0.50, "advanced": 0.10 },
+      "X3": { "basic": 0.15, "intermediate": 0.55, "advanced": 0.30 },
+      "X4": { "basic": 0.00, "intermediate": 0.40, "advanced": 0.60 }
+    },
+    "x_tier_base_index": {
+      "X1": 0,
+      "X2": 1,
+      "X3": 2,
+      "X4": 3
+    },
+    "structural_proxy_thresholds": {
+      "advanced_min_index": 4,
+      "advanced_compound_min_index": 3,
+      "advanced_compound_min_params": 2,
+      "intermediate_min_index": 1
+    },
+    "advanced_eligible_classes": ["decision_exception", "safety_compliance", "critical_parameter", "procedural_sequence"]
+  },
+  "bloom_rules": {
+    "levels": ["Remember", "Understand", "Apply", "Analyze", "Evaluate"],
+    "verbs": {
+      "Remember": ["identify", "state", "recall", "recognize"],
+      "Understand": ["explain", "distinguish", "interpret", "summarize"],
+      "Apply": ["execute", "sequence", "demonstrate", "verify"],
+      "Analyze": ["diagnose", "differentiate", "determine escalation", "trace"],
+      "Evaluate": ["assess impact", "prioritize disposition", "judge compliance", "justify hold"]
+    },
+    "class_bloom_map": {
+      "foundational_knowledge": { "default": "Understand", "low": "Remember", "high": "Understand" },
+      "role_responsibility": { "default": "Understand", "low": "Remember", "high": "Apply" },
+      "documentation_record": { "default": "Understand", "low": "Remember", "high": "Apply" },
+      "critical_parameter": { "default": "Apply", "low": "Understand", "high": "Analyze" },
+      "procedural_sequence": { "default": "Apply", "low": "Understand", "high": "Analyze" },
+      "safety_compliance": { "default": "Apply", "low": "Understand", "high": "Analyze" },
+      "decision_exception": { "default": "Analyze", "low": "Apply", "high": "Evaluate" }
+    }
+  },
+  "training_rigor_strategies": {
+    "TR1": {
+      "label": "Awareness / Read and Acknowledge",
+      "min_count": 5,
+      "base_count": 6,
+      "max_count": 10,
+      "practical_required": false,
+      "practical_eligible_classes": [],
+      "bloom_target_ratios": { "Remember": 0.50, "Understand": 0.40, "Apply": 0.10, "Analyze": 0.00, "Evaluate": 0.00 },
+      "difficulty_target_ratios": { "basic": 0.80, "intermediate": 0.20, "advanced": 0.00 }
+    },
+    "TR2": {
+      "label": "Foundational Understanding",
+      "min_count": 8,
+      "base_count": 10,
+      "max_count": 15,
+      "practical_required": false,
+      "practical_eligible_classes": [],
+      "bloom_target_ratios": { "Remember": 0.30, "Understand": 0.40, "Apply": 0.25, "Analyze": 0.05, "Evaluate": 0.00 },
+      "difficulty_target_ratios": { "basic": 0.50, "intermediate": 0.40, "advanced": 0.10 }
+    },
+    "TR3": {
+      "label": "Standard Operational Competency",
+      "min_count": 12,
+      "base_count": 15,
+      "max_count": 22,
+      "practical_required": false,
+      "practical_eligible_classes": ["safety_compliance", "procedural_sequence"],
+      "bloom_target_ratios": { "Remember": 0.15, "Understand": 0.25, "Apply": 0.40, "Analyze": 0.15, "Evaluate": 0.05 },
+      "difficulty_target_ratios": { "basic": 0.30, "intermediate": 0.50, "advanced": 0.20 }
+    },
+    "TR4": {
+      "label": "High-Rigor GxP Execution",
+      "min_count": 16,
+      "base_count": 20,
+      "max_count": 34,
+      "practical_required": true,
+      "practical_eligible_classes": ["safety_compliance", "procedural_sequence", "decision_exception"],
+      "bloom_target_ratios": { "Remember": 0.10, "Understand": 0.20, "Apply": 0.35, "Analyze": 0.25, "Evaluate": 0.10 },
+      "difficulty_target_ratios": { "basic": 0.15, "intermediate": 0.55, "advanced": 0.30 }
+    },
+    "TR5": {
+      "label": "Maximum Rigor / Critical Qualification",
+      "min_count": 22,
+      "base_count": 26,
+      "max_count": 38,
+      "practical_required": true,
+      "practical_eligible_classes": ["safety_compliance", "procedural_sequence", "decision_exception", "critical_parameter"],
+      "bloom_target_ratios": { "Remember": 0.05, "Understand": 0.15, "Apply": 0.30, "Analyze": 0.30, "Evaluate": 0.20 },
+      "difficulty_target_ratios": { "basic": 0.05, "intermediate": 0.45, "advanced": 0.50 }
+    }
+  },
+  "dynamic_quantity_rules": {
+    "default_reference_pool_size": 45,
+    "size_factor_min": 0.75,
+    "size_factor_max": 1.35,
+    "coverage_driven_planning": true,
+    "coverage_target_classes": ["safety_compliance", "decision_exception", "critical_parameter", "procedural_sequence"],
+    "important_procedural_min_score": 34,
+    "k_present_multiplier": {
+      "K4": 1.15,
+      "K3": 1.05,
+      "K2": 1.00,
+      "K1": 0.85
+    },
+    "hard_cap": 40,
+    "tr_conflict_resolution_options": [
+      "Increase training_rigor_strategies.<TR>.max_count in src/assessment/config/base_rules.json when comprehensive written coverage is required.",
+      "Route physical execution/inspection checks (safety_compliance, procedural_sequence, critical_parameter) into PRACTICAL_ONLY verification within practical_checklist_candidates.",
+      "Split long SOP assessments into Part A (Safety & Critical Limits) and Part B (Operations & Records) or consolidate verified-equivalent near-duplicates."
+    ]
+  },
+  "content_coverage_rules": {
+    "full_coverage_min_score": 0.70,
+    "clause_token_overlap_threshold": 0.35,
+    "exception_token_overlap_threshold": 0.35,
+    "equivalence_min_jaccard": 0.75
+  },
+  "deduplication_rules": {
+    "near_duplicate_jaccard_threshold": 0.78,
+    "stopwords": [
+      "a", "an", "and", "are", "as", "at", "be", "by", "for", "from", "in",
+      "into", "is", "it", "of", "on", "or", "the", "to", "with", "all", "any",
+      "must", "shall", "should", "that", "this"
+    ]
+  },
+  "validation_rules": {
+    "near_duplicate_stem_jaccard_threshold": 0.78,
+    "min_choice_options_recommended": 3,
+    "min_choice_options_required": 2,
+    "min_evidence_quote_chars": 12,
+    "require_multiselect_distractor": true,
+    "max_regeneration_attempts": 2,
+    "forbidden_distractor_patterns": [
+      "\\ball of the above\\b",
+      "\\bnone of the above\\b",
+      "\\boption\\s+[a-d1-4]\\b",
+      "\\bboth\\s+[a-d]\\s+and\\s+[a-d]\\b"
+    ],
+    "semantic_validation_rules": {
+      "min_stem_words": 4,
+      "min_verbatim_distractor_tokens": 7,
+      "min_answer_evidence_token_overlap": 0.30,
+      "ambiguous_stem_pattern": "\\b(this requirement|these rules|the above|do something)\\b",
+      "trigger_finding_stem_pattern": "\\b(which findings?|what findings?|which triggers?|which conditions? trigger|which observations? indicate|which findings? trigger)\\b",
+      "action_stem_pattern": "\\b(what (should be done|action|disposition|escalation|response) (is|are) required|which (actions?|disposition|response) (apply|applies|is required|are required|comply)|what must occur)\\b",
+      "purpose_or_definition_stem_pattern": "\\b(stated purpose|what does this sop establish|scope of this sop|intended purpose)\\b",
+      "role_stem_pattern": "\\b(which (two )?roles?|who is responsible|whose responsibility)\\b",
+      "imperative_response_verbs": [
+        "abort", "halt", "stop", "retain", "notify", "initiate", "quarantine",
+        "tag", "place", "move", "replace", "adjust", "escalate", "affix",
+        "log", "defer", "continue", "accept", "return", "complete", "document", "perform"
+      ],
+      "distractor_invalidating_pattern": "\\b(not|never|uncalibrated|without|skip|omit|ignore|expired|room-temperature|household|standard cardboard|only|always|all|except|exceed|below|outside)\\b",
+      "scenario_situational_pattern": "\\b(during|at receiving|on arrival|preparing|completed|shows|records?|measures?|weighs?|exceeds?|drops? below|cannot be|is punctured|is damaged|is found|experiences|unplanned breakdowns?|you are|the same equipment|a container|a batch|a transfer|a routine pm|quarterly pm|annual pm|an? (operator|technician|inspector|unit|pallet|logger|check|pm|inspection|module|belt|equipment)|if\\s+|when\\s+|has been)\\b",
+      "explicit_sequence_stem_pattern": "\\b(arrange|put in order|correct sequence)\\b",
+      "plural_select_stem_pattern": "\\bwhich (two|three|actions|conditions|items|records|specifications|responsibilities|practices|containers|findings)\\b"
+    },
+    "cognitive_demand_rules": {
+      "allow_controlled_blueprint_reconciliation": true,
+      "factual_recall_stem_pattern": "^(what|when|how long|which two)\\b|^\\s*(before|on what)\\b.*\\bmust\\b|\\b(stated purpose|what does this sop establish|maximum time allowed|permitted.*hold time|what date-validity condition|what is the required)\\b",
+      "conceptual_understand_stem_pattern": "\\b(which outcome is the stated purpose|which responsibilities|which conditions prohibit|which records|which information must be entered|which equipment features|which ppe|for which materials|what must be confirmed before|interpret)\\b",
+      "operational_apply_stem_pattern": "\\b(you are preparing|before (using|removing|opening|entering|loading)|when (moving|handling|performing|preparing|staging)|which (placement|setup|configuration|practices?|actions?|handling decisions?|permit actions?|staging arrangement|verification|conditions?|specifications?|containers?|status-label)s? (must|comply|complies|is required|are required|must be|applies?|apply|satisfy)|conclude about|arrange|sequence|is being considered for return|has been qa-rejected|how long.*if|which handling arrangement)\\b",
+      "diagnostic_case_event_pattern": "\\b(takes \\d+|completed \\d+|performed \\d+|records \\d+|measures \\d+|dropped below|exceeds|exceeding|is punctured|has (?:one|two|three|four|five|\\d+) unplanned breakdowns?|non-like-for-like|weighing more than|outside \\d+|was outside)\\b",
+      "recall_stem_pattern": "^(what|when|which two|list|name|state)\\b|\\b(minimum|maximum|retention period|conditioning period)\\b",
+      "understand_stem_pattern": "\\b(interpretation|intended to prevent|responsibilities|which records|which information)\\b",
+      "analysis_case_pattern": "\\b(measures|records|weighs|exceeds|below|beyond|after the|during a|is found|non-like-for-like|experiences \\d+)\\b",
+      "evaluation_compound_pattern": "\\b(and\\b.*\\b(measures|exceeds|below|deflection|days|minutes)|both\\b|disposition|escalation|within \\d+.*and)\\b"
+    },
+    "require_module_coverage": true,
+    "block_release_on_incomplete_mandatory_coverage": true
+  }
+}

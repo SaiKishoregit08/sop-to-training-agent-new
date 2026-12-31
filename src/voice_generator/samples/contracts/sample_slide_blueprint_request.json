@@ -1,0 +1,57 @@
+{
+  "blueprint": {
+    "schema_version": "1.0.0",
+    "presentation_id": "EXT-PPT-SOP-ENG-047-SINGLE",
+    "sop_id": "SOP-ENG-047",
+    "title": "Routine Preventive Maintenance and Periodic Equipment Inspection",
+    "version": "3.0",
+    "approval_status": "APPROVED",
+    "is_training_sop": true,
+    "slides": [
+      {
+        "slide_id": "slide-001",
+        "slide_number": 1,
+        "slide_title": "Safety Isolation and Routine Inspection",
+        "slide_role": "module",
+        "module_id": "M02",
+        "elements": [
+          {
+            "element_id": "slide-001:el-01",
+            "element_type": "safety_warning",
+            "content": "Isolate electrical, pneumatic, and utility energy sources and apply personal LOTO devices before opening equipment guards.",
+            "reading_order": 1,
+            "req_ids": ["M02-REQ-001"],
+            "source_refs": [{"section": "5.1 — Energy Isolation", "page": 3}],
+            "coordinates": {"x": 548640, "y": 1353312, "width": 11091672, "height": 1200000, "unit": "emu"}
+          },
+          {
+            "element_id": "slide-001:el-02",
+            "element_type": "table_row",
+            "content": {
+              "Equipment": "EQ-PRD-014 Rotary Tablet Press",
+              "Torque": "25 Nm (+/- 2 Nm)",
+              "Grace Window": "+/- 5 days"
+            },
+            "reading_order": 2,
+            "req_ids": ["M05-REQ-001"],
+            "source_refs": [{"section": "7.3 — Maintenance Frequencies", "page": 4}]
+          },
+          {
+            "element_id": "slide-001:el-03",
+            "element_type": "checklist",
+            "content": [
+              "Confirm equipment is idle and batch-free",
+              "Verify calibration sticker validity on torque wrench"
+            ],
+            "reading_order": 3,
+            "req_ids": ["M03-REQ-001"],
+            "source_refs": [{"section": "6.1 — Pre-Maintenance Readiness", "page": 3}]
+          }
+        ]
+      }
+    ]
+  },
+  "granularity": "element",
+  "narration_mode": "deterministic",
+  "include_mp3": true
+}

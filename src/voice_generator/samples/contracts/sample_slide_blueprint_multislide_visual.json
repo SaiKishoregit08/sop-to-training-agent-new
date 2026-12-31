@@ -1,0 +1,67 @@
+{
+  "blueprint": {
+    "schema_version": "1.0.0",
+    "presentation_id": "EXT-PPT-MULTISLIDE-VISUAL-001",
+    "sop_id": "SOP-ENG-047",
+    "title": "Routine Preventive Maintenance and Periodic Equipment Inspection",
+    "version": "3.0",
+    "approval_status": "APPROVED",
+    "is_training_sop": true,
+    "slides": [
+      {
+        "slide_id": "slide-001",
+        "slide_number": 1,
+        "slide_title": "Course Overview",
+        "slide_role": "title",
+        "elements": [
+          {
+            "element_id": "slide-001:el-01",
+            "element_type": "title",
+            "content": "Routine Preventive Maintenance and Periodic Equipment Inspection",
+            "reading_order": 1,
+            "req_ids": [],
+            "source_refs": [{"section": "1.0 — Purpose", "page": 1}]
+          }
+        ]
+      },
+      {
+        "slide_id": "slide-002",
+        "slide_number": 2,
+        "slide_title": "Procedure Steps and Visual Reference",
+        "slide_role": "module",
+        "module_id": "M04",
+        "elements": [
+          {
+            "element_id": "slide-002:el-01",
+            "element_type": "procedure_step",
+            "content": "Inspect drive belts, elastomeric gaskets, and housing seals on EQ-PRD-014 for wear or residue.",
+            "reading_order": 1,
+            "req_ids": ["M04-REQ-001"],
+            "source_refs": [{"section": "7.2 — Inspection Sequence", "page": 4}]
+          },
+          {
+            "element_id": "slide-002:el-02",
+            "element_type": "diagram",
+            "content": "",
+            "visual_description": "Seal Assembly Checkpoints showing drive belt tension gauge and housing gasket seat.",
+            "caption": "Figure 1: Seal Assembly Checkpoints",
+            "reading_order": 2,
+            "req_ids": ["M04-REQ-001"],
+            "source_refs": [{"section": "7.2 — Inspection Sequence", "page": 4}]
+          },
+          {
+            "element_id": "slide-002:el-03",
+            "element_type": "image",
+            "content": "",
+            "reading_order": 3,
+            "req_ids": [],
+            "source_refs": []
+          }
+        ]
+      }
+    ]
+  },
+  "granularity": "element",
+  "narration_mode": "deterministic",
+  "include_mp3": true
+}

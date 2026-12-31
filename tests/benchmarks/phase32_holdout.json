@@ -1,0 +1,26 @@
+{
+  "document": "rack-verification",
+  "purpose": "Inspect and release a rack using documented controls",
+  "items": [
+    ["A ready rack means a rack with all retaining pins engaged.", "teach", "Understand"],
+    ["The technician must verify a ready rack before loading the tray.", "teach", "Perform"],
+    ["The technician must consult the load chart before loading the tray.", "teach", "Perform"],
+    ["While loading the tray, monitor the positioning indicator.", "teach", "Perform"],
+    ["Never unlock the guard unless the drive has been isolated.", "teach", "Avoid"],
+    ["Check the guide clearance against the 12 mm minimum.", "teach", "Recognize"],
+    ["Record the measured guide clearance in the inspection register.", "teach", "Document"],
+    ["The supervisor shall verify the release seal.", "teach", "Perform"],
+    ["The supervisor shall record the release seal in the release register.", "teach", "Document"],
+    ["After closing the intake cover, inspect the latch.", "teach", "Perform"],
+    ["If the indicator fails, stop the tray and notify the lead.", "teach", "Respond"],
+    ["Keep the fixture engaged unless the designated inspector authorizes release.", "teach", "Distinguish"],
+    ["Open the staging gate.", "review", null],
+    ["Do not open the staging gate.", "review", null],
+    ["An optional equipment atlas is available for comparison.", "reference", null],
+    ["Former typography credits.", "exclude", null]
+  ],
+  "required_pairs": [[1,2],[2,3],[6,7],[8,9]],
+  "allowed_extra_pairs": [[1,3],[2,4],[3,4],[1,4]],
+  "isolated": [5,12],
+  "forbidden_pairs": [[4,11],[7,9],[5,12]]
+}

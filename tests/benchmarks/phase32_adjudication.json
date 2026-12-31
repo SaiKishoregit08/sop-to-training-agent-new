@@ -1,0 +1,19 @@
+{
+  "origin": "Provisional source-based annotations by the implementation assistant. No human adjudication.",
+  "required_pairs": {
+    "track-north": [[1,2],[2,6],[3,4]],
+    "alignment-north": [[3,6]],
+    "panel-north": [[1,2]],
+    "fixture-return": [[1,2]],
+    "chamber-preparation": [[1,2],[2,6]]
+  },
+  "allowed_extra_pairs": {"track-north":[[1,6]],"chamber-preparation":[[1,6]]},
+  "isolated": {"chamber-preparation":[3],"panel-north":[5]},
+  "scoring": "Measure assertions only on explicitly annotated cases. Extra pairs on these cases are conservatively scored as unconfirmed. Compare all slide counts separately.",
+  "optimizer": "Require a direct source witness per neighboring pair or a single verified common anchor, then minimize fixed slide overhead, density above 105 words and weaker pair witnesses. Compare with a certified conservative option. Stable source order remains authoritative except for previously validated preparation moves.",
+  "rubric": {
+    "criteria":["whole-lesson organization","semantic grouping","slide readability","instructional flow","source fidelity","safety context","title quality","visual suitability","professional design","external prompt usability"],
+    "scale":{"1":"unsafe or unusable","2":"major revision","3":"adequate with edits","4":"clear and usable","5":"excellent"},
+    "minimum_mean":4,"critical_errors_max":0,"required":"demonstrable grouping improvement with no material readability or source clarity degradation"
+  }
+}

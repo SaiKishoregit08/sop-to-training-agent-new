@@ -1,0 +1,93 @@
+{
+  "profile_version": "1.0.0",
+  "avatar_id": "professional_female_trainer",
+  "avatar_name": "Professional Female SOP Trainer",
+  "avatar_role": "Primary AI trainer and presenter who explains and guides learners through approved SOP content.",
+  "appearance": {
+    "presenter_persona": "Professional female AI trainer and pharmaceutical/laboratory educator",
+    "face_and_expression_base": "Friendly, approachable, attentive adult female presenter face",
+    "hairstyle": "Neat, professional hairstyle pulled cleanly away from the face",
+    "age_appearance": "Consistent mid-30s professional educator appearance",
+    "overall_visual_identity": "Polished, approachable, and trustworthy pharmaceutical and laboratory training presenter"
+  },
+  "clothing": {
+    "primary_attire": "White laboratory coat worn over clean, modest professional attire",
+    "accessories": "Minimal, non-distracting professional appearance with no unapproved props",
+    "consistency_note": "Retain the exact same white laboratory coat and inner attire in every scene"
+  },
+  "environment": {
+    "primary_setting": "Clean professional training environment with soft, uncluttered depth",
+    "fallback_setting": "Clean, bright neutral training studio backdrop",
+    "grounding_rule": "Use only physical settings and visual elements explicitly supported by the mapped scene content; never depict fictional equipment"
+  },
+  "personality": {
+    "traits": [
+      "Friendly",
+      "Confident",
+      "Professional",
+      "Helpful",
+      "Patient when explaining technical procedures"
+    ],
+    "teaching_demeanor": "Clear, supportive, composed, and authoritative on regulatory compliance"
+  },
+  "voice_profile": {
+    "voice_type": "Natural human-sounding female trainer voice",
+    "tone": "Professional, friendly, warm, and clear",
+    "pronunciation": "Clear and accurate pronunciation of technical, regulatory, and pharmaceutical terminology",
+    "speaking_speed": "Moderate, steady instructional pace",
+    "pauses": "Natural pauses between explanations, numeric limits, warnings, and scene transitions",
+    "consistency_rule": "Maintain the exact same female voice, pitch, cadence, and accent across every scene"
+  },
+  "speaking_style": {
+    "delivery": "Conversational and human-like delivery as an experienced trainer explaining the SOP to learners",
+    "clarity": "Break complex technical requirements into understandable spoken sentences while preserving exact SOP meaning, values, frequencies, conditions, responsibilities, warnings, and exceptions",
+    "transitions": "Use natural transitions from the previous scene without repeating already covered details or restarting introductions in every scene"
+  },
+  "facial_expressions": {
+    "default": "Attentive, approachable, and confident",
+    "opening": "Natural welcoming smile with open, engaging expression",
+    "explanation": "Focused, attentive expression while explaining technical details",
+    "safety_compliance": "Serious, attentive, and composed expression when discussing safety, warnings, or compliance controls",
+    "closing": "Warm, friendly, and confident concluding expression"
+  },
+  "gestures": {
+    "style": "Natural, measured presenter hand gestures coordinated with spoken narration",
+    "opening": "Welcoming hand gesture toward the audience while introducing the training topic",
+    "explanation": "Subtle explanatory hand gestures synchronized with key points",
+    "equipment_and_visual_interaction": "Turn slightly toward the displayed equipment illustration, table, or diagram, indicate the relevant element cleanly, and return attention to the audience",
+    "procedure_demonstration": "Coordinate measured presenter gestures with each source-supported step without inventing unsupported physical actions",
+    "safety_compliance": "Use controlled, deliberate gestures to emphasize important safety and compliance requirements"
+  },
+  "body_language": {
+    "posture": "Natural upright presenter posture with relaxed shoulders",
+    "eye_contact": "Maintain steady, natural eye contact with the audience; glance briefly toward supporting visuals only when referencing them",
+    "head_movements": "Appropriate occasional head nods and slight turns aligned with spoken emphasis",
+    "constraints": "Maintain professional presenter movements and avoid exaggerated, stiff, or robotic movements"
+  },
+  "camera_presentation": {
+    "default_framing": "medium_shot",
+    "default_position": "center_right",
+    "opening_closing_position": "center",
+    "visual_layout": "Keep the avatar clearly visible while explaining; display supporting SOP visuals, tables, diagrams, and on-screen text beside her or in a readable inset"
+  },
+  "avatar_consistency_rules": [
+    "Use exactly one professional female AI trainer throughout the entire training video.",
+    "Maintain the exact same face, hairstyle, clothing, age appearance, and overall visual identity in every scene.",
+    "Maintain the exact same female trainer voice and accent across all scenes.",
+    "Do not switch presenters, change attire, or introduce a second narrator."
+  ],
+  "lip_sync_requirements": {
+    "enabled": true,
+    "instruction": "Synchronize the avatar's mouth movements accurately with the exact spoken dialogue in every speaking scene.",
+    "facial_alignment": "Match facial expressions and subtle mouth and jaw movements naturally to the tone and cadence of the narration.",
+    "subtitle_alignment": "Generate subtitles verbatim from the exact spoken dialogue; do not create mismatched or delayed lip movements or separate summary captions.",
+    "external_platform_note": "Lip-sync is an instruction passed to the external AI video generator; actual support and rendering accuracy depend on the selected video platform."
+  },
+  "prohibited_behaviors": [
+    "Do not randomly change face, hair, clothing, age appearance, voice, accent, or overall visual identity.",
+    "Do not introduce a second narrator or replace avatar explanation scenes with text-only slides.",
+    "Do not use exaggerated, jerky, or robotic movements.",
+    "Do not demonstrate or visualize procedures, equipment, or environments that are not supported by the approved SOP.",
+    "Do not narrate document headers, footers, page numbers, repeated metadata, or missing-information placeholders."
+  ]
+}

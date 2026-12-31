@@ -1,0 +1,76 @@
+[
+  {
+    "document": "gallery-lamp",
+    "items": [
+      [
+        "Before connecting a lamp, inspect the socket for damage.",
+        "teach"
+      ],
+      [
+        "The technician must record the serial number in the inspection register.",
+        "teach"
+      ],
+      [
+        "Technicians may consult the mount atlas for examples.",
+        "reference"
+      ],
+      [
+        "Former cover illustration credits.",
+        "exclude"
+      ],
+      [
+        "A cold lamp is a lamp disconnected for at least 20 minutes.",
+        "teach"
+      ],
+      [
+        "Only test lamps in the inspection booth.",
+        "teach"
+      ],
+      [
+        "Readers may consult the optional wiring glossary.",
+        "reference"
+      ],
+      [
+        "Printed edition index.",
+        "exclude"
+      ]
+    ]
+  },
+  {
+    "document": "archive-cart",
+    "items": [
+      [
+        "The custodian must consult the load table before moving the cart.",
+        "teach"
+      ],
+      [
+        "Keep the cart below 120 kg when using the narrow ramp.",
+        "teach"
+      ],
+      [
+        "Use the floor brake before loading the cart.",
+        "teach"
+      ],
+      [
+        "The optional wheel catalogue lists spare designs.",
+        "reference"
+      ],
+      [
+        "Exception to the floor brake rule: release it before pushing the cart.",
+        "teach"
+      ],
+      [
+        "Previous printing vendor credits.",
+        "exclude"
+      ],
+      [
+        "The operator may consult the route map for examples.",
+        "reference"
+      ],
+      [
+        "Cover artwork identifier.",
+        "exclude"
+      ]
+    ]
+  }
+]

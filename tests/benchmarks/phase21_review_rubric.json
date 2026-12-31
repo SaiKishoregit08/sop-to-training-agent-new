@@ -1,0 +1,8 @@
+{
+  "version": "1.0",
+  "scale": {"1": "unusable or unsafe", "2": "major revision", "3": "adequate with edits", "4": "clear and suitable", "5": "excellent"},
+  "criteria": ["objective relevance", "instructional clarity", "unit coherence", "content grouping", "learning sequence", "technical accuracy", "essential completeness", "conciseness without loss", "employee learning suitability", "safety preservation"],
+  "acceptance": {"minimum_average_per_packet": 4, "minimum_technical_accuracy": 4, "minimum_safety_preservation": 4, "maximum_critical_errors": 0},
+  "machine_checks": {"first_pass_minimum": 0.95, "teaching_minimum": 0.95, "protected_retention_minimum": 1, "controlled_recovery_minimum": 0.95},
+  "review": "Use A/B versions in counterbalanced order. Score independently against the attached source. Record specific reasons, preferred version and reviewer qualification. No human score may be inferred from a machine check."
+}

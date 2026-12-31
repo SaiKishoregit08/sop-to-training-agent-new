@@ -1,0 +1,856 @@
+{
+  "version": "1.0",
+  "authority": "Provisional, source-reviewed before Phase 3.2.1 candidate scoring",
+  "documents": [
+    {
+      "id": "lens-inspection",
+      "title": "Lens fixture inspection",
+      "holdout": false,
+      "items": [
+        {
+          "text": "Verify the lens cradle is free of grit and visible damage.",
+          "section": "7.1 Pre-Shift Readiness Checks",
+          "label": "teach"
+        },
+        {
+          "text": "Confirm the gauge certificate is current for the inspection shift.",
+          "section": "7.1 Pre-Shift Readiness Checks",
+          "label": "teach"
+        },
+        {
+          "text": "Inspect the inspection lamps for uneven illumination.",
+          "section": "7.1 Pre-Shift Readiness Checks",
+          "label": "teach"
+        },
+        {
+          "text": "Record the lens cradle inspection result in the fixture log.",
+          "section": "7.4 Inspection Logs",
+          "label": "teach"
+        },
+        {
+          "text": "Enter the gauge certificate number in the calibration register.",
+          "section": "7.4 Inspection Logs",
+          "label": "teach"
+        },
+        {
+          "text": "Use the foam seat when the lens is unmounted.",
+          "section": "10.0 Lens fixture inspection",
+          "label": "teach"
+        },
+        {
+          "text": "Mark rejected lenses with a red inspection tag.",
+          "section": "11.0 Lens fixture inspection",
+          "label": "teach"
+        },
+        {
+          "text": "The quality reviewer shall release the inspection record after review.",
+          "section": "12.0 Lens fixture inspection",
+          "label": "teach"
+        },
+        {
+          "text": "While the lamp warms up, observe its indicator without moving the lens.",
+          "section": "13.0 Lens fixture inspection",
+          "label": "teach"
+        },
+        {
+          "text": "The inspection gap must be between 4 mm and 6 mm.",
+          "section": "14.0 Lens fixture inspection",
+          "label": "teach"
+        },
+        {
+          "text": "If the reflection band is broken, close the inspection record as incomplete.",
+          "section": "15.0 Lens fixture inspection",
+          "label": "teach"
+        },
+        {
+          "text": "Do not lift the inspection cover unless the lens stop is locked.",
+          "section": "16.0 Lens fixture inspection",
+          "label": "teach"
+        },
+        {
+          "text": "Follow the numbered cleaning guide before returning the cradle.",
+          "section": "17.0 Lens fixture inspection",
+          "label": "teach"
+        },
+        {
+          "text": "Keep the blue mirror and the clear lens in separate trays.",
+          "section": "18.0 Lens fixture inspection",
+          "label": "teach"
+        },
+        {
+          "text": "The reference catalog may be consulted for spare tray colors.",
+          "section": "19.0 Lens fixture inspection",
+          "label": "reference"
+        },
+        {
+          "text": "Close the viewing shutter before lowering the lamp.",
+          "section": "20.0 Lens fixture inspection",
+          "label": "teach"
+        },
+        {
+          "text": "Keep the spare foam pad in a labeled drawer.",
+          "section": "21.0 Lens fixture inspection",
+          "label": "teach"
+        },
+        {
+          "text": "Retain the completed fixture log for 3 months.",
+          "section": "22.0 Lens fixture inspection",
+          "label": "teach"
+        }
+      ],
+      "required_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "allowed_pairs": [
+        [
+          1,
+          3
+        ]
+      ],
+      "isolated": [
+        12
+      ]
+    },
+    {
+      "id": "parcel-sort",
+      "title": "Parcel sorting",
+      "holdout": false,
+      "items": [
+        {
+          "text": "Check the inbound label against the printed route sheet.",
+          "section": "5.1 Pre-Sort Verification",
+          "label": "teach"
+        },
+        {
+          "text": "Inspect the barcode window for damage.",
+          "section": "5.1 Pre-Sort Verification",
+          "label": "teach"
+        },
+        {
+          "text": "Verify that the sorting trays carry the current route numbers.",
+          "section": "5.1 Pre-Sort Verification",
+          "label": "teach"
+        },
+        {
+          "text": "Document the tray route in the movement register.",
+          "section": "5.8 Parcel Records",
+          "label": "teach"
+        },
+        {
+          "text": "Log the number of parcels per route in the count sheet.",
+          "section": "5.8 Parcel Records",
+          "label": "teach"
+        },
+        {
+          "text": "After scanning a parcel, place it in the assigned route bin.",
+          "section": "10.0 Parcel sorting",
+          "label": "teach"
+        },
+        {
+          "text": "Show the seal number to the dispatch lead before closing the bin.",
+          "section": "11.0 Parcel sorting",
+          "label": "teach"
+        },
+        {
+          "text": "Keep the oversized cart below 40 kg during transfer.",
+          "section": "12.0 Parcel sorting",
+          "label": "teach"
+        },
+        {
+          "text": "The dispatch lead shall authorize a second route bin when the first is full.",
+          "section": "13.0 Parcel sorting",
+          "label": "teach"
+        },
+        {
+          "text": "When a route mismatch appears, send the parcel to the exception bench.",
+          "section": "14.0 Parcel sorting",
+          "label": "teach"
+        },
+        {
+          "text": "While the belt runs, watch the tote spacing at the marked zone.",
+          "section": "15.0 Parcel sorting",
+          "label": "teach"
+        },
+        {
+          "text": "Do not use the sorting belt unless its side guards are fitted.",
+          "section": "16.0 Parcel sorting",
+          "label": "teach"
+        },
+        {
+          "text": "Consult the address correction guide for an unreadable delivery code.",
+          "section": "17.0 Parcel sorting",
+          "label": "teach"
+        },
+        {
+          "text": "The color chart may be used for optional reference.",
+          "section": "18.0 Parcel sorting",
+          "label": "reference"
+        },
+        {
+          "text": "Retain the route sheet until the carrier signs the receipt.",
+          "section": "19.0 Parcel sorting",
+          "label": "teach"
+        },
+        {
+          "text": "Check the front desk receipt separately from the overflow manifest.",
+          "section": "20.0 Parcel sorting",
+          "label": "teach"
+        },
+        {
+          "text": "The event label includes the actual route number.",
+          "section": "21.0 Parcel sorting",
+          "label": "teach"
+        },
+        {
+          "text": "Reject parcels carrying two conflicting delivery codes.",
+          "section": "22.0 Parcel sorting",
+          "label": "teach"
+        }
+      ],
+      "required_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "allowed_pairs": [
+        [
+          1,
+          3
+        ]
+      ],
+      "isolated": [
+        12
+      ]
+    },
+    {
+      "id": "museum-crate",
+      "title": "Museum crate intake",
+      "holdout": false,
+      "items": [
+        {
+          "text": "Confirm the visitor intake bay is empty.",
+          "section": "6.1 Crate Readiness Checks",
+          "label": "teach"
+        },
+        {
+          "text": "Inspect the adjustable cradle for exposed fasteners.",
+          "section": "6.1 Crate Readiness Checks",
+          "label": "teach"
+        },
+        {
+          "text": "Verify the padded cart has a current inspection tag.",
+          "section": "6.1 Crate Readiness Checks",
+          "label": "teach"
+        },
+        {
+          "text": "Record the crate identifier in the intake register.",
+          "section": "6.9 Handling Documentation",
+          "label": "teach"
+        },
+        {
+          "text": "Enter the handover receipt number in the loan file.",
+          "section": "6.9 Handling Documentation",
+          "label": "teach"
+        },
+        {
+          "text": "Keep loan objects at 18 °C to 22 °C while unpacking.",
+          "section": "10.0 Museum crate intake",
+          "label": "teach"
+        },
+        {
+          "text": "Keep replica objects below 28 °C during public display.",
+          "section": "11.0 Museum crate intake",
+          "label": "teach"
+        },
+        {
+          "text": "An intake bay is the temporary indoor crate location.",
+          "section": "12.0 Museum crate intake",
+          "label": "teach"
+        },
+        {
+          "text": "The collections lead shall approve transfer to the conservation room.",
+          "section": "13.0 Museum crate intake",
+          "label": "teach"
+        },
+        {
+          "text": "Consult the loan annex to confirm required handling materials.",
+          "section": "14.0 Museum crate intake",
+          "label": "teach"
+        },
+        {
+          "text": "The old display guide may be consulted for background.",
+          "section": "15.0 Museum crate intake",
+          "label": "reference"
+        },
+        {
+          "text": "After aligning the crate, lower the lifting platform.",
+          "section": "16.0 Museum crate intake",
+          "label": "teach"
+        },
+        {
+          "text": "While lifting the foam lid, monitor clearance at the rear edge.",
+          "section": "17.0 Museum crate intake",
+          "label": "teach"
+        },
+        {
+          "text": "Do not release the transport strap unless the crate rests on the padded floor.",
+          "section": "18.0 Museum crate intake",
+          "label": "teach"
+        },
+        {
+          "text": "If the seal is broken, alert the registrar before opening the case.",
+          "section": "19.0 Museum crate intake",
+          "label": "teach"
+        },
+        {
+          "text": "Use a separate receipt for a return crate.",
+          "section": "20.0 Museum crate intake",
+          "label": "teach"
+        },
+        {
+          "text": "Count the empty inserts at the packing bench.",
+          "section": "21.0 Museum crate intake",
+          "label": "teach"
+        },
+        {
+          "text": "Retain loan photos in the sealed loan file.",
+          "section": "22.0 Museum crate intake",
+          "label": "teach"
+        }
+      ],
+      "required_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "allowed_pairs": [
+        [
+          1,
+          3
+        ]
+      ],
+      "isolated": [
+        14
+      ]
+    },
+    {
+      "id": "lamp-test",
+      "title": "Bench lamp verification",
+      "holdout": false,
+      "items": [
+        {
+          "text": "Check the test leads for visible wear.",
+          "section": "4.1 Pre-Test Checks",
+          "label": "teach"
+        },
+        {
+          "text": "Verify that the lamp support is secured.",
+          "section": "4.1 Pre-Test Checks",
+          "label": "teach"
+        },
+        {
+          "text": "Confirm the current meter has a valid inspection label.",
+          "section": "4.1 Pre-Test Checks",
+          "label": "teach"
+        },
+        {
+          "text": "Record the lamp result in the current meter sheet.",
+          "section": "4.9 Test Records",
+          "label": "teach"
+        },
+        {
+          "text": "Log the support inspection in the bench register.",
+          "section": "4.9 Test Records",
+          "label": "teach"
+        },
+        {
+          "text": "Before energizing the circuit, fit the enclosed sample shroud.",
+          "section": "10.0 Bench lamp verification",
+          "label": "teach"
+        },
+        {
+          "text": "After fitting the sample shroud, connect the low-voltage adaptor.",
+          "section": "11.0 Bench lamp verification",
+          "label": "teach"
+        },
+        {
+          "text": "The short pulsed fixture uses a maximum of 12 V.",
+          "section": "12.0 Bench lamp verification",
+          "label": "teach"
+        },
+        {
+          "text": "The constant output fixture uses a maximum of 5 V.",
+          "section": "13.0 Bench lamp verification",
+          "label": "teach"
+        },
+        {
+          "text": "The test observer shall close the meter cover.",
+          "section": "14.0 Bench lamp verification",
+          "label": "teach"
+        },
+        {
+          "text": "If an indicator flickers twice, leave the supply disabled and notify the test lead.",
+          "section": "15.0 Bench lamp verification",
+          "label": "teach"
+        },
+        {
+          "text": "While the timer runs, monitor the lamp state from the marked line.",
+          "section": "16.0 Bench lamp verification",
+          "label": "teach"
+        },
+        {
+          "text": "Do not touch the sample base unless the circuit is disconnected.",
+          "section": "17.0 Bench lamp verification",
+          "label": "teach"
+        },
+        {
+          "text": "Consult the enclosed wiring chart before setting the adaptor.",
+          "section": "18.0 Bench lamp verification",
+          "label": "teach"
+        },
+        {
+          "text": "The old packaging chart may be consulted for optional background.",
+          "section": "19.0 Bench lamp verification",
+          "label": "reference"
+        },
+        {
+          "text": "Keep the two adaptor styles in separate compartments.",
+          "section": "20.0 Bench lamp verification",
+          "label": "teach"
+        },
+        {
+          "text": "Place a failed test label on fixtures with a missing reading.",
+          "section": "21.0 Bench lamp verification",
+          "label": "teach"
+        },
+        {
+          "text": "Retain the wire check entry for 4 months.",
+          "section": "22.0 Bench lamp verification",
+          "label": "teach"
+        }
+      ],
+      "required_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "allowed_pairs": [
+        [
+          1,
+          3
+        ]
+      ],
+      "isolated": [
+        13
+      ]
+    },
+    {
+      "id": "poster-finish",
+      "title": "Poster finishing",
+      "holdout": false,
+      "items": [
+        {
+          "text": "Inspect the backing board for bent corners.",
+          "section": "8.1 Finishing Readiness Checks",
+          "label": "teach"
+        },
+        {
+          "text": "Check the edge guide against the calibration strip.",
+          "section": "8.1 Finishing Readiness Checks",
+          "label": "teach"
+        },
+        {
+          "text": "Confirm the roller station is clear of dried adhesive.",
+          "section": "8.1 Finishing Readiness Checks",
+          "label": "teach"
+        },
+        {
+          "text": "Document the backing board lot in the stock book.",
+          "section": "8.7 Finishing Documentation",
+          "label": "teach"
+        },
+        {
+          "text": "Record the job number in the finishing log.",
+          "section": "8.7 Finishing Documentation",
+          "label": "teach"
+        },
+        {
+          "text": "Keep the wet poster on the drying rack for at least 10 minutes.",
+          "section": "10.0 Poster finishing",
+          "label": "teach"
+        },
+        {
+          "text": "Hold gloss posters at 22 °C to 24 °C during trimming.",
+          "section": "11.0 Poster finishing",
+          "label": "teach"
+        },
+        {
+          "text": "Keep matte posters below 21 °C during storage.",
+          "section": "12.0 Poster finishing",
+          "label": "teach"
+        },
+        {
+          "text": "The print lead shall sign the offcut register after trimming.",
+          "section": "13.0 Poster finishing",
+          "label": "teach"
+        },
+        {
+          "text": "If the edge curls, transfer the poster to the flat assessment table.",
+          "section": "14.0 Poster finishing",
+          "label": "teach"
+        },
+        {
+          "text": "While the timer runs, observe the edge of the drying sheet.",
+          "section": "15.0 Poster finishing",
+          "label": "teach"
+        },
+        {
+          "text": "Do not open the roller cover unless motion has stopped.",
+          "section": "16.0 Poster finishing",
+          "label": "teach"
+        },
+        {
+          "text": "Consult the backing chart before selecting a storage sleeve.",
+          "section": "17.0 Poster finishing",
+          "label": "teach"
+        },
+        {
+          "text": "An archived design catalog may be consulted for inspiration.",
+          "section": "18.0 Poster finishing",
+          "label": "reference"
+        },
+        {
+          "text": "After closing the sleeve, attach the printed job number.",
+          "section": "19.0 Poster finishing",
+          "label": "teach"
+        },
+        {
+          "text": "Set the corner protector flush against the backing board.",
+          "section": "20.0 Poster finishing",
+          "label": "teach"
+        },
+        {
+          "text": "Store release sleeves away from the defective-job rack.",
+          "section": "21.0 Poster finishing",
+          "label": "teach"
+        },
+        {
+          "text": "Count the offcut strips before cleaning the work area.",
+          "section": "22.0 Poster finishing",
+          "label": "teach"
+        }
+      ],
+      "required_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "allowed_pairs": [
+        [
+          1,
+          3
+        ]
+      ],
+      "isolated": [
+        12
+      ]
+    },
+    {
+      "id": "sound-panel",
+      "title": "Acoustic panel placement",
+      "holdout": false,
+      "items": [
+        {
+          "text": "Verify the panel stack has the current placement labels.",
+          "section": "3.1 Pre-Fit Verification",
+          "label": "teach"
+        },
+        {
+          "text": "Inspect the mounting brackets for visible defects.",
+          "section": "3.1 Pre-Fit Verification",
+          "label": "teach"
+        },
+        {
+          "text": "Confirm the room plan shows the current door clearance.",
+          "section": "3.1 Pre-Fit Verification",
+          "label": "teach"
+        },
+        {
+          "text": "Record the mounting bracket batch in the installation register.",
+          "section": "3.8 Placement Records",
+          "label": "teach"
+        },
+        {
+          "text": "Enter the room plan revision in the placement worksheet.",
+          "section": "3.8 Placement Records",
+          "label": "teach"
+        },
+        {
+          "text": "Keep temporary panels below 7 kg per bracket.",
+          "section": "10.0 Acoustic panel placement",
+          "label": "teach"
+        },
+        {
+          "text": "Keep permanent panels below 5 kg per bracket during trial fitting.",
+          "section": "11.0 Acoustic panel placement",
+          "label": "teach"
+        },
+        {
+          "text": "The site lead shall approve the trial fit at the marked desk.",
+          "section": "12.0 Acoustic panel placement",
+          "label": "teach"
+        },
+        {
+          "text": "Consult the published clearance guide for the marked exit path.",
+          "section": "13.0 Acoustic panel placement",
+          "label": "teach"
+        },
+        {
+          "text": "A photo archive may be consulted for earlier installations.",
+          "section": "14.0 Acoustic panel placement",
+          "label": "reference"
+        },
+        {
+          "text": "After identifying the placement label, seat the panel in the mock frame.",
+          "section": "15.0 Acoustic panel placement",
+          "label": "teach"
+        },
+        {
+          "text": "While moving the frame, watch the swing clearance.",
+          "section": "16.0 Acoustic panel placement",
+          "label": "teach"
+        },
+        {
+          "text": "Do not close the test frame unless its side brace is fitted.",
+          "section": "17.0 Acoustic panel placement",
+          "label": "teach"
+        },
+        {
+          "text": "If the mounting sleeve shifts, return the panel to the bench.",
+          "section": "18.0 Acoustic panel placement",
+          "label": "teach"
+        },
+        {
+          "text": "Leave the adjustment tool on the designated tray.",
+          "section": "19.0 Acoustic panel placement",
+          "label": "teach"
+        },
+        {
+          "text": "Place the spare brackets in the counted spare bag.",
+          "section": "20.0 Acoustic panel placement",
+          "label": "teach"
+        },
+        {
+          "text": "Archive the completed worksheet after sign-off.",
+          "section": "21.0 Acoustic panel placement",
+          "label": "teach"
+        },
+        {
+          "text": "Keep the hearing test display separate from the panel inventory.",
+          "section": "22.0 Acoustic panel placement",
+          "label": "teach"
+        }
+      ],
+      "required_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "allowed_pairs": [
+        [
+          1,
+          3
+        ]
+      ],
+      "isolated": [
+        13
+      ]
+    },
+    {
+      "id": "blind-board",
+      "title": "Calibration board checkout",
+      "holdout": true,
+      "items": [
+        {
+          "text": "Inspect the board feet for loose pads.",
+          "section": "9.1 Checkout Readiness Checks",
+          "label": "teach"
+        },
+        {
+          "text": "Verify the engraved reference grid is clean.",
+          "section": "9.1 Checkout Readiness Checks",
+          "label": "teach"
+        },
+        {
+          "text": "Check the shelf brackets for damage.",
+          "section": "9.1 Checkout Readiness Checks",
+          "label": "teach"
+        },
+        {
+          "text": "Record the engraved board identifier in the checkout book.",
+          "section": "9.6 Checkout Documentation",
+          "label": "teach"
+        },
+        {
+          "text": "Log the shelf inspection in the cabinet register.",
+          "section": "9.6 Checkout Documentation",
+          "label": "teach"
+        },
+        {
+          "text": "While the board is upright, watch the tilt indicator.",
+          "section": "10.0 Calibration board checkout",
+          "label": "teach"
+        },
+        {
+          "text": "Check that the red calibration plate stays within 3 mm on the low bench.",
+          "section": "11.0 Calibration board checkout",
+          "label": "teach"
+        },
+        {
+          "text": "Keep the blue demonstration plate below 7 mm in the storage cradle.",
+          "section": "12.0 Calibration board checkout",
+          "label": "teach"
+        },
+        {
+          "text": "After verifying the grid, attach the condition label.",
+          "section": "13.0 Calibration board checkout",
+          "label": "teach"
+        },
+        {
+          "text": "Consult the storage diagram before replacing the carton.",
+          "section": "14.0 Calibration board checkout",
+          "label": "teach"
+        },
+        {
+          "text": "The storage brochure may be consulted for optional background.",
+          "section": "15.0 Calibration board checkout",
+          "label": "reference"
+        },
+        {
+          "text": "The cabinet owner shall confirm the room is clear.",
+          "section": "16.0 Calibration board checkout",
+          "label": "teach"
+        },
+        {
+          "text": "When a foot is damaged, move the board to the hold shelf.",
+          "section": "17.0 Calibration board checkout",
+          "label": "teach"
+        },
+        {
+          "text": "Do not release the cabinet lock unless the board rests in the padded cradle.",
+          "section": "18.0 Calibration board checkout",
+          "label": "teach"
+        },
+        {
+          "text": "Leave the door tag in the upper pocket.",
+          "section": "19.0 Calibration board checkout",
+          "label": "teach"
+        },
+        {
+          "text": "Document the checkout time on the handover label.",
+          "section": "20.0 Calibration board checkout",
+          "label": "teach"
+        },
+        {
+          "text": "Retain the condition label for the next checkout.",
+          "section": "21.0 Calibration board checkout",
+          "label": "teach"
+        },
+        {
+          "text": "Place spare pads in the dry cabinet.",
+          "section": "22.0 Calibration board checkout",
+          "label": "teach"
+        },
+        {
+          "text": "Open the trial drawer during the transport check.",
+          "section": "32.0 Trial drawer",
+          "label": "review"
+        },
+        {
+          "text": "Never open the trial drawer during the transport check.",
+          "section": "32.0 Trial drawer",
+          "label": "review"
+        }
+      ],
+      "required_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          4,
+          5
+        ]
+      ],
+      "allowed_pairs": [
+        [
+          1,
+          3
+        ]
+      ],
+      "isolated": [
+        14
+      ]
+    }
+  ]
+}

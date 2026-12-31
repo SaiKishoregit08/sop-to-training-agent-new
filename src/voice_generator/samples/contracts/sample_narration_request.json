@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0.0",
+  "presentation_id": "DEMO-NARRATION-001",
+  "title": "Autoclave Sterilization Segment Audio",
+  "sop_id": "SOP-LAB-019",
+  "approval_status": "APPROVED",
+  "is_training_sop": true,
+  "segments": [
+    {
+      "segment_id": "seg-001-01",
+      "slide_id": "slide-001",
+      "element_id": "slide-001:el-01",
+      "text": "Verify autoclave chamber temperature reaches 121.0°C +/- 1.0°C at 15 psi for 20 minutes prior to cycle start.",
+      "reading_order": 1,
+      "req_ids": ["M05-REQ-001"],
+      "source_refs": [
+        {
+          "section": "Section 6.2",
+          "page": 4
+        }
+      ]
+    },
+    {
+      "segment_id": "seg-001-02",
+      "slide_id": "slide-001",
+      "element_id": "slide-001:el-02",
+      "text": "Wear heat-resistant PPE and verify QA release tag before unloading.",
+      "reading_order": 2,
+      "req_ids": ["M02-REQ-001"],
+      "source_refs": [
+        {
+          "section": "Section 5.1",
+          "page": 3
+        }
+      ]
+    }
+  ]
+}
