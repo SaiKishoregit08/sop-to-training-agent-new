@@ -1,9 +1,11 @@
 """Browser fixture server. Real engine, synthetic inputs, and no external network calls."""
 
+from functools import partial
 import json
 from io import BytesIO
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from time import sleep
 
 from fastapi import HTTPException
 from fastapi.responses import Response
@@ -20,6 +22,7 @@ from src.first_stage import classifier, mapper
 from src.ppt_builder import instructional_designer, teaching_units
 from src.ppt_builder.animation_com import AnimationUnavailable
 from src.prompt_engine import interactive_designer, video_narrator
+from src.shadow import master_adapters
 from src.voice_generator.src.voice_engine.api import get_standalone_voice_provider, workbench_voice_app
 from src.voice_generator.src.core.config import Settings as VoiceSettings, get_settings as get_voice_settings
 from src.voice_generator.src.voice_engine import presentation
@@ -27,6 +30,7 @@ from src.voice_generator.src.voice_engine.contracts import PresenterCoverage
 from src.voice_generator.src.voice_engine.presenter import SemanticReview
 from src.voice_generator.src.voice_engine.providers import SynthesizedAudio
 from tests.test_phase83_acceptance import cleaning_pdf, cleaning_completion
+from tests.test_prompt_scope import LONG as chapters_pdf
 from tests.test_training_designer import _replay_storyboard
 from tests.test_powerpoint_voice import presenter_draft, voice_presentation_fixture
 
@@ -58,7 +62,7 @@ def animation_unavailable(*args):
 
 output = TemporaryDirectory(prefix="sop_workbench_browser_")
 settings = Settings(_env_file=None, llm_api_key="fixture-only", ppt_api_key="fixture-only",
-                    ppt_api_url="https://example.invalid")
+                    ppt_api_url="https://example.invalid", hybrid_workspace=str(Path(output.name) / "hybrid"))
 workbench.app.dependency_overrides[get_settings] = lambda: settings
 main.app.dependency_overrides[get_settings] = lambda: settings
 main.app.dependency_overrides[main.get_output_dir] = lambda: Path(output.name)
@@ -118,8 +122,44 @@ workbench.request_rankings = lambda catalogs, settings: ({}, [{"attempted": True
 actual_ppt.animate_file = animation_unavailable
 
 
+class FixturePiperProvider(FixtureVoiceProvider):
+    provider_id = "piper_tts"
+
+
+def paced(invoke):
+    """Give each hybrid step a visible duration so a browser test can stop a run in progress."""
+    def run(self, stage, values, **options):
+        sleep(0.4)
+        return invoke(self, stage, values, **options)
+    return run
+
+
+master_adapters.Adapters.invoke = paced(master_adapters.Adapters.invoke)
+master_adapters.synthesize_shadow = partial(master_adapters.synthesize_shadow, provider=FixturePiperProvider())
+
+
+standard_extraction = main.extract_uploaded_pdf
+
+
+def extraction(content, filename, settings, strict_grounding=False, **options):
+    """The longer chapter fixture has no recorded model replies, so it is read with the offline inventory."""
+    if content != chapters_pdf:
+        return standard_extraction(content, filename, settings, strict_grounding, **options)
+    with TemporaryDirectory() as folder:
+        path = Path(folder) / "source.pdf"
+        path.write_bytes(content)
+        parsed = main.ingest_sop_pdf(path, settings, asset_directory=Path(folder) / "assets")
+    package = main.extract_pdf_inventory(parsed, settings, verified_category="T05-01")
+    return package, main.validate_source_grounding(parsed, package, strict=strict_grounding), ()
+
+
+main.extract_uploaded_pdf = extraction
+
+
 @workbench.app.get("/test-fixtures/{name}")
 def fixture(name: str):
+    if name == "chapters.pdf":
+        return Response(chapters_pdf, media_type="application/pdf")
     if name in {"voice.pptx", "voice-single.pptx", "voice-phase1.pptx"}:
         data = voice_presentation_fixture(single_slide=name == "voice-single.pptx")
         if name == "voice-phase1.pptx":

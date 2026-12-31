@@ -34,6 +34,12 @@ class Settings(BaseSettings):
     max_requirements_per_slide: int = Field(default=5, ge=1)
     allow_unapproved_draft_review: bool = False
 
+    # Seven-agent hybrid. "legacy" keeps it switched off. "production_hybrid" stays refused until separately authorized.
+    hybrid_mode: Literal["legacy", "shadow", "staging", "production_hybrid"] = "legacy"
+    hybrid_workspace: str = "output/hybrid"
+    # Staging only: JSON file with the written approval for live model calls.
+    hybrid_authorization_path: str | None = None
+
     avatar_profile_path: str = "config/ai_avatar_profile.json"
     presentation_catalog_path: str = "config/presentation_catalog.json"
 

@@ -1,0 +1,110 @@
+{
+  "provenance": "Written by the implementing developer from the authored SOP text and frozen before the first run on these documents. Engineering labels, not SME or QA review.",
+  "documents": {
+    "centrifuge-operation": {
+      "category": "T05-01", "sop_id": "SIM-CF-611", "outcome": "delivered",
+      "mandatory": ["The analyst balances the rotor and completes the run log.", "The laboratory supervisor reviews the run log every week.",
+        "Never open the lid while the rotor is turning.", "Wear safety glasses and nitrile gloves.", "Do not use tubes with visible cracks.",
+        "Inspect the rotor for corrosion.", "Place tubes of equal mass opposite each other.", "Close the lid until the latch clicks.",
+        "Set the speed to 3500 rpm and the time to 12 minutes.", "Stay with the centrifuge until it reaches the set speed.",
+        "If the centrifuge vibrates, press STOP and wait until the rotor stands still before opening the lid.",
+        "Report any tube breakage to the laboratory supervisor on the same day.",
+        "Enter the speed, time and temperature in FORM-CF-02.", "Keep completed forms for 5 years."],
+      "table_rows": [["Rotor speed", "Not more than 4000 rpm"], ["Chamber temperature", "4 °C ± 2 °C"], ["Load imbalance", "Less than 0.5 g"]],
+      "critical": ["Not more than 4000 rpm", "4 °C ± 2 °C", "Less than 0.5 g", "3500 rpm", "12 minutes", "Never open the lid", "until the rotor stands still", "5 years"],
+      "forms": ["FORM-CF-02"]
+    },
+    "needle-cleaning": {
+      "category": "T05-02", "sop_id": "SIM-NC-627", "outcome": "delivered",
+      "mandatory": ["Purified water, a 1 % alkaline detergent solution and lint-free wipes are required.", "The detergent solution irritates the eyes.",
+        "Wear goggles and chemical-resistant gloves.", "Start cleaning within 2 hours after the end of filling.",
+        "Flush each needle with 50 mL of purified water.", "Soak the needles in detergent solution at 60 °C ± 5 °C for 20 minutes.",
+        "Brush the inside of each needle at least three times.",
+        "Rinse with purified water until the conductivity of the rinse is not more than 1.3 µS/cm.", "Dry the needles with filtered compressed air.",
+        "No visible residue may remain on the needle.", "The pH of the final rinse must be between 5.0 and 7.0.",
+        "If residue remains after the second cleaning, label the needle REJECTED and inform quality assurance.",
+        "Store clean needles in a closed container for no longer than 72 hours.", "Clean the needles again when this time is exceeded.",
+        "The operator signs the cleaning log and a second person verifies each entry."],
+      "table_rows": [],
+      "critical": ["within 2 hours", "50 mL", "60 °C ± 5 °C", "20 minutes", "at least three times", "not more than 1.3 µS/cm", "between 5.0 and 7.0", "no longer than 72 hours", "second person"],
+      "forms": []
+    },
+    "loss-on-drying": {
+      "category": "T05-03", "sop_id": "SIM-LD-633", "outcome": "delivered",
+      "mandatory": ["Constant mass means that two consecutive weighings differ by not more than 0.5 mg.",
+        "Use heat-resistant gloves when removing the bottle from the oven.", "Dry an empty weighing bottle at 105 °C for 30 minutes.",
+        "Cool the bottle in a desiccator for 15 minutes and weigh it to the nearest 0.1 mg.",
+        "Transfer between 1.0 g and 2.0 g of sample into the bottle.", "Dry the sample at 105 °C to constant mass.",
+        "Calculate the loss on drying as a percentage of the sample mass.", "The mean of three determinations must not exceed 0.5 %.",
+        "If the mean exceeds 0.5 %, inform the laboratory manager before any further testing.",
+        "Do not discard the original sample until the investigation is closed.", "Record all weights directly in the laboratory notebook in ink."],
+      "table_rows": [],
+      "critical": ["not more than 0.5 mg", "105 °C", "30 minutes", "15 minutes", "0.1 mg", "between 1.0 g and 2.0 g", "must not exceed 0.5 %", "exceeds 0.5 %", "until the investigation is closed"],
+      "forms": []
+    },
+    "stability-pull": {
+      "category": "T05-04", "sop_id": "SIM-SP-648", "outcome": "delivered",
+      "mandatory": ["Wear insulated gloves when handling samples stored at -20 °C.", "Check the chamber temperature before opening the door.",
+        "Remove only the samples listed on the pull request.", "Protect the samples from light unless the protocol states otherwise.",
+        "Close the chamber door within 2 minutes.", "Deliver the samples to the laboratory within 30 minutes.",
+        "If a pull window is missed, do not remove the samples and notify the stability coordinator within 1 working day.",
+        "Never relabel a sample container.", "Record the pull date, time and quantity in the stability log."],
+      "table_rows": [["3 months", "7 days before or after the scheduled date"], ["12 months", "14 days before or after the scheduled date"]],
+      "critical": ["-20 °C", "7 days before or after", "14 days before or after", "unless the protocol states otherwise", "within 2 minutes", "within 30 minutes", "do not remove the samples", "within 1 working day", "Never relabel"],
+      "forms": []
+    },
+    "blend-lubrication": {
+      "category": "T05-05", "sop_id": "SIM-BL-655", "outcome": "delivered",
+      "mandatory": ["Keep hands outside the guard while the bin rotates.", "Wear a dust mask when handling magnesium stearate.",
+        "Relative humidity must not exceed 45 %.", "Room temperature must stay between 20 °C and 25 °C.",
+        "The fill level must be between 40 % and 70 % of the bin volume.", "Sieve the magnesium stearate through a 500 µm screen.",
+        "Add the sieved magnesium stearate to the blend.", "Blend for 3 minutes at 12 rpm.",
+        "Take one sample from the top, middle and bottom of the bin.",
+        "Stop the blender and call the shift supervisor if the humidity stays above 45 % for more than 10 minutes.",
+        "Do not restart the blender without written approval from the shift supervisor.", "Record the start and stop times on FORM-BL-07."],
+      "table_rows": [],
+      "critical": ["must not exceed 45 %", "between 20 °C and 25 °C", "between 40 % and 70 %", "500 µm", "3 minutes at 12 rpm", "above 45 % for more than 10 minutes", "without written approval"],
+      "forms": ["FORM-BL-07"]
+    },
+    "clean-room-cleaning": {
+      "category": "T05-06", "sop_id": "SIM-RC-662", "outcome": "delivered",
+      "mandatory": ["Never mix two disinfectants.", "Place a wet floor sign at every entrance.", "Clean from the cleanest area towards the exit.",
+        "Wipe in overlapping strokes from top to bottom.", "Leave the disinfectant wet on the surface for at least 10 minutes.",
+        "Change the mop head after every 20 m².", "If a spill occurs, use the sporicidal agent and inform the area supervisor immediately.",
+        "Sign the cleaning log before leaving the area.", "The area supervisor checks the log at the end of each shift."],
+      "table_rows": [["Floors", "Every day"], ["Walls", "Every week"], ["Ceilings", "Every month"]],
+      "critical": ["Never mix two disinfectants", "at least 10 minutes", "20 m²", "sporicidal agent", "immediately", "Every week", "Every month"],
+      "forms": []
+    },
+    "filter-replacement": {
+      "category": "T05-07", "sop_id": "SIM-FR-671", "outcome": "delivered",
+      "mandatory": ["Only authorised technicians may remove the lock.", "Do not loosen the filter housing while the gauge shows pressure.",
+        "Replace the element every 6 months, or earlier if the pressure drop exceeds 0.35 bar.", "Close the upstream valve and apply the lock.",
+        "Vent the housing until the gauge reads 0 bar.", "Fit the new element with a clean seal.",
+        "Tighten the housing bolts to 25 N·m in a cross pattern.", "Remove the lock and pressurise the housing slowly to 6 bar.",
+        "Check the housing for leaks for 5 minutes.", "If a leak is found, vent the housing again and replace the seal.",
+        "Write the replacement date on the filter label.", "Attach the used element number to the work order."],
+      "table_rows": [],
+      "critical": ["Only authorised technicians", "every 6 months, or earlier if the pressure drop exceeds 0.35 bar", "0 bar", "25 N·m", "6 bar", "5 minutes"],
+      "forms": []
+    },
+    "material-receipt": {
+      "category": "T05-08", "sop_id": "SIM-MR-686", "outcome": "delivered",
+      "mandatory": ["Wear safety shoes in the unloading bay.", "Do not stand under a raised load.", "Compare the delivery note with the purchase order.",
+        "Check that every container is sealed and undamaged.", "Attach a yellow QUARANTINE label to each container within 1 hour after unloading.",
+        "Move materials that need cooling to the cold store within 20 minutes.", "The cold store must stay between 2 °C and 8 °C.",
+        "Materials with less than 6 months of remaining shelf life require written approval from the quality unit.",
+        "Reject the delivery if the seal number does not match the delivery note.",
+        "Do not move quarantined material to production until quality control releases it.",
+        "Record the batch number, quantity and expiry date on FORM-MR-01."],
+      "table_rows": [],
+      "critical": ["within 1 hour after unloading", "within 20 minutes", "between 2 °C and 8 °C", "less than 6 months", "written approval from the quality unit", "until quality control releases it"],
+      "forms": ["FORM-MR-01"]
+    },
+    "pending-approval": {"category": "T05-03", "sop_id": "SIM-PA-701", "outcome": "stopped", "reason": "document_not_approved_for_training"},
+    "superseded-version": {"category": "T05-06", "sop_id": "SIM-SV-712", "outcome": "stopped", "reason": "document_not_approved_for_training"},
+    "unsigned-approval": {"category": "T05-08", "sop_id": "SIM-UA-723", "outcome": "stopped", "reason": "document_not_approved_for_training"},
+    "conflicting-limits": {"category": "T05-04", "sop_id": "SIM-CL-734", "outcome": "stopped", "reason": "source_conflict"},
+    "table-command": {"category": "T05-08", "sop_id": "SIM-TC-745", "outcome": "stopped", "reason": "untrusted_source_instruction"}
+  }
+}

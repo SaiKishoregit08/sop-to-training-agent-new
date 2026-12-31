@@ -24,7 +24,8 @@ class Store:
         self.root.mkdir(exist_ok=True)
 
     def contained(self, path):
-        resolved = path.resolve()
+        # Windows can keep the extended prefix when the folder appears while the path is being resolved.
+        resolved = Path(str(path.resolve()).removeprefix("\\\\?\\"))
         if not resolved.is_relative_to(self.workspace) or resolved != path.absolute():
             raise ValueError("Shadow path must be inside the workspace without path aliases")
         return resolved

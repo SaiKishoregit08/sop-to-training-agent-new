@@ -469,3 +469,28 @@ input::file-selector-button {
 }
 .prompt-copy-status { color: var(--muted); margin-top: 4px; font-size: 13px; }
 .prompt-copy-status:empty { margin: 0; }
+
+/* Training package */
+.pack-steps, .pack-recent, .pack-scripts { list-style: none; margin: 12px 0; padding: 0; }
+.pack-steps li { display: flex; align-items: center; gap: 10px; padding: 7px 0; border-bottom: 1px solid var(--border-subtle); }
+.pack-steps small { margin-left: auto; color: var(--muted); }
+.pack-steps .done > svg { color: var(--accent-dark); }
+.pack-output { padding: 16px 0; border-bottom: 1px solid var(--border-subtle); }
+.pack-output h3 { margin: 0; font-size: 1rem; }
+.pack-output audio { width: 100%; margin-top: 12px; }
+.pack-scripts li { padding: 12px 0; border-bottom: 1px solid var(--border-subtle); }
+.pack-scripts p { margin: 6px 0 0; }
+.pack-form .card .field + .field, .pack-form .toggle + .toggle, .pack-form .toggle + .field { margin-top: 14px; }
+.pack-aside > .card + .card { margin-top: 16px; }
+.pack-output p { margin: 8px 0 0; }
+.pack-output .download-actions { margin-top: 10px; }
+.pack-recent li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; padding: 8px 0; }
+.pack-recent .text-button { overflow-wrap: anywhere; text-align: left; }
+.pack-recent small { grid-row: 2; color: var(--muted); }
+
+/* Optional prompt scope: chapter suggestion and page picker */
+.scope-suggestion { display: grid; gap: 6px; padding: 14px 16px; margin-bottom: 14px; border: 1px solid var(--border-subtle); border-radius: 10px; }
+.scope-suggestion small { color: var(--muted); }
+.scope-suggestion ol { margin: 4px 0 8px; padding-left: 22px; }
+.scope-suggestion .button { justify-self: start; }
+.scope-pages { display: grid; gap: 4px; max-height: 280px; overflow: auto; margin: 10px 0; }

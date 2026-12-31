@@ -1,0 +1,101 @@
+{
+ "runs": [
+  {
+   "document": "glovebox-operation",
+   "seconds": {
+    "without_ai": 4.76,
+    "reused": 2.11,
+    "scripted_ai": 9.45,
+    "scripted_ai_reused": 2.44
+   },
+   "stage_seconds": {
+    "source": 1.006,
+    "selection": 0.464,
+    "instruction": 0.436,
+    "presentation": 0.302,
+    "static": 0.533,
+    "interactive": 0.502,
+    "assessment": 0.489,
+    "narration": 0.075
+   },
+   "storage_kb": {
+    "without_ai": 288,
+    "scripted_ai": 369
+   },
+   "reused_stages": 8,
+   "stages": 8,
+   "requests": 19,
+   "requests_when_reused": 0,
+   "input_tokens": 47813,
+   "output_tokens": 2211,
+   "same_content": true
+  },
+  {
+   "document": "needle-cleaning",
+   "seconds": {
+    "without_ai": 6.39,
+    "reused": 3.3,
+    "scripted_ai": 6.4,
+    "scripted_ai_reused": 3.02
+   },
+   "stage_seconds": {
+    "source": 0.85,
+    "selection": 0.351,
+    "instruction": 0.255,
+    "presentation": 0.345,
+    "static": 0.798,
+    "interactive": 0.963,
+    "assessment": 1.089,
+    "narration": 0.091
+   },
+   "storage_kb": {
+    "without_ai": 354,
+    "scripted_ai": 437
+   },
+   "reused_stages": 8,
+   "stages": 8,
+   "requests": 23,
+   "requests_when_reused": 0,
+   "input_tokens": 61636,
+   "output_tokens": 3206,
+   "same_content": true
+  },
+  {
+   "document": "centrifuge-operation",
+   "seconds": {
+    "without_ai": 5.94,
+    "reused": 2.9,
+    "scripted_ai": 5.35,
+    "scripted_ai_reused": 2.19
+   },
+   "stage_seconds": {
+    "source": 1.856,
+    "selection": 0.379,
+    "instruction": 0.226,
+    "presentation": 0.314,
+    "static": 0.617,
+    "interactive": 0.595,
+    "assessment": 0.572,
+    "narration": 0.054
+   },
+   "storage_kb": {
+    "without_ai": 365,
+    "scripted_ai": 452
+   },
+   "reused_stages": 8,
+   "stages": 8,
+   "requests": 25,
+   "requests_when_reused": 0,
+   "input_tokens": 63812,
+   "output_tokens": 3194,
+   "same_content": true
+  }
+ ],
+ "parallel": {
+  "runs": 3,
+  "correct": 3,
+  "seconds": 11.77
+ },
+ "peak_memory_mb": 518,
+ "candidate": "7a6802dfff7dd74b1cc3f489a00d1ef4844cd68cb965ad5994759434fe356941"
+}

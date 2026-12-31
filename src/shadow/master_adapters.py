@@ -1,34 +1,46 @@
-"""Thin, offline adapters for the existing verified training services."""
+"""Thin adapters for the existing verified training services. Model access requires an explicit gateway."""
 from dataclasses import dataclass
 from hashlib import sha256
 from io import BytesIO
+from math import ceil
 from types import SimpleNamespace
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from src.assessment import shadow as assessment_shadow
+from src.assessment.shadow_adviser import AssessmentProvider
 from src.core.config import Settings
 from src.core.schemas import IntermediateJSONPackage
-from src.prompt_engine.eligibility import evaluate_eligibility
+from src.prompt_engine.eligibility import EligibilityError, evaluate_eligibility
 from src.validation.source_grounding_gate import SourceGroundingReport, validate_source_grounding
+from src.prompt_engine.training_intelligence.agents import Provider
 from src.prompt_engine.training_intelligence.contracts import Budget, Result
 from src.prompt_engine.training_intelligence.design import _prepare, _verify_delivery, design_instruction
 from src.prompt_engine.training_intelligence.design_contracts import InstructionalDesignPackage
+from src.prompt_engine.training_intelligence.design_provider import InstructionalDesignProvider
 from src.prompt_engine.training_intelligence.evidence_index import build
 from src.prompt_engine.training_intelligence.handoff import build_handoff
 from src.prompt_engine.training_intelligence.orchestrator import analyze
 from src.prompt_engine.training_intelligence.presentation import (
     PresentationPlan, _validate_plan, compile_presentation, plan_presentation, validate_external_prompt,
 )
+from src.prompt_engine.training_intelligence.presentation_provider import PresentationProvider
 from src.prompt_engine.training_intelligence.presentation_titles import correct_slide_titles
+from src.prompt_engine.training_intelligence.presentation_wire import BoundResponse
 from src.prompt_engine.training_intelligence.reconciliation import INJECTION, dependencies
-from src.prompt_engine.training_intelligence.wire import request_v2
+from src.voice_generator.src.voice_engine.shadow_adviser import NarrationAdviser
 from src.voice_generator.src.voice_engine.shadow_audio import synthesize_shadow, verify_audio
 from src.voice_generator.src.voice_engine.shadow_narration import (
     Narration, NarrationOptions, ReviewNarration, narrate, verify_narration,
 )
+from .master_corrections import (
+    RecordedSelection, RetainedNarration, agent_repairs, complete_extraction, contradictory_limits, learner_wording,
+    omitted_duties, prompt_scope, restore_assessment, restore_instruction, restore_narration, restore_presentation,
+    restore_selection,
+)
 from .master_store import digest, encoded
 from .narration_inputs import from_blueprint, from_plan, from_pptx, from_script
+from .provider_ledger import ProviderDenied, redacted_error
 
 
 class ReviewRequired(ValueError):
@@ -51,33 +63,104 @@ class Inputs:
     narration_json: dict | None = None
 
 
-class _LocalSelection:
+class _LocalSelection(RecordedSelection):
     """Preserve eligible source text in shadow mode using the existing indexed gate."""
-    protocol = "2.1"
-
-    def __call__(self, payload, limit):
-        _, compact, decode = request_v2(payload, indexed=True)
-        rows = []
-        for target in compact["targets"]:
-            text = target["parent_text"]
-            if INJECTION.search(text):
-                disposition = "REVIEW_REQUIRED"
-            elif target["module"] == "annex":
-                disposition = "SUPPORTING_REFERENCE"
-            else:
-                disposition = "TEACH_DIRECTLY"
-            rows.append(dict(id=target["id"], span_id=target["span_id"], disposition=disposition))
-        return decode({"items": rows}, {})
 
 
-def _source(inputs, settings):
+@dataclass(frozen=True)
+class Note:
+    """A repair completed inside one agent, for the shared correction ledger."""
+    mechanism: str
+    code: str
+    scope: tuple[str, ...] = ()
+
+
+def _strict_grounding(parsed, package):
+    return validate_source_grounding(parsed, package, strict=True, verify_claims=True,
+                                     verify_sequence=True, raise_on_strict=False)
+
+
+def _fresh_source(inputs, settings, request, gateway, notes):
+    """Run the production ingestion, classification, extraction and mapping for a new PDF."""
+    from src.api.main import ingest_sop_pdf
+    from src.first_stage.classifier import (
+        ClassificationError, LLMProviderError, LLMRateLimitError, classify_sop, load_category_template,
+    )
+    from src.first_stage.mapper import map_parsed_sop_to_package
+    from src.first_stage.pdf_inventory import SourceInventoryError, extract_pdf_inventory
+
+    unavailable = (LLMProviderError, LLMRateLimitError)
+    with TemporaryDirectory(prefix="shadow-sop-") as folder:
+        path = Path(folder) / "source.pdf"
+        path.write_bytes(inputs.pdf)
+        try:
+            parsed = ingest_sop_pdf(path, settings, asset_directory=Path(folder) / "assets")
+        except (ValueError, RuntimeError) as exc:
+            raise ReviewRequired("pdf_unreadable") from exc
+        if not any(chunk.content_markdown.strip() for chunk in parsed.chunks):
+            raise ReviewRequired("pdf_has_no_readable_text")
+        client = None
+        if gateway is not None and "first_stage" in request.ai:
+            work = sum(bool(chunk.content_markdown.strip()) for chunk in parsed.chunks) + 2
+            repairs = max(1, ceil(work / 10))
+            if gateway.allot("first_stage", requests=work, repairs=repairs):
+                client = gateway.first_stage(repairs=repairs)
+        classification = load_category_template(request.category).classification if request.category else None
+        if classification is None:
+            if client is None:
+                raise ReviewRequired("document_category_required")
+            try:
+                classification = classify_sop(parsed, settings, llm_client=client)
+            except ClassificationError as exc:
+                raise ReviewRequired("document_outside_verified_categories") from exc
+            except unavailable as exc:
+                raise ReviewRequired("classification_unavailable_choose_category") from exc
+        try:
+            package = extract_pdf_inventory(parsed, settings, verified_category=classification.subcategory_code)
+        except SourceInventoryError as exc:
+            raise ReviewRequired("document_control_metadata_requires_review") from exc
+        if client is not None:
+            try:
+                proposal = map_parsed_sop_to_package(parsed, classification, settings, llm_client=client)
+                grounding = _strict_grounding(parsed, proposal)
+                # The strict gate counts only clauses worded as "must" or carrying a quantity. The parsed
+                # inventory also holds plain instructions, so it decides whether the proposal is complete.
+                faulty = {issue.item_id for issue in grounding.issues if issue.item_id}
+                original = proposal
+                proposal, restored = complete_extraction(original, package, parsed, faulty)
+                if proposal is not original:
+                    grounding = _strict_grounding(parsed, proposal)
+                if grounding.passed and grounding.status == "PASS":
+                    if restored or faulty:
+                        notes.append(Note("deterministic_restoration", "ai_extraction_restored_from_source",
+                                          restored or tuple(sorted(faulty))))
+                    return proposal, grounding
+                problem = "ai_extraction_not_grounded"
+            except unavailable:
+                problem = "ai_extraction_unavailable"
+            except ValueError:
+                problem = "ai_extraction_invalid"
+            notes.append(Note("verified_fallback", problem, ("document",)))
+        used_model = settings.llm_model if request.category is None else None
+        package = package.model_copy(update={
+            "classification": classification.model_copy(update={"category_name": package.classification.category_name}),
+            "extraction_provenance": package.extraction_provenance.model_copy(update={"model_id": used_model})})
+        return package, _strict_grounding(parsed, package)
+
+
+def _source(inputs, settings, request=None, gateway=None, notes=None):
     package = inputs.package
     if inputs.first_stage is not None and (inputs.pdf is None or package is not None):
         raise ValueError("First-stage replay requires a PDF and no Intermediate JSON")
-    if package is None and inputs.first_stage is None:
+    fresh = package is None and inputs.first_stage is None and inputs.pdf is not None and request is not None and request.hybrid
+    if package is None and inputs.first_stage is None and not fresh:
         raise ReviewRequired("offline_first_stage_replay_required")
     grounding = None
-    if inputs.pdf is not None:
+    if fresh:
+        package, grounding = _fresh_source(inputs, settings, request, gateway, notes)
+        if not grounding.passed or grounding.status != "PASS":
+            raise ReviewRequired("source_grounding_requires_review")
+    elif inputs.pdf is not None:
         from src.api.main import ingest_sop_pdf
 
         expected = (package.document_metadata.source_sha256 if package else inputs.first_stage["source_sha256"])
@@ -89,8 +172,7 @@ def _source(inputs, settings):
             parsed = ingest_sop_pdf(path, settings)
             if package is None:
                 package = _replay_extraction(parsed, settings, inputs.first_stage)
-            grounding = validate_source_grounding(parsed, package, strict=True, verify_claims=True,
-                                                   verify_sequence=True, raise_on_strict=False)
+            grounding = _strict_grounding(parsed, package)
         if not grounding.passed or grounding.status != "PASS":
             raise ReviewRequired("source_grounding_requires_review")
     return {"package": package.model_dump(mode="json"),
@@ -118,8 +200,8 @@ def _replay_extraction(parsed, settings, replay):
     return package
 
 
-def _source_contract(value, inputs, settings):
-    if inputs.package is None and inputs.first_stage is None:
+def _source_contract(value, inputs, settings, *, hybrid=False):
+    if inputs.package is None and inputs.first_stage is None and not (hybrid and inputs.pdf is not None):
         raise ReviewRequired("offline_first_stage_replay_required")
     package = IntermediateJSONPackage.model_validate(value["package"])
     if inputs.package is not None and package != inputs.package:
@@ -134,6 +216,12 @@ def _source_contract(value, inputs, settings):
                       or not grounding.passed or grounding.status != "PASS"):
         raise ReviewRequired("source_grounding_requires_review")
     return package, grounding
+
+
+def _places(package, ids):
+    """Say where statements stand in the SOP, so that its owner can find them."""
+    sources = {row.req_id: row.source for module in package.modules for row in module.requirements}
+    return {f"section {sources[key].section}, page {sources[key].page}" for key in ids}
 
 
 def _check_source(package, settings, grounding):
@@ -205,9 +293,12 @@ def _narration(inputs, settings):
 
 
 class Adapters:
-    def __init__(self, inputs, request):
+    def __init__(self, inputs, request, gateway=None, prior=None):
         self.inputs = inputs
         self.request = request
+        self.gateway = gateway
+        self.prior = prior or {}
+        self.notes = []
         # Explicit local settings avoid reading or forwarding ambient provider credentials.
         self.settings = Settings(_env_file=None, llm_api_key="", llm_base_url=None,
                                  ingestion_provider="pdf_reader",
@@ -217,15 +308,124 @@ class Adapters:
                                  max_requirements_per_slide=request.max_per_slide)
 
     def _contracts(self, values):
-        package, grounding = _source_contract(values["source"], self.inputs, self.settings)
+        package, grounding = _source_contract(values["source"], self.inputs, self.settings, hybrid=self.request.hybrid)
         selection = Result.model_validate(values["selection"]) if "selection" in values else None
         design = (InstructionalDesignPackage.model_validate(values["instruction"])
                   if "instruction" in values else None)
         return package, grounding, selection, design
 
-    def invoke(self, stage, values):
+    def _agent(self, agent, *, requests, items_per_call=4):
+        """Allot a share of the execution budget, or return none so the verified local path runs."""
+        if self.gateway is None or agent not in self.request.ai:
+            return None
+        budget = self.gateway.allot(agent, requests=requests, repairs=max(1, ceil(requests / 5)),
+                                    items_per_call=items_per_call)
+        if budget is None:
+            self.notes.append(Note("verified_fallback", "execution_budget_exhausted", (agent,)))
+        return budget
+
+    def consult(self, stage, values):
+        """Run one agent with its existing provider. Returns none when AI is not requested or affordable."""
         if stage == "source":
-            return _source(self.inputs, self.settings)
+            return None
+        if stage == "narration":
+            lesson = self._lesson(values)
+            options = self.request.narration or NarrationOptions()
+            retained = self.prior.get("narration")
+            if retained is not None and retained["lesson"] == lesson.model_dump(mode="json"):
+                return narrate(lesson, options, adviser=RetainedNarration(Narration.model_validate(retained))
+                               ).model_dump(mode="json")
+            budget = self._agent("narration", requests=ceil(len(lesson.slides) / 4))
+            if budget is None:
+                return None
+            adviser = self.gateway.provider("narration", lambda settings, client: NarrationAdviser(
+                settings, budget, consent=True, client=client,
+                synthetic_scopes={(lesson.source_digest, lesson.presentation_digest)}))
+            return narrate(lesson, options, adviser=adviser, repair_slots=min(3, budget.repair_requests)
+                           ).model_dump(mode="json")
+        if stage not in {"selection", "instruction", "presentation", "assessment"}:
+            return None
+        package, grounding, selection, design = self._contracts(values)
+        requirements = sum(len(module.requirements) for module in package.modules)
+        if stage == "selection":
+            budget = self._agent("selection", requests=max(1, ceil(requirements / 8)))
+            if budget is None:
+                return None
+            provider = self.gateway.provider("selection", lambda settings, client: Provider(
+                settings, consent=True, client=client, protocol="2.1", max_requests=budget.requests,
+                max_input=budget.estimated_input, max_output=budget.max_output))
+            provider.repair_limit = budget.repair_requests
+            return analyze(package, self.gateway.settings, provider, grounding=grounding,
+                           budget=Budget(repairs=1, output_tokens=budget.output_per_call, calls=budget.requests),
+                           conditional_controls=True, semantic_recovery=True).model_dump(mode="json")
+        if stage == "instruction":
+            budget = self._agent("instruction", requests=ceil(requirements / 4))
+            if budget is None:
+                return None
+            provider = self.gateway.provider("instruction", lambda settings, client: InstructionalDesignProvider(
+                settings, budget, consent=True, client=client))
+            return design_instruction(package, self.settings, selection, grounding=grounding, provider=provider,
+                                      budget=budget).model_dump(mode="json")
+        if stage == "presentation":
+            budget = self._agent("presentation", requests=1 + ceil(requirements / 8), items_per_call=8)
+            if budget is None:
+                return None
+            provider = self.gateway.provider("presentation", lambda settings, client: PresentationProvider(
+                settings, budget, consent=True, client=client))
+            return plan_presentation(package, self.settings, selection, design, grounding=grounding, version="1.4",
+                                     provider=provider, budget=budget).model_dump(mode="json")
+        prepared = self._assessment(package, grounding, selection, design)
+        slots = [slot for slot, options in prepared[1].items() if len(options) > 1]
+        budget = self._agent("assessment", requests=max(1, ceil(len(slots) / 5)))
+        if budget is None or not slots:
+            return None
+        provider = self.gateway.provider("assessment", lambda settings, client: AssessmentProvider(
+            settings, budget, consent=True, client=client))
+
+        def ask(payload):
+            try:
+                return provider(payload, budget.output_per_call)
+            except Exception:
+                # The ledger keeps the transport outcome. Affected slots return to source-bound choices.
+                return None
+
+        accepted = {slot: next(iter(options)) for slot, options in prepared[1].items() if len(options) == 1}
+        findings = []
+        for start in range(0, len(slots), 5):
+            group = slots[start:start + 5]
+            response = ask(assessment_shadow.decision_payload(prepared, phase="assessment_questions", slots=group))
+            if response is None:
+                findings.extend((slot, "tool_response") for slot in group)
+            else:
+                accepted.update(response.accepted)
+                findings.extend(response.findings)
+        choices, events = assessment_shadow.recover_choices(
+            prepared, BoundResponse("batched", accepted, tuple(findings)), repair=ask)
+        return assessment_shadow.assemble_draft(prepared, choices, events=events)
+
+    def invoke(self, stage, values, *, local=False):
+        """AI proposes when requested. The same agent's deterministic path is the verified fallback."""
+        self.notes = []
+        if self.request.hybrid and not local:
+            try:
+                value = self.consult(stage, values)
+            except ReviewRequired:
+                raise
+            except ProviderDenied as exc:
+                value = None
+                self.notes.append(Note("verified_fallback", redacted_error(exc), (stage,)))
+            except Exception:
+                value = None
+                self.notes.append(Note("verified_fallback", "ai_proposal_not_usable", (stage,)))
+            if value is not None:
+                if stage in self.request.ai:
+                    self.notes += [Note(*row) for row in agent_repairs(stage, value)]
+                return value
+        return self._invoke_local(stage, values)
+
+    def _invoke_local(self, stage, values):
+        if stage == "source":
+            return _source(self.inputs, self.settings, self.request, self.gateway, self.notes)
         if stage == "narration":
             if self.request.version=="1.0":
                 return self._legacy_narration(values)
@@ -260,7 +460,7 @@ class Adapters:
                                           title_plan=titles.plan)
             return {"prompt": prompt, "title_corrections": list(titles.events)}
         if stage == "assessment":
-            if self.request.version == "1.2":
+            if self.request.version in {"1.2", "1.3"}:
                 prepared = self._assessment(package, grounding, selection, design)
                 return assessment_shadow.assemble_draft(prepared, assessment_shadow.default_choices(prepared))
             from src.assessment.service import generate_assessment
@@ -270,11 +470,22 @@ class Adapters:
 
     def verify(self, stage, value, values):
         if stage == "source":
-            package, grounding = _source_contract(value, self.inputs, self.settings)
+            try:
+                package, grounding = _source_contract(value, self.inputs, self.settings, hybrid=self.request.hybrid)
+            except EligibilityError as exc:
+                if not self.request.hybrid:
+                    raise
+                raise ReviewRequired("document_not_approved_for_training") from exc
             _check_source(package, self.settings, grounding)
+            if self.request.hybrid:
+                review = package.review_status
+                if review.is_training_eligible and not (review.approved_by and review.approval_date):
+                    raise ReviewRequired("document_not_approved_for_training")
+                if conflicts := contradictory_limits(package):
+                    raise ReviewRequired("source_conflict", _places(package, conflicts))
             return
         if stage == "narration":
-            if self.request.version in {"1.1", "1.2"}:
+            if self.request.version in {"1.1", "1.2", "1.3"}:
                 verify_narration(Narration.model_validate(value),self._lesson(values),
                                  self.request.narration or NarrationOptions())
             elif value != self._legacy_narration(values):
@@ -285,7 +496,10 @@ class Adapters:
             return
         package, grounding, selection, design = self._contracts(values)
         if stage == "selection":
-            _verified_selection(package, self.settings, Result.model_validate(value), grounding)
+            selection = Result.model_validate(value)
+            if self.request.hybrid and (omitted := omitted_duties(package, selection)):
+                raise ReviewRequired("mandatory_teaching_omitted", omitted)
+            _verified_selection(package, self.settings, selection, grounding)
         elif stage == "instruction":
             design = InstructionalDesignPackage.model_validate(value)
             _, _, _, edges, unresolved, targets = _prepare(package, self.settings, selection, grounding)
@@ -299,7 +513,7 @@ class Adapters:
             _validate_plan(package, self.settings, selection, design,
                            PresentationPlan.model_validate(value), grounding, None, None)
         elif stage == "assessment":
-            if self.request.version == "1.2":
+            if self.request.version in {"1.2", "1.3"}:
                 assessment_shadow.verify_draft(self._assessment(package, grounding, selection, design), value)
                 return
             from src.assessment.engine import validate
@@ -331,12 +545,35 @@ class Adapters:
             if encoded(value["title_corrections"]) != encoded(titles.events):
                 raise ValueError("Prompt correction record differs from the certified titles")
 
+    def restore(self, stage, value, values):
+        """Return a rebuilt artifact with only its faulty scope changed, and that scope."""
+        if stage == "narration":
+            return restore_narration(value, self._lesson(values), self.request.narration or NarrationOptions())
+        if stage == "audio":
+            narration = Narration.model_validate(values["narration"])
+            return synthesize_shadow(narration, self.request.audio), tuple(row.slide_id for row in narration.segments)
+        package, grounding, selection, design = self._contracts(values)
+        if stage == "selection":
+            return restore_selection(value, package, self.settings, grounding)
+        if stage == "instruction":
+            return restore_instruction(value, package, self.settings, selection, grounding)
+        if stage == "presentation":
+            return restore_presentation(value, package, self.settings, selection, design, grounding)
+        if stage == "assessment":
+            return restore_assessment(value, self._assessment(package, grounding, selection, design))
+        if stage in {"static", "interactive"}:
+            result = self._invoke_local(stage, values)
+            before = value.get("prompt") if isinstance(value, dict) else None
+            return result, prompt_scope(before if isinstance(before, str) else "", result["prompt"])
+        raise ReviewRequired("source_requires_review")
+
     def _assessment(self, package, grounding, selection, design):
         try:
-            return assessment_shadow.prepare(
+            prepared = assessment_shadow.prepare(
                 package, self.settings, count=self.request.assessment_count, scope=self.request.assessment_scope,
                 grounding=grounding, selection=selection, design=design,
             )
+            return learner_wording(prepared) if self.request.hybrid else prepared
         except assessment_shadow.AssessmentReviewRequired as exc:
             raise ReviewRequired(str(exc), exc.evidence) from exc
 

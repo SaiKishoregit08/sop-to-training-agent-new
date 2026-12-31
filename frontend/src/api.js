@@ -100,7 +100,29 @@ export async function generate(source, output, config) {
     const result = await readBundle(await request(`${path}generate-pptx-from-${source.kind}?${query(params)}`, options));
     return packageData && result.report?.automated_checks_passed ? { ...result, packageData } : result;
   }
-  const params = { ...common, save_to_disk: config.saveArtifacts };
+  const { params, promptMode } = promptParams(output, pdf, config);
+  const routes = {
+    prompt: pdf ? "generate-prompt" : "compile-from-json",
+    video: pdf ? "generate-video-prompt" : "compile-video-from-json",
+    external: "generate-ppt",
+  };
+  const data = await fetchJson(`${path}${routes[output]}?${query(params)}`, options);
+  if (promptMode === "interactive" || promptMode === "copilot_skill") {
+    if (!data?.compiled_interactive_prompt_markdown || !data?.interactive_storyboard) {
+      throw new Error("Interactive prompt generation did not return an interactive storyboard and prompt.");
+    }
+    if (promptMode === "copilot_skill" && !Array.isArray(data?.copilot_skill_slide_prompts)) {
+      throw new Error("Copilot @Create Interactive Slide generation did not return per-slide prompts.");
+    }
+    if (data?.interactive_validation_report && !data.interactive_validation_report.passed) {
+      throw new Error("Interactive prompt specification validation failed closed. Review the validation report.");
+    }
+  }
+  return { kind: "structured", data, output, promptMode };
+}
+
+function promptParams(output, pdf, config) {
+  const params = { ...(pdf ? { strict_grounding: config.strict } : {}), save_to_disk: config.saveArtifacts };
   if (["prompt", "external"].includes(output) && config.branding?.enabled) {
     params.apply_branding = true;
     if (config.branding.profileId) params.branding_profile_id = config.branding.profileId;
@@ -131,24 +153,33 @@ export async function generate(source, output, config) {
       }
     }
   }
-  const routes = {
-    prompt: pdf ? "generate-prompt" : "compile-from-json",
-    video: pdf ? "generate-video-prompt" : "compile-video-from-json",
-    external: "generate-ppt",
-  };
-  const data = await fetchJson(`${path}${routes[output]}?${query(params)}`, options);
-  if (promptMode === "interactive" || promptMode === "copilot_skill") {
-    if (!data?.compiled_interactive_prompt_markdown || !data?.interactive_storyboard) {
-      throw new Error("Interactive prompt generation did not return an interactive storyboard and prompt.");
-    }
-    if (promptMode === "copilot_skill" && !Array.isArray(data?.copilot_skill_slide_prompts)) {
-      throw new Error("Copilot @Create Interactive Slide generation did not return per-slide prompts.");
-    }
-    if (data?.interactive_validation_report && !data.interactive_validation_report.passed) {
-      throw new Error("Interactive prompt specification validation failed closed. Review the validation report.");
-    }
-  }
-  return { kind: "structured", data, output, promptMode };
+  return { params, promptMode };
+}
+
+const scopePath = "/workbench/prompt-scope";
+
+// Reads the SOP on the server and suggests chapters. No AI model is called and nothing is saved.
+export function outlineSop(file, signal) {
+  const form = new FormData();
+  form.append("file", file);
+  return fetchJson(`${scopePath}/outline`, { method: "POST", body: form, signal });
+}
+
+// One prompt for each chosen part: the selected pages, or every suggested chapter.
+export async function generateScoped(source, config, scope) {
+  if (!source.file) throw new Error("Choose an SOP PDF to continue.");
+  const { params } = promptParams("prompt", true, config);
+  delete params.save_to_disk;
+  const form = new FormData();
+  form.append("file", source.file);
+  form.append("scope", JSON.stringify(scope));
+  const data = await fetchJson(`${scopePath}/prompts?${query(params)}`, { method: "POST", body: form });
+  return { kind: "scoped", output: "scoped", data };
+}
+
+export function downloadPromptSet(parts, name) {
+  const files = Object.fromEntries(parts.map((part) => [part.filename, strToU8(part.prompt)]));
+  download(fileBlob(zipSync(files, { level: 1 }), "prompts.zip"), name);
 }
 
 export async function readBundle(input) {

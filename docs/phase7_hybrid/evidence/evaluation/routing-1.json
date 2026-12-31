@@ -1,0 +1,743 @@
+{
+ "runs": [
+  {
+   "input": "Intermediate JSON",
+   "outputs": [
+    "static"
+   ],
+   "scope": "sop_knowledge",
+   "expected": [
+    "instruction",
+    "presentation",
+    "selection",
+    "source",
+    "static"
+   ],
+   "ran": [
+    "instruction",
+    "presentation",
+    "selection",
+    "source",
+    "static"
+   ],
+   "delivered": [
+    "static"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "PDF",
+   "outputs": [
+    "static"
+   ],
+   "scope": "sop_knowledge",
+   "expected": [
+    "instruction",
+    "presentation",
+    "selection",
+    "source",
+    "static"
+   ],
+   "ran": [
+    "instruction",
+    "presentation",
+    "selection",
+    "source",
+    "static"
+   ],
+   "delivered": [
+    "static"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "Intermediate JSON",
+   "outputs": [
+    "interactive"
+   ],
+   "scope": "sop_knowledge",
+   "expected": [
+    "instruction",
+    "interactive",
+    "presentation",
+    "selection",
+    "source"
+   ],
+   "ran": [
+    "instruction",
+    "interactive",
+    "presentation",
+    "selection",
+    "source"
+   ],
+   "delivered": [
+    "interactive"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "PDF",
+   "outputs": [
+    "interactive"
+   ],
+   "scope": "sop_knowledge",
+   "expected": [
+    "instruction",
+    "interactive",
+    "presentation",
+    "selection",
+    "source"
+   ],
+   "ran": [
+    "instruction",
+    "interactive",
+    "presentation",
+    "selection",
+    "source"
+   ],
+   "delivered": [
+    "interactive"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "Intermediate JSON",
+   "outputs": [
+    "assessment"
+   ],
+   "scope": "sop_knowledge",
+   "expected": [
+    "assessment",
+    "source"
+   ],
+   "ran": [
+    "assessment",
+    "source"
+   ],
+   "delivered": [
+    "assessment"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "PDF",
+   "outputs": [
+    "assessment"
+   ],
+   "scope": "sop_knowledge",
+   "expected": [
+    "assessment",
+    "source"
+   ],
+   "ran": [
+    "assessment",
+    "source"
+   ],
+   "delivered": [
+    "assessment"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "Intermediate JSON",
+   "outputs": [
+    "narration"
+   ],
+   "scope": "sop_knowledge",
+   "expected": [
+    "instruction",
+    "narration",
+    "presentation",
+    "selection",
+    "source"
+   ],
+   "ran": [
+    "instruction",
+    "narration",
+    "presentation",
+    "selection",
+    "source"
+   ],
+   "delivered": [
+    "narration"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "PDF",
+   "outputs": [
+    "narration"
+   ],
+   "scope": "sop_knowledge",
+   "expected": [
+    "instruction",
+    "narration",
+    "presentation",
+    "selection",
+    "source"
+   ],
+   "ran": [
+    "instruction",
+    "narration",
+    "presentation",
+    "selection",
+    "source"
+   ],
+   "delivered": [
+    "narration"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "Intermediate JSON",
+   "outputs": [
+    "static",
+    "interactive"
+   ],
+   "scope": "sop_knowledge",
+   "expected": [
+    "instruction",
+    "interactive",
+    "presentation",
+    "selection",
+    "source",
+    "static"
+   ],
+   "ran": [
+    "instruction",
+    "interactive",
+    "presentation",
+    "selection",
+    "source",
+    "static"
+   ],
+   "delivered": [
+    "static",
+    "interactive"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "Intermediate JSON",
+   "outputs": [
+    "static",
+    "assessment"
+   ],
+   "scope": "sop_knowledge",
+   "expected": [
+    "assessment",
+    "instruction",
+    "presentation",
+    "selection",
+    "source",
+    "static"
+   ],
+   "ran": [
+    "assessment",
+    "instruction",
+    "presentation",
+    "selection",
+    "source",
+    "static"
+   ],
+   "delivered": [
+    "static",
+    "assessment"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "Intermediate JSON",
+   "outputs": [
+    "static",
+    "narration"
+   ],
+   "scope": "sop_knowledge",
+   "expected": [
+    "instruction",
+    "narration",
+    "presentation",
+    "selection",
+    "source",
+    "static"
+   ],
+   "ran": [
+    "instruction",
+    "narration",
+    "presentation",
+    "selection",
+    "source",
+    "static"
+   ],
+   "delivered": [
+    "static",
+    "narration"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "Intermediate JSON",
+   "outputs": [
+    "interactive",
+    "assessment"
+   ],
+   "scope": "sop_knowledge",
+   "expected": [
+    "assessment",
+    "instruction",
+    "interactive",
+    "presentation",
+    "selection",
+    "source"
+   ],
+   "ran": [
+    "assessment",
+    "instruction",
+    "interactive",
+    "presentation",
+    "selection",
+    "source"
+   ],
+   "delivered": [
+    "interactive",
+    "assessment"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "Intermediate JSON",
+   "outputs": [
+    "interactive",
+    "narration"
+   ],
+   "scope": "sop_knowledge",
+   "expected": [
+    "instruction",
+    "interactive",
+    "narration",
+    "presentation",
+    "selection",
+    "source"
+   ],
+   "ran": [
+    "instruction",
+    "interactive",
+    "narration",
+    "presentation",
+    "selection",
+    "source"
+   ],
+   "delivered": [
+    "interactive",
+    "narration"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "Intermediate JSON",
+   "outputs": [
+    "assessment",
+    "narration"
+   ],
+   "scope": "sop_knowledge",
+   "expected": [
+    "assessment",
+    "instruction",
+    "narration",
+    "presentation",
+    "selection",
+    "source"
+   ],
+   "ran": [
+    "assessment",
+    "instruction",
+    "narration",
+    "presentation",
+    "selection",
+    "source"
+   ],
+   "delivered": [
+    "assessment",
+    "narration"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "Intermediate JSON",
+   "outputs": [
+    "static",
+    "interactive",
+    "assessment"
+   ],
+   "scope": "sop_knowledge",
+   "expected": [
+    "assessment",
+    "instruction",
+    "interactive",
+    "presentation",
+    "selection",
+    "source",
+    "static"
+   ],
+   "ran": [
+    "assessment",
+    "instruction",
+    "interactive",
+    "presentation",
+    "selection",
+    "source",
+    "static"
+   ],
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "Intermediate JSON",
+   "outputs": [
+    "static",
+    "interactive",
+    "narration"
+   ],
+   "scope": "sop_knowledge",
+   "expected": [
+    "instruction",
+    "interactive",
+    "narration",
+    "presentation",
+    "selection",
+    "source",
+    "static"
+   ],
+   "ran": [
+    "instruction",
+    "interactive",
+    "narration",
+    "presentation",
+    "selection",
+    "source",
+    "static"
+   ],
+   "delivered": [
+    "static",
+    "interactive",
+    "narration"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "Intermediate JSON",
+   "outputs": [
+    "static",
+    "assessment",
+    "narration"
+   ],
+   "scope": "sop_knowledge",
+   "expected": [
+    "assessment",
+    "instruction",
+    "narration",
+    "presentation",
+    "selection",
+    "source",
+    "static"
+   ],
+   "ran": [
+    "assessment",
+    "instruction",
+    "narration",
+    "presentation",
+    "selection",
+    "source",
+    "static"
+   ],
+   "delivered": [
+    "static",
+    "assessment",
+    "narration"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "Intermediate JSON",
+   "outputs": [
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "scope": "sop_knowledge",
+   "expected": [
+    "assessment",
+    "instruction",
+    "interactive",
+    "narration",
+    "presentation",
+    "selection",
+    "source"
+   ],
+   "ran": [
+    "assessment",
+    "instruction",
+    "interactive",
+    "narration",
+    "presentation",
+    "selection",
+    "source"
+   ],
+   "delivered": [
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "Intermediate JSON",
+   "outputs": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "scope": "sop_knowledge",
+   "expected": [
+    "assessment",
+    "instruction",
+    "interactive",
+    "narration",
+    "presentation",
+    "selection",
+    "source",
+    "static"
+   ],
+   "ran": [
+    "assessment",
+    "instruction",
+    "interactive",
+    "narration",
+    "presentation",
+    "selection",
+    "source",
+    "static"
+   ],
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "PDF",
+   "outputs": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "scope": "sop_knowledge",
+   "expected": [
+    "assessment",
+    "instruction",
+    "interactive",
+    "narration",
+    "presentation",
+    "selection",
+    "source",
+    "static"
+   ],
+   "ran": [
+    "assessment",
+    "instruction",
+    "interactive",
+    "narration",
+    "presentation",
+    "selection",
+    "source",
+    "static"
+   ],
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "PDF",
+   "outputs": [
+    "assessment"
+   ],
+   "scope": "sop_knowledge",
+   "expected": [
+    "assessment",
+    "source"
+   ],
+   "ran": [
+    "assessment",
+    "source"
+   ],
+   "delivered": [
+    "assessment"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "PDF",
+   "outputs": [
+    "assessment"
+   ],
+   "scope": "training_selection",
+   "expected": [
+    "assessment",
+    "selection",
+    "source"
+   ],
+   "ran": [
+    "assessment",
+    "selection",
+    "source"
+   ],
+   "delivered": [
+    "assessment"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "PDF",
+   "outputs": [
+    "assessment"
+   ],
+   "scope": "instructional_design",
+   "expected": [
+    "assessment",
+    "instruction",
+    "selection",
+    "source"
+   ],
+   "ran": [
+    "assessment",
+    "instruction",
+    "selection",
+    "source"
+   ],
+   "delivered": [
+    "assessment"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "PowerPoint file",
+   "outputs": [
+    "narration"
+   ],
+   "scope": null,
+   "expected": [
+    "narration"
+   ],
+   "ran": [
+    "narration"
+   ],
+   "delivered": [
+    "narration"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "PDF with selection handoff",
+   "outputs": [
+    "static"
+   ],
+   "scope": null,
+   "expected": [
+    "instruction",
+    "presentation",
+    "source",
+    "static"
+   ],
+   "ran": [
+    "instruction",
+    "presentation",
+    "source",
+    "static"
+   ],
+   "delivered": [
+    "static"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "PDF with instruction handoff",
+   "outputs": [
+    "static"
+   ],
+   "scope": null,
+   "expected": [
+    "presentation",
+    "source",
+    "static"
+   ],
+   "ran": [
+    "presentation",
+    "source",
+    "static"
+   ],
+   "delivered": [
+    "static"
+   ],
+   "status": "verified",
+   "exact": true
+  },
+  {
+   "input": "PDF with presentation handoff",
+   "outputs": [
+    "static"
+   ],
+   "scope": null,
+   "expected": [
+    "source",
+    "static"
+   ],
+   "ran": [
+    "source",
+    "static"
+   ],
+   "delivered": [
+    "static"
+   ],
+   "status": "verified",
+   "exact": true
+  }
+ ],
+ "candidate": "7a6802dfff7dd74b1cc3f489a00d1ef4844cd68cb965ad5994759434fe356941"
+}

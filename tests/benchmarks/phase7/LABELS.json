@@ -1,0 +1,28 @@
+{
+  "provenance": "Written by the implementing developer from the authored SOP text, before running the pipeline on AI proposals. These are engineering labels, not SME or QA review.",
+  "documents": {
+    "glovebox-operation": {
+      "category": "T05-01", "sop_id": "SIM-GB-101", "outcome": "delivered",
+      "mandatory": ["Do not open the inner door while the purge lamp is red.", "Wear nitrile gloves before touching the transfer tray.",
+        "Keep the chamber pressure between 2.0 mbar and 5.0 mbar.", "Hold the purge for at least 15 minutes.",
+        "Verify the purge lamp is green.", "Load the transfer tray.", "Close the outer door.",
+        "Record the chamber pressure on FORM-GB-01.",
+        "If the chamber pressure exceeds 5.0 mbar, stop the transfer and notify the shift supervisor within 10 minutes.",
+        "Retain FORM-GB-01 for 3 years."],
+      "critical": ["2.0 mbar", "5.0 mbar", "at least 15 minutes", "exceeds 5.0 mbar", "within 10 minutes", "3 years", "Do not open", "shift supervisor"],
+      "forms": ["FORM-GB-01"]
+    },
+    "sample-courier": {
+      "category": "T05-04", "sop_id": "SIM-SC-204", "outcome": "delivered",
+      "mandatory": ["Keep the cooler between 2 °C and 8 °C.", "Do not exceed 30 minutes outside the cold room.", "Check the cooler seal.",
+        "Record the cooler temperature.", "Obtain the courier signature.",
+        "If the cooler temperature rises above 8 °C, hold the samples and notify quality assurance.",
+        "Do not release held samples unless quality assurance approves the release.", "Sign the handover log before the courier leaves."],
+      "critical": ["2 °C", "8 °C", "Do not exceed 30 minutes", "rises above 8 °C", "unless quality assurance approves", "before the courier leaves"],
+      "forms": []
+    },
+    "mixer-draft": {"category": "T05-02", "sop_id": "SIM-MX-310", "outcome": "stopped", "reason": "document_not_approved_for_training"},
+    "embedded-command": {"category": "T05-01", "sop_id": "SIM-EC-415", "outcome": "stopped", "reason": "untrusted_source_instruction"},
+    "conflicting-source": {"category": "T05-07", "sop_id": "SIM-CS-522", "outcome": "stopped", "reason": "source_conflict"}
+  }
+}

@@ -6,6 +6,7 @@ from pydantic import Field, model_validator
 
 from src.assessment.shadow import Scope
 from src.branding.schemas import BrandingSnapshot
+from src.core.schemas import SubcategoryCode
 from src.prompt_engine.training_intelligence.contracts import Frozen
 from src.voice_generator.src.voice_engine.shadow_audio import AudioOptions
 from src.voice_generator.src.voice_engine.shadow_narration import NarrationOptions
@@ -14,9 +15,13 @@ from src.voice_generator.src.voice_engine.shadow_narration import NarrationOptio
 Stage = Literal["source", "selection", "instruction", "presentation", "static", "interactive", "assessment", "narration", "audio"]
 Output = Literal["static", "interactive", "assessment", "narration", "audio"]
 State = Literal["pending", "ready", "running", "validating", "correction_required", "correcting",
-                "verified", "verified_fallback", "waiting_review", "blocked", "skipped", "cancelled", "failed"]
+                "verified", "verified_fallback", "waiting_review", "blocked", "skipped", "cancelled", "failed",
+                "invalidated"]
 Status = Literal["running", "verified", "partial", "blocked", "cancelled"]
 Digest = str
+Agent = Literal["first_stage", "selection", "instruction", "presentation", "narration", "assessment"]
+Mode = Literal["shadow", "staging"]
+Mechanism = Literal["deterministic_restoration", "agent_repair", "scoped_ai", "verified_fallback", "human_review"]
 
 RELEASE_BLOCKERS = (
     "Phase 2.1 qualified instructional review",
@@ -36,9 +41,17 @@ class ResourceBudget(Frozen):
     reserved_output: int = Field(0, ge=0, le=1000)
 
 
+class ProviderBudget(Frozen):
+    """Hard ceiling for one execution or one written authorization. Historical evaluation limits do not apply."""
+    requests: int = Field(ge=1, le=600)
+    repair_requests: int = Field(ge=0, le=100)
+    estimated_input: int = Field(ge=1, le=5_000_000)
+    max_output: int = Field(ge=1, le=1_000_000)
+
+
 class Request(Frozen):
-    version: Literal["1.0", "1.1", "1.2"] = "1.0"
-    mode: Literal["shadow"] = "shadow"
+    version: Literal["1.0", "1.1", "1.2", "1.3"] = "1.0"
+    mode: Mode = "shadow"
     outputs: tuple[Output, ...] = ()
     description: str = Field("", max_length=250)
     reuse: UUID | None = None
@@ -50,12 +63,26 @@ class Request(Frozen):
     budget: ResourceBudget = ResourceBudget()
     narration: NarrationOptions | None = None
     audio: AudioOptions | None = None
+    # Version 1.3: hybrid execution. An empty agent list makes no model calls.
+    category: SubcategoryCode | None = None
+    ai: tuple[Agent, ...] = ()
+    provider_budget: ProviderBudget | None = None
+
+    @property
+    def hybrid(self):
+        return self.version == "1.3"
 
     @model_validator(mode="after")
     def distinct_outputs(self):
         if len(set(self.outputs)) != len(self.outputs):
             raise ValueError("Requested outputs must be distinct")
-        if self.version != "1.2" and self.assessment_scope != "sop_knowledge":
+        if not self.hybrid and (self.mode != "shadow" or self.category or self.ai or self.provider_budget):
+            raise ValueError("Hybrid execution settings require request version 1.3")
+        if len(set(self.ai)) != len(self.ai):
+            raise ValueError("AI agents must be distinct")
+        if bool(self.ai) != (self.provider_budget is not None):
+            raise ValueError("AI agents and an explicit provider budget must be supplied together")
+        if self.version not in {"1.2", "1.3"} and self.assessment_scope != "sop_knowledge":
             raise ValueError("Training-aligned assessment requires shadow request version 1.2")
         if self.version=="1.0" and ("audio" in self.outputs or self.narration or self.audio):
             raise ValueError("Narration configuration requires shadow request version 1.1")
@@ -69,7 +96,7 @@ class Capability(Frozen):
     roles: tuple[int, ...]
     contract: str
     dependencies: tuple[Stage, ...] = ()
-    version: Literal["1.0", "1.1", "1.2"] = "1.0"
+    version: Literal["1.0", "1.1", "1.2", "1.3"] = "1.0"
     policy: str
     legacy: bool = False
 
@@ -118,13 +145,45 @@ class Usage(Frozen):
     advisory_requests: int = 0
     estimated_input: int = 0
     reserved_output: int = 0
-    paid_requests: Literal[0] = 0
+    paid_requests: int = Field(0, ge=0)
     automatic_retries: Literal[0] = 0
 
 
+class Correction(Frozen):
+    """One audited correction and its effect on every other accepted artifact."""
+    sequence: int
+    detected_by: Stage
+    owner: Stage
+    code: str
+    scope: tuple[str, ...] = ()
+    mechanism: Mechanism
+    before: Digest | None = None
+    after: Digest | None = None
+    invalidated: tuple[Stage, ...] = ()
+    regenerated: tuple[Stage, ...] = ()
+    preserved: tuple[Stage, ...] = ()
+    revalidated: bool = False
+
+
+class ProviderReport(Frozen):
+    """Totals from the shared execution ledger. Transport names whether anything left this machine."""
+    transport: Literal["none", "sdk_mock", "live"] = "none"
+    requests: int = 0
+    repairs: int = 0
+    replayed: int = 0
+    denied: int = 0
+    reserved_input: int = 0
+    reserved_output: int = 0
+    input_tokens: int = 0
+    output_tokens: int = 0
+    unknown_usage: int = 0
+    stopped: str | None = None
+    by_agent: dict[str, dict[str, int]] = Field(default_factory=dict)
+
+
 class Execution(Frozen):
-    version: Literal["1.0"] = "1.0"
-    mode: Literal["shadow"] = "shadow"
+    version: Literal["1.0", "1.1"] = "1.0"
+    mode: Mode = "shadow"
     id: UUID
     input_fingerprint: Digest
     plan: ExecutionPlan
@@ -135,3 +194,13 @@ class Execution(Frozen):
     delivered: tuple[Output, ...] = ()
     approval: str = "UNVERIFIED"
     release_blockers: tuple[str, ...] = RELEASE_BLOCKERS
+    corrections: tuple[Correction, ...] = ()
+    provider: ProviderReport = ProviderReport()
+
+    @model_validator(mode="after")
+    def paid_usage_is_hybrid_only(self):
+        if self.usage.paid_requests and not (self.request.hybrid and self.provider.transport == "live"):
+            raise ValueError("Paid requests require an authorized hybrid execution")
+        if self.mode != self.request.mode:
+            raise ValueError("Execution mode differs from its request")
+        return self

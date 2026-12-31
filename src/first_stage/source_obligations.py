@@ -11,7 +11,7 @@ _UNITS = (
     r"m³/hr?|m³/min|µL/min|L/min|mL/min|mL/hr?|L/hr?|"
     r"mg/mL|µg/mL|ug/mL|g/L|mg/L|mg/kg|µg/kg|ug/kg|"
     r"m³|m3|cm²|cm2|m²|m2|µm|μm|um|"
-    r"kg|mg|µg|ug|g|mm|cm|m|mL|L|°\s*[CF]|N[·-]?m|kPa|Pa|psi|bar|rpm|seconds?|"
+    r"kg|mg|µg|ug|g|mm|cm|m|mL|L|°\s*[CF]|N[·-]?m|kPa|Pa|psi|bar|mbar|hPa|MPa|mmHg|ppm|ppb|Hz|rpm|seconds?|"
     r"(?:cumulative\s+)?minutes?|hours?|(?:(?:calendar|business|working)\s+)?days?|weeks?|months?|years?|"
     r"wash\s+cycles?|cycles?|passes?|"
     r"%(?:\s*(?:v/v|w/v|w/w))?(?:\s*RH)?"

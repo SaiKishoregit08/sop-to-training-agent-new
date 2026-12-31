@@ -70,12 +70,17 @@ def build(package: IntermediateJSONPackage, settings, grounding=None) -> Invento
                     eligible=req.req_id in ids, mandatory=mandatory, protection=protection, facts=facts, fields=fields,
                     limits=tuple(req.verbatim_limits), exceptions=tuple(req.exceptions),
                     visuals=tuple(req.visual_asset_ids), signals=signals))
+    cited = "\n".join(f"{r.statement} {r.source.section}" for group in gate.eligible_requirements_by_module.values()
+                      for r in group)
     for a in pkg.annexures:
         text = f"{a.title}. {a.purpose}"
+        # An eligible requirement that names the form already carries its duty. Hold only an uncited binding form.
+        binding = is_binding(a.purpose) and not re.search(
+            rf"(?<![\w-]){re.escape(a.annexure_id)}(?![\w-])", cited, re.I)
         units.append(EvidenceUnit(id=f"annex/{a.annexure_id}", parent=a.annexure_id, module="annex",
                                   citation=f"{a.source.section} | p. {a.source.page}-{a.source.page_end or a.source.page}",
                                   label=a.title, text=text, original=text, eligible=True,
-                                  mandatory=is_binding(a.purpose), protection="confirmed" if is_binding(a.purpose) else "unmarked", facts=()))
+                                  mandatory=binding, protection="confirmed" if binding else "unmarked", facts=()))
     if len({u.id for u in units}) != len(units):
         raise ValueError("Duplicate evidence identity")
     return Inventory(digest=hashlib.sha256(raw.encode()).hexdigest(), source_schema=pkg.schema_version,

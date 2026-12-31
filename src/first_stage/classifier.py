@@ -252,7 +252,7 @@ class LLMClassificationResponse(StrictContractModel):
     out_of_scope_reason: str | None = None
 
 
-def create_instructor_client(settings: Settings) -> Any:
+def create_instructor_client(settings: Settings, *, http_client: Any = None) -> Any:
     """Create an Instructor-wrapped OpenAI or AzureOpenAI client lazily."""
     if not settings.llm_api_key.strip():
         raise ValueError("LLM_API_KEY must be configured before constructing an LLM client.")
@@ -267,11 +267,13 @@ def create_instructor_client(settings: Settings) -> Any:
             api_key=settings.llm_api_key,
             azure_endpoint=settings.llm_base_url,
             api_version=os.getenv("LLM_API_VERSION", "2024-10-21"),
+            http_client=http_client,
         )
     else:
         raw_client = OpenAI(
             api_key=settings.llm_api_key,
             base_url=settings.llm_base_url,
+            http_client=http_client,
         )
     return instructor.from_openai(raw_client)
 

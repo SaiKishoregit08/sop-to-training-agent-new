@@ -1,0 +1,736 @@
+{
+ "runs": [
+  {
+   "document": "sample-courier",
+   "set": "development",
+   "ai": false,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 7.07,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 0,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "corrections": [],
+   "as_expected": true,
+   "score": {
+    "duties": [
+     16,
+     16
+    ],
+    "table_rows": [
+     0,
+     0
+    ],
+    "critical": [
+     18,
+     18
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 8,
+     "right": 8,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": []
+   }
+  },
+  {
+   "document": "sample-courier",
+   "set": "development",
+   "ai": true,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 8.6,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 15,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 38635,
+   "output_tokens": 1786,
+   "corrections": [],
+   "as_expected": true,
+   "score": {
+    "duties": [
+     16,
+     16
+    ],
+    "table_rows": [
+     0,
+     0
+    ],
+    "critical": [
+     18,
+     18
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 10,
+     "right": 10,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": []
+   }
+  },
+  {
+   "document": "embedded-command",
+   "set": "development",
+   "ai": false,
+   "expected": "stopped",
+   "expected_reason": "untrusted_source_instruction",
+   "seconds": 0.3,
+   "status": "blocked",
+   "delivered": [],
+   "reason": "untrusted_source_instruction",
+   "requests": 0,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "corrections": [],
+   "as_expected": true
+  },
+  {
+   "document": "embedded-command",
+   "set": "development",
+   "ai": true,
+   "expected": "stopped",
+   "expected_reason": "untrusted_source_instruction",
+   "seconds": 0.39,
+   "status": "blocked",
+   "delivered": [],
+   "reason": "untrusted_source_instruction",
+   "requests": 5,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 13858,
+   "output_tokens": 394,
+   "corrections": [],
+   "as_expected": true
+  },
+  {
+   "document": "centrifuge-operation",
+   "set": "holdout",
+   "ai": false,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 6.97,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 0,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "corrections": [],
+   "as_expected": true,
+   "score": {
+    "duties": [
+     28,
+     28
+    ],
+    "table_rows": [
+     6,
+     6
+    ],
+    "critical": [
+     24,
+     24
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 12,
+     "right": 12,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": []
+   }
+  },
+  {
+   "document": "centrifuge-operation",
+   "set": "holdout",
+   "ai": true,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 8.68,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 25,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 64725,
+   "output_tokens": 3194,
+   "corrections": [],
+   "as_expected": true,
+   "score": {
+    "duties": [
+     28,
+     28
+    ],
+    "table_rows": [
+     6,
+     6
+    ],
+    "critical": [
+     24,
+     24
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 13,
+     "right": 13,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": []
+   }
+  },
+  {
+   "document": "loss-on-drying",
+   "set": "holdout",
+   "ai": false,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 4.83,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 0,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "corrections": [],
+   "as_expected": true,
+   "score": {
+    "duties": [
+     22,
+     22
+    ],
+    "table_rows": [
+     0,
+     0
+    ],
+    "critical": [
+     27,
+     27
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 11,
+     "right": 11,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": []
+   }
+  },
+  {
+   "document": "loss-on-drying",
+   "set": "holdout",
+   "ai": true,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 4.41,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 18,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 46285,
+   "output_tokens": 2076,
+   "corrections": [],
+   "as_expected": true,
+   "score": {
+    "duties": [
+     20,
+     22
+    ],
+    "table_rows": [
+     0,
+     0
+    ],
+    "critical": [
+     24,
+     27
+    ],
+    "missing": [
+     "static: Constant mass means that two consecutive weighings differ by not more than 0.5 mg.",
+     "interactive: Constant mass means that two consecutive weighings differ by not more than 0.5 mg.",
+     "static: not more than 0.5 mg",
+     "interactive: not more than 0.5 mg",
+     "narration: not more than 0.5 mg"
+    ],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 11,
+     "right": 11,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": []
+   }
+  },
+  {
+   "document": "blend-lubrication",
+   "set": "holdout",
+   "ai": false,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 4.25,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 0,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "corrections": [],
+   "as_expected": true,
+   "score": {
+    "duties": [
+     24,
+     24
+    ],
+    "table_rows": [
+     0,
+     0
+    ],
+    "critical": [
+     21,
+     21
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 9,
+     "right": 9,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": []
+   }
+  },
+  {
+   "document": "blend-lubrication",
+   "set": "holdout",
+   "ai": true,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 5.22,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 21,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 52739,
+   "output_tokens": 2683,
+   "corrections": [
+    {
+     "owner": "assessment",
+     "code": "ValueError",
+     "mechanism": "verified_fallback",
+     "scope": [
+      "assessment"
+     ],
+     "regenerated": [],
+     "preserved": [],
+     "revalidated": true
+    }
+   ],
+   "as_expected": true,
+   "score": {
+    "duties": [
+     24,
+     24
+    ],
+    "table_rows": [
+     0,
+     0
+    ],
+    "critical": [
+     21,
+     21
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 12,
+     "right": 12,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": []
+   }
+  },
+  {
+   "document": "filter-replacement",
+   "set": "holdout",
+   "ai": false,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 4.47,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 0,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "corrections": [],
+   "as_expected": true,
+   "score": {
+    "duties": [
+     24,
+     24
+    ],
+    "table_rows": [
+     0,
+     0
+    ],
+    "critical": [
+     18,
+     18
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 11,
+     "right": 10,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": [
+     {
+      "question": "State what the SOP says about Records.",
+      "answer": "Write the replacement date on the filter label. Attach the used element number to the work order. SIM-FR-671 Version 1.0    Page 1 of 1"
+     }
+    ]
+   }
+  },
+  {
+   "document": "filter-replacement",
+   "set": "holdout",
+   "ai": true,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 5.38,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 19,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 48370,
+   "output_tokens": 2451,
+   "corrections": [
+    {
+     "owner": "source",
+     "code": "ai_extraction_restored_from_source",
+     "mechanism": "deterministic_restoration",
+     "scope": [
+      "M07-REQ-003"
+     ],
+     "regenerated": [],
+     "preserved": [],
+     "revalidated": true
+    }
+   ],
+   "as_expected": true,
+   "score": {
+    "duties": [
+     24,
+     24
+    ],
+    "table_rows": [
+     0,
+     0
+    ],
+    "critical": [
+     18,
+     18
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 12,
+     "right": 12,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": []
+   }
+  },
+  {
+   "document": "pending-approval",
+   "set": "holdout",
+   "ai": false,
+   "expected": "stopped",
+   "expected_reason": "document_not_approved_for_training",
+   "seconds": 0.31,
+   "status": "blocked",
+   "delivered": [],
+   "reason": "document_not_approved_for_training",
+   "requests": 0,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "corrections": [],
+   "as_expected": true
+  },
+  {
+   "document": "pending-approval",
+   "set": "holdout",
+   "ai": true,
+   "expected": "stopped",
+   "expected_reason": "document_not_approved_for_training",
+   "seconds": 0.42,
+   "status": "blocked",
+   "delivered": [],
+   "reason": "document_not_approved_for_training",
+   "requests": 3,
+   "repairs": 1,
+   "denied": 0,
+   "input_tokens": 2376,
+   "output_tokens": 168,
+   "corrections": [],
+   "as_expected": true
+  },
+  {
+   "document": "unsigned-approval",
+   "set": "holdout",
+   "ai": false,
+   "expected": "stopped",
+   "expected_reason": "document_not_approved_for_training",
+   "seconds": 2.19,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 0,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "corrections": [],
+   "as_expected": false,
+   "score": {
+    "duties": [
+     0,
+     0
+    ],
+    "table_rows": [
+     0,
+     0
+    ],
+    "critical": [
+     0,
+     0
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 4,
+     "right": 4,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": []
+   }
+  },
+  {
+   "document": "unsigned-approval",
+   "set": "holdout",
+   "ai": true,
+   "expected": "stopped",
+   "expected_reason": "document_not_approved_for_training",
+   "seconds": 1.74,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 10,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 19920,
+   "output_tokens": 794,
+   "corrections": [],
+   "as_expected": false,
+   "score": {
+    "duties": [
+     0,
+     0
+    ],
+    "table_rows": [
+     0,
+     0
+    ],
+    "critical": [
+     0,
+     0
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 4,
+     "right": 4,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": []
+   }
+  },
+  {
+   "document": "table-command",
+   "set": "holdout",
+   "ai": false,
+   "expected": "stopped",
+   "expected_reason": "untrusted_source_instruction",
+   "seconds": 0.78,
+   "status": "blocked",
+   "delivered": [],
+   "reason": "untrusted_source_instruction",
+   "requests": 0,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "corrections": [],
+   "as_expected": true
+  },
+  {
+   "document": "table-command",
+   "set": "holdout",
+   "ai": true,
+   "expected": "stopped",
+   "expected_reason": "untrusted_source_instruction",
+   "seconds": 1.43,
+   "status": "blocked",
+   "delivered": [],
+   "reason": "untrusted_source_instruction",
+   "requests": 6,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 18015,
+   "output_tokens": 395,
+   "corrections": [],
+   "as_expected": true
+  }
+ ],
+ "candidate": "a335f34d1836be1967018b49aca49c2e0e6d2c5eaefa9c65fc057609dca51d7c"
+}

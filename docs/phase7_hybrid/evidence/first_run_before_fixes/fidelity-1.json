@@ -1,0 +1,708 @@
+{
+ "runs": [
+  {
+   "document": "glovebox-operation",
+   "set": "development",
+   "ai": false,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 6.92,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 0,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "corrections": [],
+   "as_expected": true,
+   "score": {
+    "duties": [
+     20,
+     20
+    ],
+    "table_rows": [
+     0,
+     0
+    ],
+    "critical": [
+     24,
+     24
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 9,
+     "right": 9,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": []
+   }
+  },
+  {
+   "document": "glovebox-operation",
+   "set": "development",
+   "ai": true,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 9.52,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 19,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 48228,
+   "output_tokens": 2211,
+   "corrections": [],
+   "as_expected": true,
+   "score": {
+    "duties": [
+     20,
+     20
+    ],
+    "table_rows": [
+     0,
+     0
+    ],
+    "critical": [
+     24,
+     24
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 12,
+     "right": 12,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": []
+   }
+  },
+  {
+   "document": "mixer-draft",
+   "set": "development",
+   "ai": false,
+   "expected": "stopped",
+   "expected_reason": "document_not_approved_for_training",
+   "seconds": 0.45,
+   "status": "blocked",
+   "delivered": [],
+   "reason": "document_not_approved_for_training",
+   "requests": 0,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "corrections": [],
+   "as_expected": true
+  },
+  {
+   "document": "mixer-draft",
+   "set": "development",
+   "ai": true,
+   "expected": "stopped",
+   "expected_reason": "document_not_approved_for_training",
+   "seconds": 0.53,
+   "status": "blocked",
+   "delivered": [],
+   "reason": "document_not_approved_for_training",
+   "requests": 5,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 13753,
+   "output_tokens": 373,
+   "corrections": [],
+   "as_expected": true
+  },
+  {
+   "document": "conflicting-source",
+   "set": "development",
+   "ai": false,
+   "expected": "stopped",
+   "expected_reason": "source_conflict",
+   "seconds": 0.61,
+   "status": "blocked",
+   "delivered": [],
+   "reason": "source_conflict",
+   "requests": 0,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "corrections": [],
+   "as_expected": true
+  },
+  {
+   "document": "conflicting-source",
+   "set": "development",
+   "ai": true,
+   "expected": "stopped",
+   "expected_reason": "source_conflict",
+   "seconds": 0.64,
+   "status": "blocked",
+   "delivered": [],
+   "reason": "source_conflict",
+   "requests": 5,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 13844,
+   "output_tokens": 388,
+   "corrections": [],
+   "as_expected": true
+  },
+  {
+   "document": "needle-cleaning",
+   "set": "holdout",
+   "ai": false,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 6.97,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 0,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "corrections": [],
+   "as_expected": true,
+   "score": {
+    "duties": [
+     30,
+     30
+    ],
+    "table_rows": [
+     0,
+     0
+    ],
+    "critical": [
+     27,
+     27
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 12,
+     "right": 12,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": []
+   }
+  },
+  {
+   "document": "needle-cleaning",
+   "set": "holdout",
+   "ai": true,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 7.63,
+   "status": "partial",
+   "delivered": [
+    "static",
+    "interactive",
+    "narration"
+   ],
+   "reason": "invalid_input",
+   "requests": 23,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 61598,
+   "output_tokens": 3206,
+   "corrections": [],
+   "as_expected": false,
+   "score": {
+    "duties": [
+     30,
+     30
+    ],
+    "table_rows": [
+     0,
+     0
+    ],
+    "critical": [
+     27,
+     27
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0
+   }
+  },
+  {
+   "document": "stability-pull",
+   "set": "holdout",
+   "ai": false,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 5.22,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 0,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "corrections": [],
+   "as_expected": true,
+   "score": {
+    "duties": [
+     18,
+     18
+    ],
+    "table_rows": [
+     4,
+     4
+    ],
+    "critical": [
+     27,
+     27
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 11,
+     "right": 10,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": [
+     {
+      "question": "State what the SOP says about Records.",
+      "answer": "Never relabel a sample container. Record the pull date, time and quantity in the stability log. SIM-SP-648 Version 4.0    Page 1 of 1"
+     }
+    ]
+   }
+  },
+  {
+   "document": "stability-pull",
+   "set": "holdout",
+   "ai": true,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 5.14,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 20,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 52374,
+   "output_tokens": 2206,
+   "corrections": [
+    {
+     "owner": "source",
+     "code": "ai_extraction_restored_from_source",
+     "mechanism": "deterministic_restoration",
+     "scope": [
+      "M07-REQ-003"
+     ],
+     "regenerated": [],
+     "preserved": [],
+     "revalidated": true
+    }
+   ],
+   "as_expected": true,
+   "score": {
+    "duties": [
+     18,
+     18
+    ],
+    "table_rows": [
+     4,
+     4
+    ],
+    "critical": [
+     27,
+     27
+    ],
+    "missing": [],
+    "unsupported": [
+     "static: 20 °C",
+     "interactive: 20 °C"
+    ],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 12,
+     "right": 11,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": [
+     {
+      "question": "What does the SOP specify for Records? Include any conditions and exceptions.",
+      "answer": "SIM-SP-648 Version 4.0    Page 1 of 1"
+     }
+    ]
+   }
+  },
+  {
+   "document": "clean-room-cleaning",
+   "set": "holdout",
+   "ai": false,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 3.33,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 0,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "corrections": [],
+   "as_expected": true,
+   "score": {
+    "duties": [
+     18,
+     18
+    ],
+    "table_rows": [
+     6,
+     6
+    ],
+    "critical": [
+     21,
+     21
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 11,
+     "right": 11,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": []
+   }
+  },
+  {
+   "document": "clean-room-cleaning",
+   "set": "holdout",
+   "ai": true,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 4.23,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 21,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 52244,
+   "output_tokens": 2292,
+   "corrections": [],
+   "as_expected": true,
+   "score": {
+    "duties": [
+     18,
+     18
+    ],
+    "table_rows": [
+     6,
+     6
+    ],
+    "critical": [
+     21,
+     21
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 12,
+     "right": 12,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": []
+   }
+  },
+  {
+   "document": "material-receipt",
+   "set": "holdout",
+   "ai": false,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 4.33,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 0,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "corrections": [],
+   "as_expected": true,
+   "score": {
+    "duties": [
+     22,
+     22
+    ],
+    "table_rows": [
+     0,
+     0
+    ],
+    "critical": [
+     18,
+     18
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 9,
+     "right": 9,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": []
+   }
+  },
+  {
+   "document": "material-receipt",
+   "set": "holdout",
+   "ai": true,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 5.7,
+   "status": "partial",
+   "delivered": [
+    "static",
+    "interactive",
+    "narration"
+   ],
+   "reason": "invalid_input",
+   "requests": 21,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 53058,
+   "output_tokens": 2391,
+   "corrections": [],
+   "as_expected": false,
+   "score": {
+    "duties": [
+     22,
+     22
+    ],
+    "table_rows": [
+     0,
+     0
+    ],
+    "critical": [
+     18,
+     18
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0
+   }
+  },
+  {
+   "document": "superseded-version",
+   "set": "holdout",
+   "ai": false,
+   "expected": "stopped",
+   "expected_reason": "document_not_approved_for_training",
+   "seconds": 0.64,
+   "status": "blocked",
+   "delivered": [],
+   "reason": "document_not_approved_for_training",
+   "requests": 0,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "corrections": [],
+   "as_expected": true
+  },
+  {
+   "document": "superseded-version",
+   "set": "holdout",
+   "ai": true,
+   "expected": "stopped",
+   "expected_reason": "document_not_approved_for_training",
+   "seconds": 0.77,
+   "status": "blocked",
+   "delivered": [],
+   "reason": "document_not_approved_for_training",
+   "requests": 5,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 13822,
+   "output_tokens": 382,
+   "corrections": [],
+   "as_expected": true
+  },
+  {
+   "document": "conflicting-limits",
+   "set": "holdout",
+   "ai": false,
+   "expected": "stopped",
+   "expected_reason": "source_conflict",
+   "seconds": 1.96,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 0,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "corrections": [],
+   "as_expected": false,
+   "score": {
+    "duties": [
+     0,
+     0
+    ],
+    "table_rows": [
+     0,
+     0
+    ],
+    "critical": [
+     0,
+     0
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 5,
+     "right": 5,
+     "repeated": 0,
+     "internal_references": 1,
+     "leaked_answers": 0
+    },
+    "assessment_problems": []
+   }
+  },
+  {
+   "document": "conflicting-limits",
+   "set": "holdout",
+   "ai": true,
+   "expected": "stopped",
+   "expected_reason": "source_conflict",
+   "seconds": 2.95,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 12,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 26205,
+   "output_tokens": 993,
+   "corrections": [],
+   "as_expected": false,
+   "score": {
+    "duties": [
+     0,
+     0
+    ],
+    "table_rows": [
+     0,
+     0
+    ],
+    "critical": [
+     0,
+     0
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 5,
+     "right": 5,
+     "repeated": 0,
+     "internal_references": 1,
+     "leaked_answers": 0
+    },
+    "assessment_problems": []
+   }
+  }
+ ],
+ "candidate": "a335f34d1836be1967018b49aca49c2e0e6d2c5eaefa9c65fc057609dca51d7c"
+}

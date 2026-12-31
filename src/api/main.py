@@ -694,26 +694,16 @@ def run_pdf_extraction_stages(
 _DEFAULT_RUN_PDF_EXTRACTION_STAGES = run_pdf_extraction_stages
 
 
-async def _process_uploaded_pdf(
-    file: UploadFile,
+def extract_uploaded_pdf(
+    content: bytes,
+    filename: str | None,
     settings: Settings,
     strict_grounding: bool = False,
     *,
-    use_training_arrangement: bool = True,
-    summarize_training_content: bool = True,
-    summarization_mode: SummarizationMode | None = None,
-    use_llm_summarization: bool = False,
-    interactive: bool = False,
-    vendor_id: VendorId = "microsoft_powerpoint_copilot",
-    use_llm_interactive: bool = False,
-    batch_size: int | None = None,
-    annexure_forms: tuple[AnnexureFormSpec, ...] = (),
     require_readable_text: bool = False,
-    branding: BrandingSnapshot | None = None,
-) -> PromptPipelineResponse:
-    """Write UploadFile into a temp directory, run Stages 1->2.5->4, and clean up."""
-    safe_filename = _sanitize_upload_filename(file.filename)
-    content = await file.read()
+) -> tuple[IntermediateJSONPackage, SourceGroundingReport | None, tuple[AnnexureFormSpec, ...]]:
+    """Write the upload into a temp directory, run Stages 1->2.5, and clean up."""
+    safe_filename = _sanitize_upload_filename(filename)
     tmp_dir = Path(tempfile.mkdtemp(prefix="sop_upload_"))
     try:
         tmp_path = tmp_dir / safe_filename
@@ -745,25 +735,49 @@ async def _process_uploaded_pdf(
             ann_crit = collect_annexure_criteria(parsed_doc, package.annexures)
             rec_reqs = [req.statement for mod in package.modules if mod.module_id == "M07" for req in mod.requirements]
             annex_forms = extract_annexure_forms(parsed_doc, package.annexures, ann_crit, rec_reqs)
-        result = run_deterministic_prompt_stages(
-            package,
-            settings,
-            use_training_arrangement=use_training_arrangement,
-            summarize_training_content=summarize_training_content,
-            use_llm_summarization=use_llm_summarization,
-            branding=branding,
-            summarization_mode=summarization_mode,
-            interactive=interactive,
-            vendor_id=vendor_id,
-            use_llm_interactive=use_llm_interactive,
-            batch_size=batch_size,
-            annexure_forms=annex_forms,
-        )
-        if grounding_report is not None:
-            result = result.model_copy(update={"grounding_report": grounding_report})
-        return result
+        return package, grounding_report, annex_forms
     finally:
         shutil.rmtree(tmp_dir, ignore_errors=True)
+
+
+async def _process_uploaded_pdf(
+    file: UploadFile,
+    settings: Settings,
+    strict_grounding: bool = False,
+    *,
+    use_training_arrangement: bool = True,
+    summarize_training_content: bool = True,
+    summarization_mode: SummarizationMode | None = None,
+    use_llm_summarization: bool = False,
+    interactive: bool = False,
+    vendor_id: VendorId = "microsoft_powerpoint_copilot",
+    use_llm_interactive: bool = False,
+    batch_size: int | None = None,
+    annexure_forms: tuple[AnnexureFormSpec, ...] = (),
+    require_readable_text: bool = False,
+    branding: BrandingSnapshot | None = None,
+) -> PromptPipelineResponse:
+    """Run Stages 1->2.5->4 for an uploaded SOP PDF."""
+    package, grounding_report, annex_forms = extract_uploaded_pdf(
+        await file.read(), file.filename, settings, strict_grounding, require_readable_text=require_readable_text,
+    )
+    result = run_deterministic_prompt_stages(
+        package,
+        settings,
+        use_training_arrangement=use_training_arrangement,
+        summarize_training_content=summarize_training_content,
+        use_llm_summarization=use_llm_summarization,
+        branding=branding,
+        summarization_mode=summarization_mode,
+        interactive=interactive,
+        vendor_id=vendor_id,
+        use_llm_interactive=use_llm_interactive,
+        batch_size=batch_size,
+        annexure_forms=annex_forms,
+    )
+    if grounding_report is not None:
+        result = result.model_copy(update={"grounding_report": grounding_report})
+    return result
 
 
 def _persist_if_requested(

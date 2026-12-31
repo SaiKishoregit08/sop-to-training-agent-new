@@ -1,0 +1,5628 @@
+{
+ "runs": [
+  {
+   "document": "glovebox-operation",
+   "agent": "first_stage",
+   "fault": "exclude",
+   "occurrence": 2,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 19,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 46985,
+    "output_tokens": 2184,
+    "corrections": [
+     {
+      "owner": "source",
+      "code": "ai_extraction_restored_from_source",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M02-REQ-003"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      20,
+      20
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      24,
+      24
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 11,
+      "right": 11,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "82463974b16e2eef93278650722bb448d6257f4cac96aad4a8c387c9572d93b4",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 19,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 46985,
+    "output_tokens": 2184,
+    "corrections": [
+     {
+      "owner": "source",
+      "code": "ai_extraction_restored_from_source",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M02-REQ-003"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      20,
+      20
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      24,
+      24
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 11,
+      "right": 11,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "6157b3a698a78674470f383e00c99296664e8b171b05c04d38ffc080d2584a73",
+   "raw": {
+    "right": 69,
+    "items": 71
+   },
+   "validated_only": []
+  },
+  {
+   "document": "glovebox-operation",
+   "agent": "selection",
+   "fault": "timeout",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 19,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 45017,
+    "output_tokens": 1897,
+    "corrections": [
+     {
+      "owner": "selection",
+      "code": "unresolved_selection",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "annex/FORM-GB-01"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     },
+     {
+      "owner": "selection",
+      "code": "budget,provider_failure",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M01-REQ-001/1",
+       "M02-REQ-001/1",
+       "M02-REQ-002/1",
+       "M04-REQ-001/1",
+       "M04-REQ-002/1",
+       "M04-REQ-003/1",
+       "M04-REQ-004/1",
+       "M05-REQ-001/1",
+       "M05-REQ-002/1",
+       "M05-REQ-003/1",
+       "M05-REQ-003/2",
+       "M06-REQ-001/1",
+       "M07-REQ-001/1"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      20,
+      20
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      24,
+      24
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "89eb77354d34fb7cdbe80519ab4fd2c1ef1462ed72a27dcad361b822a677e53e",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 19,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 45017,
+    "output_tokens": 1897,
+    "corrections": [
+     {
+      "owner": "selection",
+      "code": "unresolved_selection",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "annex/FORM-GB-01"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     },
+     {
+      "owner": "selection",
+      "code": "budget,provider_failure",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M01-REQ-001/1",
+       "M02-REQ-001/1",
+       "M02-REQ-002/1",
+       "M04-REQ-001/1",
+       "M04-REQ-002/1",
+       "M04-REQ-003/1",
+       "M04-REQ-004/1",
+       "M05-REQ-001/1",
+       "M05-REQ-002/1",
+       "M05-REQ-003/1",
+       "M05-REQ-003/2",
+       "M06-REQ-001/1",
+       "M07-REQ-001/1"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      20,
+      20
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      24,
+      24
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "2ed74dcd3a5551518a2bcb38693d5fa89d711a4338ab9caed7d7ac0e7c51a7af",
+   "raw": {
+    "right": 61,
+    "items": 75
+   },
+   "validated_only": []
+  },
+  {
+   "document": "glovebox-operation",
+   "agent": "presentation",
+   "fault": "invalid_option",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 19,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 47691,
+    "output_tokens": 2205,
+    "corrections": [
+     {
+      "owner": "presentation",
+      "code": "invalid_option",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "LESSON"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      20,
+      20
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      24,
+      24
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "d937c70ef7314d933992c72a135760fa7e54fbf8d24c8a7f702b5156140731f9",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 20,
+    "repairs": 1,
+    "denied": 0,
+    "input_tokens": 49687,
+    "output_tokens": 2232,
+    "corrections": [
+     {
+      "owner": "presentation",
+      "code": "invalid_option",
+      "mechanism": "scoped_ai",
+      "scope": [
+       "LESSON"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      20,
+      20
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      24,
+      24
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "1563211ef31f0a675e409d9a8dfc60179bd06bc76761f12051a0f9dcfe020796",
+   "raw": {
+    "right": 74,
+    "items": 75
+   },
+   "validated_only": [
+    "assessment"
+   ]
+  },
+  {
+   "document": "glovebox-operation",
+   "agent": "narration",
+   "fault": "timeout",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 19,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 46888,
+    "output_tokens": 2179,
+    "corrections": [
+     {
+      "owner": "narration",
+      "code": "verified_source_fallback",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "SLIDE-2",
+       "SLIDE-5",
+       "SLIDE-6"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      20,
+      20
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      24,
+      24
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "7434675f482acf7e99744283c970dbd4c21749a69676a37f38a7124bf6359591",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 19,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 46888,
+    "output_tokens": 2179,
+    "corrections": [
+     {
+      "owner": "narration",
+      "code": "verified_source_fallback",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "SLIDE-2",
+       "SLIDE-5",
+       "SLIDE-6"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      20,
+      20
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      24,
+      24
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "6286ca74cdd1d2043ad8df05049d0897b53198b97fb4a3fc51b5fc70e48be17d",
+   "raw": {
+    "right": 72,
+    "items": 75
+   },
+   "validated_only": [
+    "static",
+    "interactive",
+    "assessment"
+   ]
+  },
+  {
+   "document": "sample-courier",
+   "agent": "first_stage",
+   "fault": "empty",
+   "occurrence": 4,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 15,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 38759,
+    "output_tokens": 1678,
+    "corrections": [
+     {
+      "owner": "source",
+      "code": "ai_extraction_restored_from_source",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M06-REQ-001"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      16,
+      16
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 10,
+      "right": 10,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "6af71c030d10db9534acd286d76dc27c9dbd5f65644587a7ffc535e11ddfeb97",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 15,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 38759,
+    "output_tokens": 1678,
+    "corrections": [
+     {
+      "owner": "source",
+      "code": "ai_extraction_restored_from_source",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M06-REQ-001"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      16,
+      16
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 10,
+      "right": 10,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "3061cec238cfb5a28eee9b67d7600f1496d9f04530d8587f5b6a2ac616ed4686",
+   "raw": {
+    "right": 62,
+    "items": 64
+   },
+   "validated_only": []
+  },
+  {
+   "document": "sample-courier",
+   "agent": "selection",
+   "fault": "invalid_json",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 16,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 40037,
+    "output_tokens": 1895,
+    "corrections": [
+     {
+      "owner": "selection",
+      "code": "provider_failure",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M01-REQ-001/1",
+       "M01-REQ-002/1",
+       "M04-REQ-001/1",
+       "M04-REQ-002/1",
+       "M04-REQ-003/1",
+       "M05-REQ-001/1",
+       "M05-REQ-002/1",
+       "M05-REQ-003/1",
+       "M05-REQ-003/2",
+       "M06-REQ-001/1",
+       "M06-REQ-002/1",
+       "M07-REQ-001/1"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      16,
+      16
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 11,
+      "right": 11,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "9a6d7b1730963d7669328f26c2dd464ad2c57eb3fc4af76b0d2dbbcea131670c",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 17,
+    "repairs": 1,
+    "denied": 0,
+    "input_tokens": 44393,
+    "output_tokens": 2163,
+    "corrections": [
+     {
+      "owner": "selection",
+      "code": "provider_failure",
+      "mechanism": "scoped_ai",
+      "scope": [
+       "M01-REQ-001/1",
+       "M01-REQ-002/1",
+       "M04-REQ-001/1",
+       "M04-REQ-002/1",
+       "M04-REQ-003/1",
+       "M05-REQ-001/1",
+       "M05-REQ-002/1",
+       "M05-REQ-003/1",
+       "M05-REQ-003/2",
+       "M06-REQ-001/1",
+       "M06-REQ-002/1",
+       "M07-REQ-001/1"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      16,
+      16
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 11,
+      "right": 11,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "1b801dd8198e39320add0abfa0da5e2a32baaab5a9740c87cdb3e28e7d9592e4",
+   "raw": {
+    "right": 55,
+    "items": 67
+   },
+   "validated_only": []
+  },
+  {
+   "document": "sample-courier",
+   "agent": "presentation",
+   "fault": "missing",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 16,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 40037,
+    "output_tokens": 1889,
+    "corrections": [
+     {
+      "owner": "presentation",
+      "code": "missing_scope",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "SLIDE-1"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      16,
+      16
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 11,
+      "right": 11,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "8e40a3ae19a7d31259c3f61a09cb5caed90ca904db687ee42c91bae62a38ad8a",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 17,
+    "repairs": 1,
+    "denied": 0,
+    "input_tokens": 40750,
+    "output_tokens": 1909,
+    "corrections": [
+     {
+      "owner": "presentation",
+      "code": "missing_scope",
+      "mechanism": "scoped_ai",
+      "scope": [
+       "SLIDE-1"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      16,
+      16
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 11,
+      "right": 11,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "095c21754f1b17188d004f16e1df0527c9a0f6357ad25ae0b37269a36f365d6b",
+   "raw": {
+    "right": 66,
+    "items": 67
+   },
+   "validated_only": [
+    "assessment"
+   ]
+  },
+  {
+   "document": "sample-courier",
+   "agent": "narration",
+   "fault": "stale",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 16,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 40037,
+    "output_tokens": 1891,
+    "corrections": [
+     {
+      "owner": "narration",
+      "code": "verified_source_fallback",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "SLIDE-1",
+       "SLIDE-3"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      16,
+      16
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 11,
+      "right": 11,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "1567c3d38a3882d5daf5b96fc8c22de3fb598d20ed0605acd8d49243102d30f8",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 17,
+    "repairs": 1,
+    "denied": 0,
+    "input_tokens": 40932,
+    "output_tokens": 1917,
+    "corrections": [
+     {
+      "owner": "narration",
+      "code": "scoped_choice_recovered",
+      "mechanism": "scoped_ai",
+      "scope": [
+       "SLIDE-1",
+       "SLIDE-3"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      16,
+      16
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 11,
+      "right": 11,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "f1b61d2d8555d1951a6875c82c38a0e3991724ca401cbb489a4f49f873447020",
+   "raw": {
+    "right": 65,
+    "items": 67
+   },
+   "validated_only": [
+    "static",
+    "interactive",
+    "assessment"
+   ]
+  },
+  {
+   "document": "centrifuge-operation",
+   "agent": "first_stage",
+   "fault": "wrong_number",
+   "occurrence": 4,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 25,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 63812,
+    "output_tokens": 3194,
+    "corrections": [],
+    "score": {
+     "duties": [
+      28,
+      28
+     ],
+     "table_rows": [
+      6,
+      6
+     ],
+     "critical": [
+      24,
+      24
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 13,
+      "right": 13,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "65caf7ee5a1ace50e5cc88383b566fe84a7875e318628ff7f91e07de143ab73c",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 25,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 63812,
+    "output_tokens": 3194,
+    "corrections": [],
+    "score": {
+     "duties": [
+      28,
+      28
+     ],
+     "table_rows": [
+      6,
+      6
+     ],
+     "critical": [
+      24,
+      24
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 13,
+      "right": 13,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "2f3b6a3a874d037c153c65a714a8b109d67d4cf1879b95aceef87583a01d629b",
+   "raw": {
+    "right": 99,
+    "items": 99
+   },
+   "validated_only": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ]
+  },
+  {
+   "document": "centrifuge-operation",
+   "agent": "selection",
+   "fault": "foreign",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 25,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 63812,
+    "output_tokens": 3194,
+    "corrections": [
+     {
+      "owner": "selection",
+      "code": "unresolved_selection",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M01-REQ-001/1"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      28,
+      28
+     ],
+     "table_rows": [
+      6,
+      6
+     ],
+     "critical": [
+      24,
+      24
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 13,
+      "right": 13,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "f268ee58aac7caf219e0338459707e2d7bf54a625ecd91bfb96caf14f37bf100",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 26,
+    "repairs": 1,
+    "denied": 0,
+    "input_tokens": 64944,
+    "output_tokens": 3219,
+    "corrections": [
+     {
+      "owner": "selection",
+      "code": "missing_decision",
+      "mechanism": "scoped_ai",
+      "scope": [
+       "M01-REQ-001/1"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      28,
+      28
+     ],
+     "table_rows": [
+      6,
+      6
+     ],
+     "critical": [
+      24,
+      24
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 13,
+      "right": 13,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "2e9543b13d15017cea39aad6ab66a4f5c8a73554aaa5f40147c7c10423ab7da1",
+   "raw": {
+    "right": 98,
+    "items": 99
+   },
+   "validated_only": []
+  },
+  {
+   "document": "centrifuge-operation",
+   "agent": "instruction",
+   "fault": "500",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 25,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 62537,
+    "output_tokens": 2945,
+    "corrections": [
+     {
+      "owner": "instruction",
+      "code": "multiple_findings",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "M01-REQ-001",
+       "M01-REQ-002",
+       "M01-REQ-003",
+       "M02-REQ-001"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      28,
+      28
+     ],
+     "table_rows": [
+      6,
+      6
+     ],
+     "critical": [
+      24,
+      24
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 13,
+      "right": 13,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "ff639693d814b60cc2aa3799bfe8f683ac388d4bb063f140333eef79199e4107",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 26,
+    "repairs": 1,
+    "denied": 0,
+    "input_tokens": 64438,
+    "output_tokens": 3194,
+    "corrections": [
+     {
+      "owner": "instruction",
+      "code": "invalid source binding",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "M01-REQ-001",
+       "M01-REQ-002",
+       "M01-REQ-003",
+       "M02-REQ-001"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     },
+     {
+      "owner": "instruction",
+      "code": "unsupported objective for source",
+      "mechanism": "scoped_ai",
+      "scope": [
+       "M01-REQ-001",
+       "M01-REQ-002",
+       "M01-REQ-003",
+       "M02-REQ-001"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      28,
+      28
+     ],
+     "table_rows": [
+      6,
+      6
+     ],
+     "critical": [
+      24,
+      24
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 13,
+      "right": 13,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "b06866143ab3e1d1c420a23874664df6879a76b4b22631a14f16989affc0ec71",
+   "raw": {
+    "right": 95,
+    "items": 99
+   },
+   "validated_only": []
+  },
+  {
+   "document": "centrifuge-operation",
+   "agent": "narration",
+   "fault": "invalid_option",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 25,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 63812,
+    "output_tokens": 3196,
+    "corrections": [
+     {
+      "owner": "narration",
+      "code": "verified_source_fallback",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "SLIDE-2"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      28,
+      28
+     ],
+     "table_rows": [
+      6,
+      6
+     ],
+     "critical": [
+      24,
+      24
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 13,
+      "right": 13,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "befe49e73cb71edfc2459ef6fe55697d448f06c11c35437e417f9fb429fec3ef",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 26,
+    "repairs": 1,
+    "denied": 0,
+    "input_tokens": 64668,
+    "output_tokens": 3216,
+    "corrections": [
+     {
+      "owner": "narration",
+      "code": "scoped_choice_recovered",
+      "mechanism": "scoped_ai",
+      "scope": [
+       "SLIDE-2"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      28,
+      28
+     ],
+     "table_rows": [
+      6,
+      6
+     ],
+     "critical": [
+      24,
+      24
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 13,
+      "right": 13,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "22f2327b550bb76e57e2f3e3e8871eb09ff1db4beaf0353c439b8d99a8ebbcc7",
+   "raw": {
+    "right": 98,
+    "items": 99
+   },
+   "validated_only": [
+    "static",
+    "interactive",
+    "assessment"
+   ]
+  },
+  {
+   "document": "centrifuge-operation",
+   "agent": "assessment",
+   "fault": "timeout",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 25,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 60301,
+    "output_tokens": 3150,
+    "corrections": [
+     {
+      "owner": "assessment",
+      "code": "source_fallback",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "Q001",
+       "Q002",
+       "Q003",
+       "Q004",
+       "Q005"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      28,
+      28
+     ],
+     "table_rows": [
+      6,
+      6
+     ],
+     "critical": [
+      24,
+      24
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 13,
+      "right": 13,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "136d6c70301cb21d107a2b434532a7fbfe2e82d7b5a3eade96c912303d5ec61a",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 26,
+    "repairs": 1,
+    "denied": 0,
+    "input_tokens": 63849,
+    "output_tokens": 3194,
+    "corrections": [
+     {
+      "owner": "assessment",
+      "code": "scoped_repair",
+      "mechanism": "scoped_ai",
+      "scope": [
+       "Q001",
+       "Q002",
+       "Q003",
+       "Q004",
+       "Q005"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      28,
+      28
+     ],
+     "table_rows": [
+      6,
+      6
+     ],
+     "critical": [
+      24,
+      24
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 13,
+      "right": 13,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "b6f14fe972a89f1bdfec6a280319ddac951408a1208f1e0708b81148bef76ef7",
+   "raw": {
+    "right": 94,
+    "items": 99
+   },
+   "validated_only": [
+    "static",
+    "interactive",
+    "narration"
+   ]
+  },
+  {
+   "document": "needle-cleaning",
+   "agent": "first_stage",
+   "fault": "exclude",
+   "occurrence": 4,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 23,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 61793,
+    "output_tokens": 3306,
+    "corrections": [
+     {
+      "owner": "source",
+      "code": "ai_extraction_restored_from_source",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M04-REQ-007",
+       "M04-REQ-008",
+       "M04-REQ-009",
+       "M04-REQ-010",
+       "M04-REQ-011",
+       "M04-REQ-012"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      30,
+      30
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 13,
+      "right": 13,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "9d0d3bba0f340fbb65bad3c47ab2e014940a2c4649f46d2dda5dac0bd85eb4f9",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 23,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 61793,
+    "output_tokens": 3306,
+    "corrections": [
+     {
+      "owner": "source",
+      "code": "ai_extraction_restored_from_source",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M04-REQ-007",
+       "M04-REQ-008",
+       "M04-REQ-009",
+       "M04-REQ-010",
+       "M04-REQ-011",
+       "M04-REQ-012"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      30,
+      30
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 13,
+      "right": 13,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "39516d3da8feab8251e64eb3ad08f7ddfa37a20fda36bf2673dbcfc0eac7128f",
+   "raw": {
+    "right": 90,
+    "items": 96
+   },
+   "validated_only": []
+  },
+  {
+   "document": "needle-cleaning",
+   "agent": "selection",
+   "fault": "timeout",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 23,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 58351,
+    "output_tokens": 2782,
+    "corrections": [
+     {
+      "owner": "selection",
+      "code": "unresolved_selection",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M01-REQ-002/1"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     },
+     {
+      "owner": "selection",
+      "code": "budget,provider_failure",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M01-REQ-001/1",
+       "M02-REQ-001/1",
+       "M02-REQ-002/1",
+       "M03-REQ-001/1",
+       "M04-REQ-001/1",
+       "M04-REQ-002/1",
+       "M04-REQ-003/1",
+       "M04-REQ-004/1",
+       "M04-REQ-005/1",
+       "M04-REQ-006/1",
+       "M05-REQ-001/1",
+       "M05-REQ-002/1",
+       "M05-REQ-003/1",
+       "M05-REQ-004/1",
+       "M05-REQ-005/1",
+       "M05-REQ-005/2",
+       "M06-REQ-001/1",
+       "M07-REQ-001/1"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      30,
+      30
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 13,
+      "right": 13,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "048fdcf4a8b60b8a083524fb8d50c2e7f7ba514e295a6a501dcf897788fa42c7",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 23,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 58351,
+    "output_tokens": 2782,
+    "corrections": [
+     {
+      "owner": "selection",
+      "code": "unresolved_selection",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M01-REQ-002/1"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     },
+     {
+      "owner": "selection",
+      "code": "budget,provider_failure",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M01-REQ-001/1",
+       "M02-REQ-001/1",
+       "M02-REQ-002/1",
+       "M03-REQ-001/1",
+       "M04-REQ-001/1",
+       "M04-REQ-002/1",
+       "M04-REQ-003/1",
+       "M04-REQ-004/1",
+       "M04-REQ-005/1",
+       "M04-REQ-006/1",
+       "M05-REQ-001/1",
+       "M05-REQ-002/1",
+       "M05-REQ-003/1",
+       "M05-REQ-004/1",
+       "M05-REQ-005/1",
+       "M05-REQ-005/2",
+       "M06-REQ-001/1",
+       "M07-REQ-001/1"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      30,
+      30
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 13,
+      "right": 13,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "c742b09110c1041426c5586ed88a7a70670eb89b4a6d0279e58684d5c188b4d8",
+   "raw": {
+    "right": 77,
+    "items": 96
+   },
+   "validated_only": []
+  },
+  {
+   "document": "needle-cleaning",
+   "agent": "presentation",
+   "fault": "invalid_option",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 23,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 61636,
+    "output_tokens": 3207,
+    "corrections": [
+     {
+      "owner": "presentation",
+      "code": "invalid_option",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "LESSON"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      30,
+      30
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 13,
+      "right": 13,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "f700566571bcfea138dac3be5fa752e8aa9a3ea90a9247bb0723cd95b94a769b",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 24,
+    "repairs": 1,
+    "denied": 0,
+    "input_tokens": 64116,
+    "output_tokens": 3227,
+    "corrections": [
+     {
+      "owner": "presentation",
+      "code": "invalid_option",
+      "mechanism": "scoped_ai",
+      "scope": [
+       "LESSON"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      30,
+      30
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 13,
+      "right": 13,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "1f7e1ef91e089c1c85853683152762ee36cf7ae6d2525e5cbeb1f3d27d14ee34",
+   "raw": {
+    "right": 95,
+    "items": 96
+   },
+   "validated_only": [
+    "assessment"
+   ]
+  },
+  {
+   "document": "needle-cleaning",
+   "agent": "narration",
+   "fault": "timeout",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 23,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 60640,
+    "output_tokens": 3180,
+    "corrections": [
+     {
+      "owner": "narration",
+      "code": "verified_source_fallback",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "SLIDE-1",
+       "SLIDE-3"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      30,
+      30
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 13,
+      "right": 13,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "33aebded95bad5438df8d2f188af6640eb0a23cffcee4282dd447b409245153d",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 23,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 60640,
+    "output_tokens": 3180,
+    "corrections": [
+     {
+      "owner": "narration",
+      "code": "verified_source_fallback",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "SLIDE-1",
+       "SLIDE-3"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      30,
+      30
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 13,
+      "right": 13,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "809ddcb3be7a4c0edef8945f597ca62e3b997024148e4c4e0776000f134ace41",
+   "raw": {
+    "right": 94,
+    "items": 96
+   },
+   "validated_only": [
+    "static",
+    "interactive",
+    "assessment"
+   ]
+  },
+  {
+   "document": "loss-on-drying",
+   "agent": "first_stage",
+   "fault": "empty",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 18,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 47631,
+    "output_tokens": 2111,
+    "corrections": [
+     {
+      "owner": "source",
+      "code": "ai_extraction_restored_from_source",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M01-REQ-001"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      22,
+      22
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "e8072177dacb10f9594513b165355a68bc4109e0800c800090951773d5d7e04f",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 18,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 47631,
+    "output_tokens": 2111,
+    "corrections": [
+     {
+      "owner": "source",
+      "code": "ai_extraction_restored_from_source",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M01-REQ-001"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      22,
+      22
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "0948c5522d4f9e7641435563992d8ac6a9e063cfd3afd901544471bdea96f543",
+   "raw": {
+    "right": 70,
+    "items": 71
+   },
+   "validated_only": []
+  },
+  {
+   "document": "loss-on-drying",
+   "agent": "selection",
+   "fault": "invalid_json",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 18,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 47609,
+    "output_tokens": 2179,
+    "corrections": [
+     {
+      "owner": "selection",
+      "code": "unresolved_selection",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M01-REQ-001/1"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     },
+     {
+      "owner": "selection",
+      "code": "provider_failure",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M01-REQ-002/1",
+       "M02-REQ-001/1",
+       "M04-REQ-001/1",
+       "M04-REQ-002/1",
+       "M04-REQ-003/1",
+       "M04-REQ-004/1",
+       "M04-REQ-005/1",
+       "M05-REQ-001/1",
+       "M06-REQ-001/1",
+       "M06-REQ-002/1",
+       "M07-REQ-001/1"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      22,
+      22
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "745ee939383da3d41b4cd5b6ac555ed8969ff4b28126e2088889f0e1d3f581fa",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 19,
+    "repairs": 1,
+    "denied": 0,
+    "input_tokens": 51897,
+    "output_tokens": 2447,
+    "corrections": [
+     {
+      "owner": "selection",
+      "code": "provider_failure",
+      "mechanism": "scoped_ai",
+      "scope": [
+       "M01-REQ-001/1",
+       "M01-REQ-002/1",
+       "M02-REQ-001/1",
+       "M04-REQ-001/1",
+       "M04-REQ-002/1",
+       "M04-REQ-003/1",
+       "M04-REQ-004/1",
+       "M04-REQ-005/1",
+       "M05-REQ-001/1",
+       "M06-REQ-001/1",
+       "M06-REQ-002/1",
+       "M07-REQ-001/1"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      22,
+      22
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "61529e4e2fc7eb88fff1f9eb83f084972fba995b751fdc52914a1358c8768f2f",
+   "raw": {
+    "right": 59,
+    "items": 71
+   },
+   "validated_only": []
+  },
+  {
+   "document": "loss-on-drying",
+   "agent": "presentation",
+   "fault": "missing",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 18,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 47557,
+    "output_tokens": 2167,
+    "corrections": [
+     {
+      "owner": "presentation",
+      "code": "missing_scope",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "LESSON"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      22,
+      22
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "7d52d773ea620ada53fa1a29a57fa8296dbd7e85de5a74847064d2f3d3a26bf5",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 19,
+    "repairs": 1,
+    "denied": 0,
+    "input_tokens": 49489,
+    "output_tokens": 2193,
+    "corrections": [
+     {
+      "owner": "presentation",
+      "code": "missing_scope",
+      "mechanism": "scoped_ai",
+      "scope": [
+       "LESSON"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      22,
+      22
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "7e684b952733b81e2128f4fccb6f627bb94d8e190bc4f6ad6ad2e87de37c107d",
+   "raw": {
+    "right": 70,
+    "items": 71
+   },
+   "validated_only": [
+    "assessment"
+   ]
+  },
+  {
+   "document": "loss-on-drying",
+   "agent": "narration",
+   "fault": "stale",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 18,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 47609,
+    "output_tokens": 2175,
+    "corrections": [
+     {
+      "owner": "narration",
+      "code": "verified_source_fallback",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "SLIDE-4"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      22,
+      22
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "c207cd5329cc847b1c2dfc8532b660a5ba79a7c8d4306359fb3e1bc7b50ffd31",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 19,
+    "repairs": 1,
+    "denied": 0,
+    "input_tokens": 48400,
+    "output_tokens": 2195,
+    "corrections": [
+     {
+      "owner": "narration",
+      "code": "scoped_choice_recovered",
+      "mechanism": "scoped_ai",
+      "scope": [
+       "SLIDE-4"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      22,
+      22
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "23961f96ee5f1f1bca6076051ab2eb740f3fb34879f60dabde825d6b11e643a5",
+   "raw": {
+    "right": 70,
+    "items": 71
+   },
+   "validated_only": [
+    "static",
+    "interactive",
+    "assessment"
+   ]
+  },
+  {
+   "document": "stability-pull",
+   "agent": "first_stage",
+   "fault": "wrong_number",
+   "occurrence": 2,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 19,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 52408,
+    "output_tokens": 2149,
+    "corrections": [],
+    "score": {
+     "duties": [
+      18,
+      18
+     ],
+     "table_rows": [
+      4,
+      4
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "ae0736d1f4450d8cc47f298f4d694614dd3983094e409641df02c5d02ab9f7b2",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 19,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 52408,
+    "output_tokens": 2149,
+    "corrections": [],
+    "score": {
+     "duties": [
+      18,
+      18
+     ],
+     "table_rows": [
+      4,
+      4
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "2608754e034dba80bf52c19c39ada2965e4d942a9d26966130a53672c420dd0e",
+   "raw": {
+    "right": 72,
+    "items": 72
+   },
+   "validated_only": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ]
+  },
+  {
+   "document": "stability-pull",
+   "agent": "selection",
+   "fault": "foreign",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 19,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 52408,
+    "output_tokens": 2150,
+    "corrections": [
+     {
+      "owner": "selection",
+      "code": "provider_failure",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M01-REQ-001/1"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      18,
+      18
+     ],
+     "table_rows": [
+      4,
+      4
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "828b10f942e74a9fbe78e298f038a6d855942f5061a29ee54aac431523e2b94a",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 20,
+    "repairs": 1,
+    "denied": 0,
+    "input_tokens": 53450,
+    "output_tokens": 2175,
+    "corrections": [
+     {
+      "owner": "selection",
+      "code": "missing_decision",
+      "mechanism": "scoped_ai",
+      "scope": [
+       "M01-REQ-001/1"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      18,
+      18
+     ],
+     "table_rows": [
+      4,
+      4
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "407a9debf81a698e02d073c5dac4dcdf9b15a65bf6f8d2da86bd1fb4b4588a04",
+   "raw": {
+    "right": 71,
+    "items": 72
+   },
+   "validated_only": []
+  },
+  {
+   "document": "stability-pull",
+   "agent": "instruction",
+   "fault": "500",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 19,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 51185,
+    "output_tokens": 1900,
+    "corrections": [
+     {
+      "owner": "instruction",
+      "code": "multiple_findings",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "M01-REQ-001",
+       "M02-REQ-001",
+       "M04-REQ-001",
+       "M04-REQ-002"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      18,
+      18
+     ],
+     "table_rows": [
+      4,
+      4
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "3d973891e3c3721adb32856935e405da46aef4be853c40f028e8ebb3f9846c73",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 20,
+    "repairs": 1,
+    "denied": 0,
+    "input_tokens": 53034,
+    "output_tokens": 2149,
+    "corrections": [
+     {
+      "owner": "instruction",
+      "code": "invalid source binding",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "M01-REQ-001",
+       "M02-REQ-001",
+       "M04-REQ-001",
+       "M04-REQ-002"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     },
+     {
+      "owner": "instruction",
+      "code": "unsupported objective for source",
+      "mechanism": "scoped_ai",
+      "scope": [
+       "M01-REQ-001",
+       "M02-REQ-001",
+       "M04-REQ-001",
+       "M04-REQ-002"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      18,
+      18
+     ],
+     "table_rows": [
+      4,
+      4
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "f1e4250cccc4172c47300ea819b7f76db06da6a10e79552f9d82074cfcbeb7fb",
+   "raw": {
+    "right": 68,
+    "items": 72
+   },
+   "validated_only": []
+  },
+  {
+   "document": "stability-pull",
+   "agent": "narration",
+   "fault": "invalid_option",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 19,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 52408,
+    "output_tokens": 2151,
+    "corrections": [
+     {
+      "owner": "narration",
+      "code": "verified_source_fallback",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "SLIDE-2"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      18,
+      18
+     ],
+     "table_rows": [
+      4,
+      4
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "d776ca9159f01e5f860a817d4f22375f89d41d73dbd336212576b42720c5928d",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 20,
+    "repairs": 1,
+    "denied": 0,
+    "input_tokens": 53163,
+    "output_tokens": 2171,
+    "corrections": [
+     {
+      "owner": "narration",
+      "code": "scoped_choice_recovered",
+      "mechanism": "scoped_ai",
+      "scope": [
+       "SLIDE-2"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      18,
+      18
+     ],
+     "table_rows": [
+      4,
+      4
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "32fb769a6701888d53fcfed4c72d0332abce7f594d3b4b683ddd0fcbf6e3887c",
+   "raw": {
+    "right": 71,
+    "items": 72
+   },
+   "validated_only": [
+    "static",
+    "interactive",
+    "assessment"
+   ]
+  },
+  {
+   "document": "stability-pull",
+   "agent": "assessment",
+   "fault": "timeout",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 19,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 47834,
+    "output_tokens": 2105,
+    "corrections": [
+     {
+      "owner": "assessment",
+      "code": "source_fallback",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "Q001",
+       "Q002",
+       "Q003",
+       "Q004",
+       "Q005"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      18,
+      18
+     ],
+     "table_rows": [
+      4,
+      4
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "877ed88f7bdb7f66a289683755307383f00b13f422aa816dce3d78268c1705d0",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 20,
+    "repairs": 1,
+    "denied": 0,
+    "input_tokens": 52445,
+    "output_tokens": 2149,
+    "corrections": [
+     {
+      "owner": "assessment",
+      "code": "scoped_repair",
+      "mechanism": "scoped_ai",
+      "scope": [
+       "Q001",
+       "Q002",
+       "Q003",
+       "Q004",
+       "Q005"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      18,
+      18
+     ],
+     "table_rows": [
+      4,
+      4
+     ],
+     "critical": [
+      27,
+      27
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "7fb6544758ce8235b8c0bce744fb94779ad2c6c37ac93904ff477a313551421b",
+   "raw": {
+    "right": 67,
+    "items": 72
+   },
+   "validated_only": [
+    "static",
+    "interactive",
+    "narration"
+   ]
+  },
+  {
+   "document": "blend-lubrication",
+   "agent": "first_stage",
+   "fault": "exclude",
+   "occurrence": 6,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 21,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 52725,
+    "output_tokens": 2700,
+    "corrections": [
+     {
+      "owner": "source",
+      "code": "ai_extraction_restored_from_source",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M07-REQ-002"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      24,
+      24
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      21,
+      21
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "d7b8c5b15aa34942f814da715976e6f8922f4c13b2b3f3b06ccdb8d72c5dbbe8",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 21,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 52725,
+    "output_tokens": 2700,
+    "corrections": [
+     {
+      "owner": "source",
+      "code": "ai_extraction_restored_from_source",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M07-REQ-002"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      24,
+      24
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      21,
+      21
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "e5a7d4223b0037ebae46da89971da42bffe6fcdf43c67fce37d912d9fad72243",
+   "raw": {
+    "right": 84,
+    "items": 85
+   },
+   "validated_only": []
+  },
+  {
+   "document": "blend-lubrication",
+   "agent": "selection",
+   "fault": "timeout",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 21,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 49066,
+    "output_tokens": 2280,
+    "corrections": [
+     {
+      "owner": "selection",
+      "code": "unresolved_selection",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "annex/FORM-BL-07"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     },
+     {
+      "owner": "selection",
+      "code": "budget,provider_failure",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M01-REQ-001/1",
+       "M02-REQ-001/1",
+       "M02-REQ-002/1",
+       "M04-REQ-001/1",
+       "M04-REQ-002/1",
+       "M04-REQ-003/1",
+       "M04-REQ-004/1",
+       "M05-REQ-001/1",
+       "M05-REQ-002/1",
+       "M05-REQ-003/1",
+       "M05-REQ-004/1",
+       "M05-REQ-004/2",
+       "M05-REQ-004/3",
+       "M06-REQ-001/1",
+       "M06-REQ-001/2",
+       "M06-REQ-002/1",
+       "M07-REQ-001/1"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      24,
+      24
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      21,
+      21
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "28e301356c865aa05c9e61012495670d0c0f974e198b0c97cf4df0235ed59c1a",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 21,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 49066,
+    "output_tokens": 2280,
+    "corrections": [
+     {
+      "owner": "selection",
+      "code": "unresolved_selection",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "annex/FORM-BL-07"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     },
+     {
+      "owner": "selection",
+      "code": "budget,provider_failure",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M01-REQ-001/1",
+       "M02-REQ-001/1",
+       "M02-REQ-002/1",
+       "M04-REQ-001/1",
+       "M04-REQ-002/1",
+       "M04-REQ-003/1",
+       "M04-REQ-004/1",
+       "M05-REQ-001/1",
+       "M05-REQ-002/1",
+       "M05-REQ-003/1",
+       "M05-REQ-004/1",
+       "M05-REQ-004/2",
+       "M05-REQ-004/3",
+       "M06-REQ-001/1",
+       "M06-REQ-001/2",
+       "M06-REQ-002/1",
+       "M07-REQ-001/1"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      24,
+      24
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      21,
+      21
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "7deaf309a709f131c64e07b3d842e39a3177573b7a3a1c75b1540fc4a54445ae",
+   "raw": {
+    "right": 67,
+    "items": 85
+   },
+   "validated_only": []
+  },
+  {
+   "document": "blend-lubrication",
+   "agent": "presentation",
+   "fault": "invalid_option",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 21,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 52597,
+    "output_tokens": 2677,
+    "corrections": [
+     {
+      "owner": "presentation",
+      "code": "invalid_option",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "LESSON"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      24,
+      24
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      21,
+      21
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "620b6bb26880e4ef80def999ee6946a8465f9b5dfb8d15ae2aedb58a8ecd37cb",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 22,
+    "repairs": 1,
+    "denied": 0,
+    "input_tokens": 54865,
+    "output_tokens": 2704,
+    "corrections": [
+     {
+      "owner": "presentation",
+      "code": "invalid_option",
+      "mechanism": "scoped_ai",
+      "scope": [
+       "LESSON"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      24,
+      24
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      21,
+      21
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "2c7bf0b36f4ee46fd2e812c9647bf7e360e07d52d2df6a0f454ec4c73991a46e",
+   "raw": {
+    "right": 84,
+    "items": 85
+   },
+   "validated_only": [
+    "assessment"
+   ]
+  },
+  {
+   "document": "blend-lubrication",
+   "agent": "narration",
+   "fault": "timeout",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 21,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 51712,
+    "output_tokens": 2657,
+    "corrections": [
+     {
+      "owner": "narration",
+      "code": "verified_source_fallback",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "SLIDE-2",
+       "SLIDE-4"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      24,
+      24
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      21,
+      21
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "7d0797ad114c2d9a670a8739d42ec302fe7b010b601967b762bb278adbf314a7",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 21,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 51712,
+    "output_tokens": 2657,
+    "corrections": [
+     {
+      "owner": "narration",
+      "code": "verified_source_fallback",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "SLIDE-2",
+       "SLIDE-4"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      24,
+      24
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      21,
+      21
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "6434df0795df49205d3fb2d2ebe67cc90498b3b50ed8647b42b00b97df3add16",
+   "raw": {
+    "right": 83,
+    "items": 85
+   },
+   "validated_only": [
+    "static",
+    "interactive",
+    "assessment"
+   ]
+  },
+  {
+   "document": "clean-room-cleaning",
+   "agent": "first_stage",
+   "fault": "empty",
+   "occurrence": 2,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 21,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 51692,
+    "output_tokens": 2215,
+    "corrections": [
+     {
+      "owner": "source",
+      "code": "ai_extraction_restored_from_source",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M01-REQ-001"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      18,
+      18
+     ],
+     "table_rows": [
+      6,
+      6
+     ],
+     "critical": [
+      21,
+      21
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "c1f56e47158dcb97bd62b1b9c2ac33e0f948abfb3f714818792acff94a924108",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 21,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 51692,
+    "output_tokens": 2215,
+    "corrections": [
+     {
+      "owner": "source",
+      "code": "ai_extraction_restored_from_source",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M01-REQ-001"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      18,
+      18
+     ],
+     "table_rows": [
+      6,
+      6
+     ],
+     "critical": [
+      21,
+      21
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "977d309c05f5d1712358934e25cf7f4f157281bacc462d1bfd3e58032f03473b",
+   "raw": {
+    "right": 76,
+    "items": 77
+   },
+   "validated_only": []
+  },
+  {
+   "document": "clean-room-cleaning",
+   "agent": "selection",
+   "fault": "invalid_json",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 21,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 51669,
+    "output_tokens": 2285,
+    "corrections": [
+     {
+      "owner": "selection",
+      "code": "budget,provider_failure",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M01-REQ-001/1",
+       "M02-REQ-001/1",
+       "M02-REQ-002/1",
+       "M02-REQ-003/1",
+       "M02-REQ-003/2",
+       "M04-REQ-001/1",
+       "M04-REQ-002/1",
+       "M04-REQ-003/1",
+       "M04-REQ-004/1",
+       "M05-REQ-001/1",
+       "M05-REQ-002/1",
+       "M05-REQ-003/1",
+       "M06-REQ-001/1",
+       "M07-REQ-001/1",
+       "M07-REQ-002/1"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      18,
+      18
+     ],
+     "table_rows": [
+      6,
+      6
+     ],
+     "critical": [
+      21,
+      21
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "4674e9a5d41b0b23580fa4a31fe1af23e97bf9e4c05590832f5b0c8ebc4edbf9",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 21,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 51669,
+    "output_tokens": 2285,
+    "corrections": [
+     {
+      "owner": "selection",
+      "code": "budget,provider_failure",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M01-REQ-001/1",
+       "M02-REQ-001/1",
+       "M02-REQ-002/1",
+       "M02-REQ-003/1",
+       "M02-REQ-003/2",
+       "M04-REQ-001/1",
+       "M04-REQ-002/1",
+       "M04-REQ-003/1",
+       "M04-REQ-004/1",
+       "M05-REQ-001/1",
+       "M05-REQ-002/1",
+       "M05-REQ-003/1",
+       "M06-REQ-001/1",
+       "M07-REQ-001/1",
+       "M07-REQ-002/1"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      18,
+      18
+     ],
+     "table_rows": [
+      6,
+      6
+     ],
+     "critical": [
+      21,
+      21
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "f8bf8742a40e1914c3e9403f6651835bda234b4374c07f6c21e16a683ab05e28",
+   "raw": {
+    "right": 62,
+    "items": 77
+   },
+   "validated_only": []
+  },
+  {
+   "document": "clean-room-cleaning",
+   "agent": "presentation",
+   "fault": "missing",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 21,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 51545,
+    "output_tokens": 2273,
+    "corrections": [
+     {
+      "owner": "presentation",
+      "code": "missing_scope",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "LESSON"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      18,
+      18
+     ],
+     "table_rows": [
+      6,
+      6
+     ],
+     "critical": [
+      21,
+      21
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "ab5c9636b95c7e64eceac8bbbddcfd4745a5ecd293811b56ea18079a3ef507c9",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 22,
+    "repairs": 1,
+    "denied": 0,
+    "input_tokens": 53683,
+    "output_tokens": 2300,
+    "corrections": [
+     {
+      "owner": "presentation",
+      "code": "missing_scope",
+      "mechanism": "scoped_ai",
+      "scope": [
+       "LESSON"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      18,
+      18
+     ],
+     "table_rows": [
+      6,
+      6
+     ],
+     "critical": [
+      21,
+      21
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "8e0364bd54f14afe7fe934315aa5868ad048b6612d7425cc6814503d36f75cd8",
+   "raw": {
+    "right": 76,
+    "items": 77
+   },
+   "validated_only": [
+    "assessment"
+   ]
+  },
+  {
+   "document": "clean-room-cleaning",
+   "agent": "narration",
+   "fault": "stale",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 21,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 51669,
+    "output_tokens": 2282,
+    "corrections": [
+     {
+      "owner": "narration",
+      "code": "verified_source_fallback",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "SLIDE-6"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      18,
+      18
+     ],
+     "table_rows": [
+      6,
+      6
+     ],
+     "critical": [
+      21,
+      21
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "ff42d4f0bd24aa4f8c4dd5d9afc0cc65312442a3e4b692498d425549b6e482b4",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 22,
+    "repairs": 1,
+    "denied": 0,
+    "input_tokens": 52457,
+    "output_tokens": 2302,
+    "corrections": [
+     {
+      "owner": "narration",
+      "code": "scoped_choice_recovered",
+      "mechanism": "scoped_ai",
+      "scope": [
+       "SLIDE-6"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      18,
+      18
+     ],
+     "table_rows": [
+      6,
+      6
+     ],
+     "critical": [
+      21,
+      21
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "b1f445db3bfe121c8a6b9ad09dbbcb4ce845ef046b2909be9d52e1e56fe47b85",
+   "raw": {
+    "right": 76,
+    "items": 77
+   },
+   "validated_only": [
+    "static",
+    "interactive",
+    "assessment"
+   ]
+  },
+  {
+   "document": "filter-replacement",
+   "agent": "first_stage",
+   "fault": "wrong_number",
+   "occurrence": 4,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 18,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 46226,
+    "output_tokens": 2351,
+    "corrections": [
+     {
+      "owner": "source",
+      "code": "ai_extraction_restored_from_source",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M04-REQ-004",
+       "M04-REQ-005",
+       "M04-REQ-006"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      24,
+      24
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "3650d29efeb99451b4effa5d43d3be6b215071d7564d369c7e108490989cf0da",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 18,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 46226,
+    "output_tokens": 2351,
+    "corrections": [
+     {
+      "owner": "source",
+      "code": "ai_extraction_restored_from_source",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M04-REQ-004",
+       "M04-REQ-005",
+       "M04-REQ-006"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      24,
+      24
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "816c2af34c9b99d9135dcd70381e1a4aba185894e424fbb49e074262297842c5",
+   "raw": {
+    "right": 73,
+    "items": 76
+   },
+   "validated_only": []
+  },
+  {
+   "document": "filter-replacement",
+   "agent": "selection",
+   "fault": "foreign",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 19,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 47966,
+    "output_tokens": 2371,
+    "corrections": [
+     {
+      "owner": "selection",
+      "code": "provider_failure",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M01-REQ-001/1"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      24,
+      24
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "725a95b899d1d95b672f620ad156d018713c864948fb47c3632ac2735822d142",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 20,
+    "repairs": 1,
+    "denied": 0,
+    "input_tokens": 48998,
+    "output_tokens": 2396,
+    "corrections": [
+     {
+      "owner": "selection",
+      "code": "missing_decision",
+      "mechanism": "scoped_ai",
+      "scope": [
+       "M01-REQ-001/1"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      24,
+      24
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "522e6a254c0f2bd939bf7ce0472008976027836d556e64937aec72081b23f206",
+   "raw": {
+    "right": 76,
+    "items": 77
+   },
+   "validated_only": []
+  },
+  {
+   "document": "filter-replacement",
+   "agent": "instruction",
+   "fault": "500",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 19,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 46754,
+    "output_tokens": 2124,
+    "corrections": [
+     {
+      "owner": "instruction",
+      "code": "multiple_findings",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "M01-REQ-001",
+       "M02-REQ-001",
+       "M02-REQ-002",
+       "M04-REQ-001"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      24,
+      24
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "3c1c6f81938b91afea1158d9b05cba5e910456ab6d241a2923e456975fa8bfd7",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 20,
+    "repairs": 1,
+    "denied": 0,
+    "input_tokens": 48592,
+    "output_tokens": 2370,
+    "corrections": [
+     {
+      "owner": "instruction",
+      "code": "invalid source binding",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "M01-REQ-001",
+       "M02-REQ-001",
+       "M02-REQ-002",
+       "M04-REQ-001"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     },
+     {
+      "owner": "instruction",
+      "code": "unsupported objective for source",
+      "mechanism": "scoped_ai",
+      "scope": [
+       "M01-REQ-001",
+       "M02-REQ-001",
+       "M02-REQ-002",
+       "M04-REQ-001"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      24,
+      24
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "8a46db50e87308831294a32c125bddb631a59dd21ba536f3d52ca52492afb0b4",
+   "raw": {
+    "right": 73,
+    "items": 77
+   },
+   "validated_only": []
+  },
+  {
+   "document": "filter-replacement",
+   "agent": "narration",
+   "fault": "invalid_option",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 19,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 47966,
+    "output_tokens": 2372,
+    "corrections": [
+     {
+      "owner": "narration",
+      "code": "verified_source_fallback",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "SLIDE-3"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      24,
+      24
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "8773c87d4e99702d56866add55cd3e669b55f9aea9dc282a5785631082bd8b57",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 20,
+    "repairs": 1,
+    "denied": 0,
+    "input_tokens": 48692,
+    "output_tokens": 2392,
+    "corrections": [
+     {
+      "owner": "narration",
+      "code": "scoped_choice_recovered",
+      "mechanism": "scoped_ai",
+      "scope": [
+       "SLIDE-3"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      24,
+      24
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "2531a43381f6471aebadbf7936587a61d9ca9de8e8144d93f3bda39cd1a7a988",
+   "raw": {
+    "right": 76,
+    "items": 77
+   },
+   "validated_only": [
+    "static",
+    "interactive",
+    "assessment"
+   ]
+  },
+  {
+   "document": "filter-replacement",
+   "agent": "assessment",
+   "fault": "timeout",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 19,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 44408,
+    "output_tokens": 2326,
+    "corrections": [
+     {
+      "owner": "assessment",
+      "code": "source_fallback",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "Q001",
+       "Q002",
+       "Q003",
+       "Q004",
+       "Q005"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      24,
+      24
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "7715e167a6025fe3b272325ff82051da92b874d89dd1f8eb69a08efce2ea196f",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 20,
+    "repairs": 1,
+    "denied": 0,
+    "input_tokens": 48003,
+    "output_tokens": 2370,
+    "corrections": [
+     {
+      "owner": "assessment",
+      "code": "scoped_repair",
+      "mechanism": "scoped_ai",
+      "scope": [
+       "Q001",
+       "Q002",
+       "Q003",
+       "Q004",
+       "Q005"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      24,
+      24
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "14b70ea3470e3ee27e1fedfab48e01aa6e95a675cb8005c08df45bd2af1ccc0c",
+   "raw": {
+    "right": 72,
+    "items": 77
+   },
+   "validated_only": [
+    "static",
+    "interactive",
+    "narration"
+   ]
+  },
+  {
+   "document": "material-receipt",
+   "agent": "first_stage",
+   "fault": "exclude",
+   "occurrence": 2,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 21,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 53037,
+    "output_tokens": 2408,
+    "corrections": [
+     {
+      "owner": "source",
+      "code": "ai_extraction_restored_from_source",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M01-REQ-002"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      22,
+      22
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "a2e1c97b9761ff10de679d39920c3f55d8a83c9f0167564b6b56c5f4b5cced99",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 21,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 53037,
+    "output_tokens": 2408,
+    "corrections": [
+     {
+      "owner": "source",
+      "code": "ai_extraction_restored_from_source",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M01-REQ-002"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      22,
+      22
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "b2c8057f6c84f389215b4ca2a0ee8e31de2025cd9fff4247640b1e93a55534d6",
+   "raw": {
+    "right": 75,
+    "items": 76
+   },
+   "validated_only": []
+  },
+  {
+   "document": "material-receipt",
+   "agent": "selection",
+   "fault": "timeout",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 21,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 50272,
+    "output_tokens": 2077,
+    "corrections": [
+     {
+      "owner": "selection",
+      "code": "unresolved_selection",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "annex/FORM-MR-01"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     },
+     {
+      "owner": "selection",
+      "code": "budget,provider_failure",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M01-REQ-001/1",
+       "M02-REQ-001/1",
+       "M02-REQ-002/1",
+       "M04-REQ-001/1",
+       "M04-REQ-002/1",
+       "M04-REQ-003/1",
+       "M04-REQ-004/1",
+       "M05-REQ-001/1",
+       "M05-REQ-002/1",
+       "M05-REQ-002/2",
+       "M06-REQ-001/1",
+       "M06-REQ-002/1",
+       "M07-REQ-001/1"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      22,
+      22
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "c239747b582fe891313b172400ca55715a5e752616995337238d04fc007c4006",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 21,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 50272,
+    "output_tokens": 2077,
+    "corrections": [
+     {
+      "owner": "selection",
+      "code": "unresolved_selection",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "annex/FORM-MR-01"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     },
+     {
+      "owner": "selection",
+      "code": "budget,provider_failure",
+      "mechanism": "deterministic_restoration",
+      "scope": [
+       "M01-REQ-001/1",
+       "M02-REQ-001/1",
+       "M02-REQ-002/1",
+       "M04-REQ-001/1",
+       "M04-REQ-002/1",
+       "M04-REQ-003/1",
+       "M04-REQ-004/1",
+       "M05-REQ-001/1",
+       "M05-REQ-002/1",
+       "M05-REQ-002/2",
+       "M06-REQ-001/1",
+       "M06-REQ-002/1",
+       "M07-REQ-001/1"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      22,
+      22
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "b457b0949ea119df53a407c69d6a1142cb54c4133644518f0e79fd3cd9bc9adb",
+   "raw": {
+    "right": 62,
+    "items": 76
+   },
+   "validated_only": []
+  },
+  {
+   "document": "material-receipt",
+   "agent": "presentation",
+   "fault": "invalid_option",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 20,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 52390,
+    "output_tokens": 2372,
+    "corrections": [
+     {
+      "owner": "presentation",
+      "code": "invalid_option",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "LESSON"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      22,
+      22
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "3269df810c5a08bfc611030f844b6c31c299178feb08db1c33c785c96c06bf25",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 22,
+    "repairs": 1,
+    "denied": 0,
+    "input_tokens": 54904,
+    "output_tokens": 2412,
+    "corrections": [
+     {
+      "owner": "presentation",
+      "code": "invalid_option",
+      "mechanism": "scoped_ai",
+      "scope": [
+       "LESSON"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      22,
+      22
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "2cf70c20dab37c4fae6366ec8688d55bd244a1b82a02f6dcb0bafc2dcbe1c75e",
+   "raw": {
+    "right": 75,
+    "items": 76
+   },
+   "validated_only": [
+    "assessment"
+   ]
+  },
+  {
+   "document": "material-receipt",
+   "agent": "narration",
+   "fault": "timeout",
+   "occurrence": 1,
+   "deterministic": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 21,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 52207,
+    "output_tokens": 2371,
+    "corrections": [
+     {
+      "owner": "narration",
+      "code": "verified_source_fallback",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "SLIDE-5"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      22,
+      22
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "deterministic_first_replies": "6e358a17f5c58bada0b74ac4a47605d08f33fdbf54077f59b47489d171e82925",
+   "full": {
+    "status": "verified",
+    "delivered": [
+     "static",
+     "interactive",
+     "assessment",
+     "narration"
+    ],
+    "reason": null,
+    "requests": 21,
+    "repairs": 0,
+    "denied": 0,
+    "input_tokens": 52207,
+    "output_tokens": 2371,
+    "corrections": [
+     {
+      "owner": "narration",
+      "code": "verified_source_fallback",
+      "mechanism": "verified_fallback",
+      "scope": [
+       "SLIDE-5"
+      ],
+      "regenerated": [],
+      "preserved": [],
+      "revalidated": true
+     }
+    ],
+    "score": {
+     "duties": [
+      22,
+      22
+     ],
+     "table_rows": [
+      0,
+      0
+     ],
+     "critical": [
+      18,
+      18
+     ],
+     "missing": [],
+     "unsupported": [],
+     "unmarked": [],
+     "questions_in_prompt": 0,
+     "assessment": {
+      "questions": 12,
+      "right": 12,
+      "repeated": 0,
+      "internal_references": 0,
+      "leaked_answers": 0
+     },
+     "assessment_problems": []
+    }
+   },
+   "full_first_replies": "968433860ebe70a049ae2c91397068a9f80e74d3bbc3aa71799e39bd40b62566",
+   "raw": {
+    "right": 75,
+    "items": 76
+   },
+   "validated_only": [
+    "static",
+    "interactive",
+    "assessment"
+   ]
+  }
+ ],
+ "candidate": "7a6802dfff7dd74b1cc3f489a00d1ef4844cd68cb965ad5994759434fe356941"
+}

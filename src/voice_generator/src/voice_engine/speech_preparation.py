@@ -42,6 +42,7 @@ _UNITS = {
     "s": "second", "sec": "second", "min": "minute",
     "h": "hour", "hr": "hour", "m": "meter", "cm": "centimeter", "mm": "millimeter", "\u00b5m": "micrometer",
     "\u03bcm": "micrometer", "um": "micrometer", "nm": "nanometer", "kPa": "kilopascal", "Pa": "pascal", "bar": "bar",
+    "mbar": "millibar", "hPa": "hectopascal", "MPa": "megapascal",
     "psi": "P S I", "rpm": "R P M", "V": "volt", "mV": "millivolt", "A": "ampere", "mA": "milliampere",
     "W": "watt", "kW": "kilowatt", "kWh": "kilowatt hour", "Hz": "hertz", "kHz": "kilohertz", "MHz": "megahertz",
     "ms": "millisecond", "GB": "gigabyte", "MB": "megabyte", "km": "kilometer", "N": "newton",

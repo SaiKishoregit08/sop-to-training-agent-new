@@ -12,7 +12,8 @@ from src.first_stage.source_obligations import (
 from src.ingestion.parser import ParsedSOPDocument
 
 _BOUNDARY = re.compile(
-    r"(?<!\b[A-Za-z0-9]\.)(?<!\bvs\.)(?<=[.!?])\s+(?=[A-Z\d])|\s+(?=(?:[-•●]\s|\d{1,3}\.\s))"
+    # A temperature unit ends a sentence. Other single letters can be initials.
+    r"(?:(?<=°[CF]\.)|(?<!\b[A-Za-z0-9]\.))(?<!\bvs\.)(?<=[.!?])\s+(?=[A-Z\d])|\s+(?=(?:[-•●]\s|\d{1,3}\.\s))"
 )
 _LABEL = re.compile(r"^(?:[-•●]\s+|\d{1,3}\.\s+)?([^:!?]{2,90}):\s+")
 _CLAUSE_LABEL = re.compile(r"\b(?:if|unless|when|before|after|until|except|upon|only|not)\b", re.I)

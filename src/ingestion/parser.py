@@ -1073,6 +1073,10 @@ def extract_blocks_with_pdf_reader(
 
                 if event_type == "text":
                     line_text, font_size, is_bold = payload
+                    if (current_section != "FRONT_MATTER" and event_y >= page_height * 0.90
+                            and _PAGE_COUNTER_RE.search(line_text)):
+                        # A one-page document has no repeated margin line that would show its footer.
+                        continue
                     if (event_y, event_x, line_text) in figure_lines:
                         if re.search(r"\b(?:shall|must|required|prohibited|never)\b", line_text, re.I):
                             warnings.append(ProcessingWarning(
@@ -1578,6 +1582,9 @@ _RUNNING_FOOTER_RE = re.compile(
     r"^(?:page\s+\d+\s+of\s+\d+|(?:controlled\s+)?sop-[a-z0-9_-]+.*?\[(?:approved|draft|pending_approval|superseded)\](?:\s+page\s+\d+\s+of\s+\d+)?)$",
     re.I,
 )
+
+
+_PAGE_COUNTER_RE = re.compile(r"\bpage\s+\d+\s+of\s+\d+$", re.I)
 
 
 def _normalize_margin_line(text: str) -> str:

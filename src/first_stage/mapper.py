@@ -909,6 +909,10 @@ def _backfill_verbatim_limits(
     for match in _QUANTITATIVE_EXPRESSION_RE.finditer(statement):
         expression = match.group(0).strip()
         for qm in qty_matches:
+            if qm.start() < match.start() and qm.end() >= match.end() and statement[match.start() - 1] in "-\u2212":
+                # "20 °C" is not the limit of a statement that says "-20 °C" or "-25 to -15 °C".
+                expression = qm.group()[re.search(r"[-\u2212]?\d", qm.group()).start():].strip()
+                break
             if qm.start() <= match.start() and qm.end() > match.end():
                 # Keep compound unit/ratio suffix without pulling extra leading words.
                 expression = statement[match.start():qm.end()].strip()
@@ -1588,7 +1592,7 @@ def map_parsed_sop_to_package(
         )
 
     provenance = ExtractionProvenance(
-        parser="docling",
+        parser=settings.ingestion_provider,
         extracted_at=datetime.now(timezone.utc).isoformat(),
         extractor_version="1.2.0",
         model_id=settings.llm_model,

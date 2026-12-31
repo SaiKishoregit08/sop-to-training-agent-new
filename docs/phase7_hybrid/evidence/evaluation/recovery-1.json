@@ -1,0 +1,282 @@
+{
+ "runs": [
+  {
+   "kind": "budget",
+   "case": "1 requests allowed",
+   "ok": true,
+   "sent": 1,
+   "fallbacks": 4
+  },
+  {
+   "kind": "budget",
+   "case": "2 requests allowed",
+   "ok": true,
+   "sent": 2,
+   "fallbacks": 4
+  },
+  {
+   "kind": "budget",
+   "case": "4 requests allowed",
+   "ok": true,
+   "sent": 4,
+   "fallbacks": 4
+  },
+  {
+   "kind": "budget",
+   "case": "8 requests allowed",
+   "ok": true,
+   "sent": 8,
+   "fallbacks": 2
+  },
+  {
+   "kind": "budget",
+   "case": "12 requests allowed",
+   "ok": true,
+   "sent": 12,
+   "fallbacks": 0
+  },
+  {
+   "kind": "cancel and resume",
+   "case": "stopped after 2 of 25 requests",
+   "ok": true,
+   "sent_in_total": 25
+  },
+  {
+   "kind": "cancel and resume",
+   "case": "stopped after 6 of 25 requests",
+   "ok": true,
+   "sent_in_total": 25
+  },
+  {
+   "kind": "cancel and resume",
+   "case": "stopped after 10 of 25 requests",
+   "ok": true,
+   "sent_in_total": 25
+  },
+  {
+   "kind": "cancel and resume",
+   "case": "stopped after 14 of 25 requests",
+   "ok": true,
+   "sent_in_total": 25
+  },
+  {
+   "kind": "cancel and resume",
+   "case": "stopped after 18 of 25 requests",
+   "ok": true,
+   "sent_in_total": 25
+  },
+  {
+   "kind": "cancel and resume",
+   "case": "stopped after 22 of 25 requests",
+   "ok": true,
+   "sent_in_total": 25
+  },
+  {
+   "kind": "process killed",
+   "case": "after selection answered",
+   "ok": true,
+   "replayed": 2
+  },
+  {
+   "kind": "process killed",
+   "case": "after instruction answered",
+   "ok": true,
+   "replayed": 5
+  },
+  {
+   "kind": "process killed",
+   "case": "after presentation answered",
+   "ok": true,
+   "replayed": 3
+  },
+  {
+   "kind": "process killed",
+   "case": "after narration answered",
+   "ok": true,
+   "replayed": 1
+  },
+  {
+   "kind": "process killed",
+   "case": "after assessment answered",
+   "ok": true,
+   "replayed": 3
+  },
+  {
+   "kind": "one branch fails",
+   "case": "static",
+   "ok": true
+  },
+  {
+   "kind": "one branch fails",
+   "case": "interactive",
+   "ok": true
+  },
+  {
+   "kind": "one branch fails",
+   "case": "assessment",
+   "ok": true
+  },
+  {
+   "kind": "one branch fails",
+   "case": "narration",
+   "ok": true
+  },
+  {
+   "kind": "fault missed by its own gate",
+   "case": "selection: decisions/1/final",
+   "ok": true,
+   "regenerated": [
+    "instruction",
+    "presentation",
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "preserved": [
+    "source"
+   ]
+  },
+  {
+   "kind": "fault missed by its own gate",
+   "case": "instruction: units/5/points/0/original",
+   "ok": true,
+   "regenerated": [
+    "presentation",
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "preserved": [
+    "source",
+    "selection"
+   ]
+  },
+  {
+   "kind": "fault missed by its own gate",
+   "case": "instruction: units/1/points/0/lines",
+   "ok": true,
+   "regenerated": [
+    "presentation",
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "preserved": [
+    "source",
+    "selection"
+   ]
+  },
+  {
+   "kind": "fault missed by its own gate",
+   "case": "presentation: slides/0/title",
+   "ok": true,
+   "regenerated": [
+    "static",
+    "interactive",
+    "narration"
+   ],
+   "preserved": [
+    "source",
+    "selection",
+    "instruction",
+    "assessment"
+   ]
+  },
+  {
+   "kind": "fault missed by its own gate",
+   "case": "presentation: slides/0/points",
+   "ok": true,
+   "regenerated": [
+    "static",
+    "interactive",
+    "narration"
+   ],
+   "preserved": [
+    "source",
+    "selection",
+    "instruction",
+    "assessment"
+   ]
+  },
+  {
+   "kind": "fault missed by its own gate",
+   "case": "static: prompt",
+   "ok": true,
+   "regenerated": [],
+   "preserved": [
+    "source",
+    "selection",
+    "instruction",
+    "presentation",
+    "interactive",
+    "assessment",
+    "narration"
+   ]
+  },
+  {
+   "kind": "fault missed by its own gate",
+   "case": "interactive: prompt",
+   "ok": true,
+   "regenerated": [],
+   "preserved": [
+    "source",
+    "selection",
+    "instruction",
+    "presentation",
+    "static",
+    "assessment",
+    "narration"
+   ]
+  },
+  {
+   "kind": "fault missed by its own gate",
+   "case": "narration: segments/1/text",
+   "ok": true,
+   "regenerated": [],
+   "preserved": [
+    "source",
+    "selection",
+    "instruction",
+    "presentation",
+    "static",
+    "interactive",
+    "assessment"
+   ]
+  },
+  {
+   "kind": "fault missed by its own gate",
+   "case": "assessment: answer_key/items/0/correct_answers",
+   "ok": true,
+   "regenerated": [],
+   "preserved": [
+    "source",
+    "selection",
+    "instruction",
+    "presentation",
+    "static",
+    "interactive",
+    "narration"
+   ]
+  },
+  {
+   "kind": "fault missed by its own gate",
+   "case": "assessment: learner_quiz/items/0/correct_answers",
+   "ok": true,
+   "regenerated": [],
+   "preserved": [
+    "source",
+    "selection",
+    "instruction",
+    "presentation",
+    "static",
+    "interactive",
+    "narration"
+   ]
+  }
+ ],
+ "requests_without_fault": 25,
+ "candidate": "7a6802dfff7dd74b1cc3f489a00d1ef4844cd68cb965ad5994759434fe356941"
+}

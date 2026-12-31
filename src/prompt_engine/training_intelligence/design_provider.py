@@ -18,8 +18,8 @@ _INSTRUCTIONS = (
 
 
 class InstructionalDesignProvider(Provider):
-    def __init__(self, settings, budget, *, consent=False):
-        super().__init__(settings, consent=consent, max_requests=budget.requests,
+    def __init__(self, settings, budget, *, consent=False, client=None):
+        super().__init__(settings, consent=consent, max_requests=budget.requests, client=client,
                          max_input=budget.estimated_input, max_output=budget.max_output, protocol="2.1")
         self.repair_limit = budget.repair_requests
 

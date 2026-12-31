@@ -19,6 +19,8 @@ from pydantic import TypeAdapter, ValidationError
 import pymupdf
 
 from src.api.actual_ppt import bundle_files
+from src.api.hybrid import hybrid_routes
+from src.api.prompt_scope import scope_routes
 from src.api.main import (
     _pptx_bundle_response, _register_exception_handlers, _sanitize_sop_id, _sanitize_upload_filename,
     app as engine, ingest_sop_pdf,
@@ -252,6 +254,8 @@ def download(entry: str, file_id: str) -> FileResponse:
                         headers={"X-Content-Type-Options": "nosniff"})
 
 
+workbench_routes.include_router(hybrid_routes)
+workbench_routes.include_router(scope_routes)
 api_app = FastAPI(title="SOP Training Workbench API", docs_url=None, redoc_url=None, openapi_url=None)
 _register_exception_handlers(api_app)
 api_app.include_router(workbench_routes)

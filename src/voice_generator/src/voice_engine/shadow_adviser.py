@@ -12,10 +12,10 @@ class NarrationAdviser(PresentationProvider):
         "For correction, decide only the listed scopes. Do not supply new wording or extra fields."
     )
 
-    def __init__(self, settings, budget, *, synthetic_scopes, consent=False, pilot=0):
+    def __init__(self, settings, budget, *, synthetic_scopes, consent=False, pilot=0, client=None):
         if settings.llm_model != "gpt-5.6-luna":
             raise ValueError("Narration evaluation requires the configured Luna model")
-        super().__init__(settings,budget,consent=consent)
+        super().__init__(settings,budget,consent=consent,client=client)
         self.synthetic_scopes = frozenset(synthetic_scopes)
         self.limit = budget.output_per_call
         self.pilot = pilot

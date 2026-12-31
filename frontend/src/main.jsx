@@ -3,16 +3,17 @@ import { createRoot } from "react-dom/client";
 import {
   ArrowDownToLine, ArrowRight, BookOpen, ChevronDown, ClipboardCheck, CloudUpload, Copy,
   ExternalLink, FileArchive, FileJson, FileText, Image, Info, Layers3, LoaderCircle,
-  Presentation, Settings as SettingsIcon, ShieldCheck, SlidersHorizontal, TriangleAlert, Video, Volume2, X,
+  PackageCheck, Presentation, Settings as SettingsIcon, ShieldCheck, SlidersHorizontal, TriangleAlert, Video, Volume2, X,
 } from "lucide-react";
 import {
-  basename, download, extension, fetchJson, fileBlob, generate,
-  jsonBody, previewVideoScenes, readBundle, readPackage, regenerateVideoFromPackage,
+  basename, download, downloadPromptSet, extension, fetchJson, fileBlob, generate, generateScoped,
+  jsonBody, outlineSop, previewVideoScenes, readBundle, readPackage, regenerateVideoFromPackage,
   safeLink, textDownload,
 } from "./api.js";
 import {
   ScenePreviewNavigator, VideoPresentationConfigurator, VideoResultSection,
 } from "./video_customization.jsx";
+import TrainingPackage from "./hybrid.jsx";
 import VoiceGenerator from "./voice.jsx";
 import BrandingSettings, { BrandingControls, BrandingDownloads, useBrandingWorkspace } from "./settings.jsx";
 import sciagenWordmark from "./assets/sciagen-wordmark.png";
@@ -20,6 +21,7 @@ import "./styles.css";
 
 const routes = [
   ["generate", "Generate training", Presentation],
+  ["package", "Training package", PackageCheck],
   ["voice", "Voice generation", Volume2],
   ["assessments", "Assessments", ClipboardCheck],
   ["library", "Review library", BookOpen],
@@ -287,6 +289,89 @@ function GenerateOptions({ output, source, config, change, services }) {
   </details>;
 }
 
+const pageRanges = (pages) => pages.reduce((runs, page) => {
+  const last = runs.at(-1);
+  if (last && last[1] === page - 1) last[1] = page; else runs.push([page, page]);
+  return runs;
+}, []).map(([first, last]) => (first === last ? `${first}` : `${first}-${last}`)).join(", ");
+
+// Optional. The usual button still creates one prompt from the whole SOP.
+function ScopeOptions({ outline, pages, setPages, onChapters, onPages }) {
+  const { data, loading } = outline;
+  if (!loading && !data) return null;
+  const toggle = (page, on) => setPages(on ? [...pages, page].sort((a, b) => a - b) : pages.filter((item) => item !== page));
+  return <section className="card" aria-label="Pages and chapters">
+    <SectionTitle title="Pages and chapters (optional)">
+      Create one prompt from the whole SOP as usual, or narrow it here. Nothing extra is created until you choose it.
+    </SectionTitle>
+    {loading && <p role="status"><LoaderCircle size={16} className="spin" aria-hidden="true" /> Reading the SOP…</p>}
+    {data && <>
+      {data.chapters.length > 1 && <div className="scope-suggestion">
+        <strong>Suggestion: {data.chapters.length} separate presentations, one for each chapter</strong>
+        <small>Based on the headings of this SOP. Every statement goes into exactly one chapter.</small>
+        <ol>{data.chapters.map((chapter, index) => <li key={`${index}-${chapter.title}`}>
+          {chapter.title} <small>pages {pageRanges(chapter.pages)}</small></li>)}</ol>
+        <button type="button" className="button secondary" onClick={onChapters}>Create a prompt for each chapter</button>
+      </div>}
+      <details className="result-details">
+        <summary>Choose pages <ChevronDown size={15} /></summary>
+        <div className="scope-pages" role="group" aria-label="SOP pages">{data.pages.map((row) => <label className="toggle" key={row.page}>
+          <input type="checkbox" checked={pages.includes(row.page)} onChange={(event) => toggle(row.page, event.target.checked)} />
+          <span>Page {row.page}<small>{row.sections.join(" · ") || "Cover and document control"}</small></span>
+        </label>)}</div>
+        <div className="form-actions">
+          <button type="button" className="text-button" onClick={() => setPages(data.pages.map((row) => row.page))}>Select all</button>
+          <button type="button" className="text-button" onClick={() => setPages([])}>Clear</button>
+          <button type="button" className="button secondary" disabled={!pages.length} onClick={onPages}>
+            {pages.length ? `Create prompt from ${pages.length === 1 ? "page" : "pages"} ${pageRanges(pages)}` : "Create prompt from selected pages"}
+          </button>
+        </div>
+      </details>
+    </>}
+  </section>;
+}
+
+function ScopedResult({ result }) {
+  const { data } = result;
+  const [status, setStatus] = useState("");
+  const chapters = data.mode === "chapters";
+  const ready = data.parts.filter((part) => part.prompt);
+  return <section className="card result-card" aria-label="Prompts by page or chapter">
+    <div className="result-heading">
+      <SectionTitle title={chapters ? `${ready.length} chapter ${ready.length === 1 ? "prompt" : "prompts"}` : "Prompt for the selected pages"}>
+        {data.sop_id} · {data.title}</SectionTitle>
+      {ready[0]?.watermark && <span className="badge warning">{ready[0].watermark}</span>}
+    </div>
+    {ready.length > 1 && <div className="download-actions">
+      <button type="button" className="button secondary" onClick={() => downloadPromptSet(ready, `${data.sop_id}_CHAPTER_PROMPTS.zip`)}>
+        <FileArchive size={16} aria-hidden="true" /> Download all prompts</button>
+    </div>}
+    {data.parts.map((part) => <section className="pack-output" key={part.index} aria-label={part.title}>
+      <div className="library-title"><h3>{chapters ? `Chapter ${part.index}: ` : ""}{part.title}</h3>
+        <span className={`badge ${part.prompt ? "positive" : "warning"}`}>{part.prompt ? `${part.slides} slides` : "Not created"}</span></div>
+      <p>SOP pages {part.pages} · {part.statements} {part.statements === 1 ? "statement" : "statements"}</p>
+      {part.problem && <Notice kind="warning">{part.problem}</Notice>}
+      {part.safety_left_out > 0 && <Notice kind="warning">
+        {part.safety_left_out} safety {part.safety_left_out === 1 ? "statement" : "statements"} of this SOP {part.safety_left_out === 1 ? "is" : "are"} on pages you did not select.
+      </Notice>}
+      {part.prompt && <>
+        <div className="download-actions">
+          <button type="button" className="button secondary" onClick={() => textDownload(part.prompt, part.filename)}>
+            <ArrowDownToLine size={16} aria-hidden="true" /> Download prompt</button>
+          <button type="button" className="button secondary" onClick={async () => {
+            try { await navigator.clipboard.writeText(part.prompt); setStatus(`Copied: ${part.title}`); }
+            catch { setStatus("Open the preview, select the text and copy it."); }
+          }}><Copy size={16} aria-hidden="true" /> Copy</button>
+        </div>
+        <details className="result-details"><summary>Preview prompt <ChevronDown size={15} /></summary>
+          <div className="prompt-preview"><textarea readOnly rows="14" aria-label={`Prompt: ${part.title}`} value={part.prompt} /></div>
+        </details>
+      </>}
+    </section>)}
+    <span role="status">{status}</span>
+  </section>;
+}
+
 function Generator({ services, health, onUsePackage, onUseVoice, show, brandingWorkspace }) {
   const [source, setSource] = useState(blankSource("pdf"));
   const [output, setOutput] = useState("deck");
@@ -296,6 +381,8 @@ function Generator({ services, health, onUsePackage, onUseVoice, show, brandingW
   const [prompts, setPrompts] = useState({});
   const [activePrompt, setActivePrompt] = useState(null);
   const [brandingOverride, setBrandingOverride] = useState(null);
+  const [outline, setOutline] = useState({ data: null, loading: false });
+  const [pages, setPages] = useState([]);
   const branding = brandingOverride || defaultBranding(brandingWorkspace.data);
   const isPromptResult = state.result?.output === "prompt" || state.result?.output === "video";
   const result = isPromptResult ? prompts[activePrompt] : state.result;
@@ -314,6 +401,18 @@ function Generator({ services, health, onUsePackage, onUseVoice, show, brandingW
 
   const selected = outputs.find(([value]) => value === output);
   const pdf = source.kind === "pdf";
+  const scopeFile = pdf && output === "prompt" ? source.file : null;
+  useEffect(() => {
+    setPages([]);
+    if (!scopeFile) { setOutline({ data: null, loading: false }); return undefined; }
+    const controller = new AbortController();
+    setOutline({ data: null, loading: true });
+    // The suggestion is optional. If the SOP cannot be read here, the usual button reports why.
+    outlineSop(scopeFile, controller.signal).then((data) => setOutline({ data, loading: false }))
+      .catch(() => { if (!controller.signal.aborted) setOutline({ data: null, loading: false }); });
+    return () => controller.abort();
+  }, [scopeFile]);
+  const createScoped = (scope) => run(() => generateScoped(source, { ...config, branding }, scope));
   const selectable = pdf ? outputs : outputs.filter(([id]) => jsonOutputs.has(id));
   const change = (name) => (value) => setConfig((previous) => ({ ...previous, [name]: value }));
   function changeSource(next) {
@@ -392,6 +491,10 @@ function Generator({ services, health, onUsePackage, onUseVoice, show, brandingW
             </div>
           </section>
           <GenerateOptions output={output} source={source.kind} config={config} change={change} services={services} />
+          {scopeFile && <ScopeOptions outline={outline} pages={pages} setPages={setPages}
+            onChapters={() => createScoped({ mode: "chapters", parts: outline.data.chapters.map(
+              ({ title, pages: chapterPages, sections }) => ({ title, pages: chapterPages, sections })) })}
+            onPages={() => createScoped({ mode: "pages", parts: [{ title: `Pages ${pageRanges(pages)}`, pages }] })} />}
           {show && ["prompt", "external"].includes(output) && <BrandingControls
             workspace={brandingWorkspace} selection={branding} source={source} onChange={setBrandingOverride}
             getPackage={async () => {
@@ -480,7 +583,7 @@ function Generator({ services, health, onUsePackage, onUseVoice, show, brandingW
         <button type="button" aria-pressed={activePrompt === "prompt"} onClick={() => setActivePrompt("prompt")}>PowerPoint prompt</button>
         <button type="button" aria-pressed={activePrompt === "video"} onClick={() => setActivePrompt("video")}>Colossyan prompt</button>
       </div>}
-      <Result
+      {result.kind === "scoped" ? <ScopedResult key="scoped" result={result} /> : <Result
         key={result.output}
         result={result}
         catalog={catalog}
@@ -491,7 +594,7 @@ function Generator({ services, health, onUsePackage, onUseVoice, show, brandingW
         regenerating={state.running}
         onUsePackage={onUsePackage}
         onUseVoice={onUseVoice}
-      />
+      />}
     </div>}
   </section>;
 }
@@ -965,6 +1068,10 @@ function App() {
   const [voiceBlueprint, setVoiceBlueprint] = useState(null);
   const { data: health, error } = useResource("/health");
   const { data: services } = useResource("/workbench/status");
+  // The page exists only while the server runs in shadow or staging mode.
+  const { data: hybrid } = useResource("/workbench/hybrid/status");
+  const visibleRoutes = routes.filter(([id]) => id !== "package" || hybrid?.enabled);
+  const page = visibleRoutes.some(([id]) => id === route) ? route : "generate";
   const brandingWorkspace = useBrandingWorkspace();
   const main = useRef(null);
   useEffect(() => {
@@ -988,7 +1095,7 @@ function App() {
         <span>SOP Training Workbench</span>
       </a>
       <nav aria-label="Workflows">
-        {routes.map(([id, label, Icon]) => <a key={id} href={`#${id}`} aria-current={route === id ? "page" : undefined}>
+        {visibleRoutes.map(([id, label, Icon]) => <a key={id} href={`#${id}`} aria-current={page === id ? "page" : undefined}>
           <Icon size={19} aria-hidden="true" /><span>{label}</span>
         </a>)}
       </nav>
@@ -1000,8 +1107,9 @@ function App() {
           <span aria-hidden="true" />{health ? "Engine connected" : error ? "Engine unavailable" : "Connecting…"}
         </span></header>
       <main id="workspace" ref={main} tabIndex={-1}>
-        <Generator show={route === "generate"} services={services} health={health} onUsePackage={usePackage}
+        <Generator show={page === "generate"} services={services} health={health} onUsePackage={usePackage}
           onUseVoice={useVoice} brandingWorkspace={brandingWorkspace} />
+        {hybrid?.enabled && <TrainingPackage show={page === "package"} status={hybrid} brandingWorkspace={brandingWorkspace} />}
         <VoiceGenerator show={route === "voice"} handoff={voiceBlueprint} />
         <Assessments key={handoff.revision} show={route === "assessments"} sharedPackage={handoff.data} />
         <ReviewLibrary show={route === "library"} onUsePackage={usePackage} />

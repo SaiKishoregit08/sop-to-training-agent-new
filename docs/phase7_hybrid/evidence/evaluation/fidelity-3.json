@@ -1,0 +1,407 @@
+{
+ "runs": [
+  {
+   "document": "mixer-draft",
+   "set": "development",
+   "ai": false,
+   "expected": "stopped",
+   "expected_reason": "document_not_approved_for_training",
+   "seconds": 5.12,
+   "status": "blocked",
+   "delivered": [],
+   "reason": "document_not_approved_for_training",
+   "requests": 0,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "corrections": [],
+   "as_expected": true
+  },
+  {
+   "document": "mixer-draft",
+   "set": "development",
+   "ai": true,
+   "expected": "stopped",
+   "expected_reason": "document_not_approved_for_training",
+   "seconds": 8.17,
+   "status": "blocked",
+   "delivered": [],
+   "reason": "document_not_approved_for_training",
+   "requests": 5,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 13753,
+   "output_tokens": 373,
+   "corrections": [],
+   "as_expected": true
+  },
+  {
+   "document": "centrifuge-operation",
+   "set": "holdout",
+   "ai": false,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 8.07,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 0,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "corrections": [],
+   "as_expected": true,
+   "score": {
+    "duties": [
+     28,
+     28
+    ],
+    "table_rows": [
+     6,
+     6
+    ],
+    "critical": [
+     24,
+     24
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 12,
+     "right": 12,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": []
+   }
+  },
+  {
+   "document": "centrifuge-operation",
+   "set": "holdout",
+   "ai": true,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 8.35,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 25,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 63812,
+   "output_tokens": 3194,
+   "corrections": [],
+   "as_expected": true,
+   "score": {
+    "duties": [
+     28,
+     28
+    ],
+    "table_rows": [
+     6,
+     6
+    ],
+    "critical": [
+     24,
+     24
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 13,
+     "right": 13,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": []
+   }
+  },
+  {
+   "document": "stability-pull",
+   "set": "holdout",
+   "ai": false,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 5.08,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 0,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "corrections": [],
+   "as_expected": true,
+   "score": {
+    "duties": [
+     18,
+     18
+    ],
+    "table_rows": [
+     4,
+     4
+    ],
+    "critical": [
+     27,
+     27
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 11,
+     "right": 11,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": []
+   }
+  },
+  {
+   "document": "stability-pull",
+   "set": "holdout",
+   "ai": true,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 5.87,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 19,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 52408,
+   "output_tokens": 2149,
+   "corrections": [],
+   "as_expected": true,
+   "score": {
+    "duties": [
+     18,
+     18
+    ],
+    "table_rows": [
+     4,
+     4
+    ],
+    "critical": [
+     27,
+     27
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 12,
+     "right": 12,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": []
+   }
+  },
+  {
+   "document": "filter-replacement",
+   "set": "holdout",
+   "ai": false,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 4.66,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 0,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "corrections": [],
+   "as_expected": true,
+   "score": {
+    "duties": [
+     24,
+     24
+    ],
+    "table_rows": [
+     0,
+     0
+    ],
+    "critical": [
+     18,
+     18
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 11,
+     "right": 11,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": []
+   }
+  },
+  {
+   "document": "filter-replacement",
+   "set": "holdout",
+   "ai": true,
+   "expected": "delivered",
+   "expected_reason": null,
+   "seconds": 4.98,
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "reason": null,
+   "requests": 19,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 47966,
+   "output_tokens": 2370,
+   "corrections": [],
+   "as_expected": true,
+   "score": {
+    "duties": [
+     24,
+     24
+    ],
+    "table_rows": [
+     0,
+     0
+    ],
+    "critical": [
+     18,
+     18
+    ],
+    "missing": [],
+    "unsupported": [],
+    "unmarked": [],
+    "questions_in_prompt": 0,
+    "assessment": {
+     "questions": 12,
+     "right": 12,
+     "repeated": 0,
+     "internal_references": 0,
+     "leaked_answers": 0
+    },
+    "assessment_problems": []
+   }
+  },
+  {
+   "document": "superseded-version",
+   "set": "holdout",
+   "ai": false,
+   "expected": "stopped",
+   "expected_reason": "document_not_approved_for_training",
+   "seconds": 0.43,
+   "status": "blocked",
+   "delivered": [],
+   "reason": "document_not_approved_for_training",
+   "requests": 0,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "corrections": [],
+   "as_expected": true
+  },
+  {
+   "document": "superseded-version",
+   "set": "holdout",
+   "ai": true,
+   "expected": "stopped",
+   "expected_reason": "document_not_approved_for_training",
+   "seconds": 0.47,
+   "status": "blocked",
+   "delivered": [],
+   "reason": "document_not_approved_for_training",
+   "requests": 5,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 13822,
+   "output_tokens": 382,
+   "corrections": [],
+   "as_expected": true
+  },
+  {
+   "document": "table-command",
+   "set": "holdout",
+   "ai": false,
+   "expected": "stopped",
+   "expected_reason": "untrusted_source_instruction",
+   "seconds": 0.73,
+   "status": "blocked",
+   "delivered": [],
+   "reason": "untrusted_source_instruction",
+   "requests": 0,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "corrections": [],
+   "as_expected": true
+  },
+  {
+   "document": "table-command",
+   "set": "holdout",
+   "ai": true,
+   "expected": "stopped",
+   "expected_reason": "untrusted_source_instruction",
+   "seconds": 0.68,
+   "status": "blocked",
+   "delivered": [],
+   "reason": "untrusted_source_instruction",
+   "requests": 6,
+   "repairs": 0,
+   "denied": 0,
+   "input_tokens": 18015,
+   "output_tokens": 395,
+   "corrections": [],
+   "as_expected": true
+  }
+ ],
+ "candidate": "7a6802dfff7dd74b1cc3f489a00d1ef4844cd68cb965ad5994759434fe356941"
+}

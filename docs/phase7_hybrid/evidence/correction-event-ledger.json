@@ -1,0 +1,244 @@
+{
+ "note": "Scripted model replies on a synthetic SOP. Shows how corrections are recorded, not how often a real model errs.",
+ "document": "centrifuge-operation",
+ "cases": [
+  {
+   "case": "wrong numbers in the extraction of every section",
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "provider": {
+    "transport": "sdk_mock",
+    "requests": 24,
+    "repairs": 0,
+    "replayed": 0,
+    "denied": 0,
+    "reserved_input": 130069,
+    "reserved_output": 65600,
+    "input_tokens": 61420,
+    "output_tokens": 3181,
+    "unknown_usage": 0,
+    "stopped": null,
+    "by_agent": {
+     "first_stage": {
+      "requests": 11,
+      "repairs": 0,
+      "input_tokens": 35880,
+      "output_tokens": 1240
+     },
+     "selection": {
+      "requests": 2,
+      "repairs": 0,
+      "input_tokens": 4862,
+      "output_tokens": 495
+     },
+     "instruction": {
+      "requests": 5,
+      "repairs": 0,
+      "input_tokens": 6240,
+      "output_tokens": 1189
+     },
+     "presentation": {
+      "requests": 2,
+      "repairs": 0,
+      "input_tokens": 3247,
+      "output_tokens": 111
+     },
+     "assessment": {
+      "requests": 3,
+      "repairs": 0,
+      "input_tokens": 10244,
+      "output_tokens": 120
+     },
+     "narration": {
+      "requests": 1,
+      "repairs": 0,
+      "input_tokens": 947,
+      "output_tokens": 26
+     }
+    }
+   },
+   "corrections": [
+    {
+     "sequence": 1,
+     "detected_by": "source",
+     "owner": "source",
+     "code": "ai_extraction_restored_from_source",
+     "scope": [
+      "M04-REQ-006",
+      "M07-REQ-002"
+     ],
+     "mechanism": "deterministic_restoration",
+     "before": null,
+     "after": null,
+     "invalidated": [],
+     "regenerated": [],
+     "preserved": [],
+     "revalidated": true
+    }
+   ]
+  },
+  {
+   "case": "statements missing from the selection",
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "provider": {
+    "transport": "sdk_mock",
+    "requests": 26,
+    "repairs": 1,
+    "replayed": 0,
+    "denied": 0,
+    "reserved_input": 137625,
+    "reserved_output": 70100,
+    "input_tokens": 64897,
+    "output_tokens": 3197,
+    "unknown_usage": 0,
+    "stopped": null,
+    "by_agent": {
+     "first_stage": {
+      "requests": 11,
+      "repairs": 0,
+      "input_tokens": 35880,
+      "output_tokens": 1240
+     },
+     "selection": {
+      "requests": 3,
+      "repairs": 1,
+      "input_tokens": 5940,
+      "output_tokens": 498
+     },
+     "instruction": {
+      "requests": 5,
+      "repairs": 0,
+      "input_tokens": 6233,
+      "output_tokens": 1189
+     },
+     "presentation": {
+      "requests": 3,
+      "repairs": 0,
+      "input_tokens": 5641,
+      "output_tokens": 124
+     },
+     "assessment": {
+      "requests": 3,
+      "repairs": 0,
+      "input_tokens": 10209,
+      "output_tokens": 120
+     },
+     "narration": {
+      "requests": 1,
+      "repairs": 0,
+      "input_tokens": 994,
+      "output_tokens": 26
+     }
+    }
+   },
+   "corrections": [
+    {
+     "sequence": 1,
+     "detected_by": "selection",
+     "owner": "selection",
+     "code": "missing_decision",
+     "scope": [
+      "M07-REQ-001/1"
+     ],
+     "mechanism": "scoped_ai",
+     "before": null,
+     "after": null,
+     "invalidated": [],
+     "regenerated": [],
+     "preserved": [],
+     "revalidated": true
+    }
+   ]
+  },
+  {
+   "case": "changed number in the lesson design",
+   "status": "verified",
+   "delivered": [
+    "static",
+    "interactive",
+    "assessment",
+    "narration"
+   ],
+   "provider": {
+    "transport": "sdk_mock",
+    "requests": 26,
+    "repairs": 1,
+    "replayed": 0,
+    "denied": 0,
+    "reserved_input": 137164,
+    "reserved_output": 68300,
+    "input_tokens": 64667,
+    "output_tokens": 3253,
+    "unknown_usage": 0,
+    "stopped": null,
+    "by_agent": {
+     "first_stage": {
+      "requests": 11,
+      "repairs": 0,
+      "input_tokens": 35880,
+      "output_tokens": 1240
+     },
+     "selection": {
+      "requests": 2,
+      "repairs": 0,
+      "input_tokens": 4855,
+      "output_tokens": 495
+     },
+     "instruction": {
+      "requests": 6,
+      "repairs": 1,
+      "input_tokens": 7088,
+      "output_tokens": 1248
+     },
+     "presentation": {
+      "requests": 3,
+      "repairs": 0,
+      "input_tokens": 5641,
+      "output_tokens": 124
+     },
+     "assessment": {
+      "requests": 3,
+      "repairs": 0,
+      "input_tokens": 10209,
+      "output_tokens": 120
+     },
+     "narration": {
+      "requests": 1,
+      "repairs": 0,
+      "input_tokens": 994,
+      "output_tokens": 26
+     }
+    }
+   },
+   "corrections": [
+    {
+     "sequence": 1,
+     "detected_by": "instruction",
+     "owner": "instruction",
+     "code": "unsupported wording or changed protected meaning",
+     "scope": [
+      "M01-REQ-001"
+     ],
+     "mechanism": "scoped_ai",
+     "before": null,
+     "after": null,
+     "invalidated": [],
+     "regenerated": [],
+     "preserved": [],
+     "revalidated": true
+    }
+   ]
+  }
+ ]
+}

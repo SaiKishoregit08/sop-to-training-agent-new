@@ -1,0 +1,53 @@
+{
+ "version": "1.0",
+ "candidate": "7a6802dfff7dd74b1cc3f489a00d1ef4844cd68cb965ad5994759434fe356941",
+ "model": "gpt-5.6-luna",
+ "transport": "scripted, nothing sent",
+ "note": "SHA-256 of every evidence file and of every synthetic source PDF. The candidate is the fingerprint of all code that decides content.",
+ "labels": {
+  "tests/benchmarks/phase7/LABELS.json": "34d4b433bf784e56692e27ba9e98eb2e663552b7aeb02c01df523b8254cd81f9",
+  "tests/benchmarks/phase7/holdout/LABELS.json": "c5b0afb8376f9d0174341c39f952a65acf9d98c50302878bbe1ee80dc50eb8b5"
+ },
+ "source_pdfs": {
+  "glovebox-operation.pdf": "a513413d8e6c689cd7118baa60e38e9aeb37eb0000befb5e625c206327878034",
+  "sample-courier.pdf": "370a62cee15b20bed1ac915842ded7309349605abd12d7c5ba8998fa73c42f36",
+  "mixer-draft.pdf": "bc4da8ebf372f4e20b567ba1ebaab7de2ee7829f09569ac641ddecdc344c39d8",
+  "embedded-command.pdf": "39523949c25c4a4cc08988c5e16598e9babbd4741d250c3dd0cc4aa51d5e0511",
+  "conflicting-source.pdf": "befc9e363fb46b2a0fd3a0861f70cffd897fbfc61f28053c3c9707458d2ca1eb",
+  "holdout/centrifuge-operation.pdf": "c526f800937eca207e1a4874ca64cdb2d9e92d818bd4733cbdf69ce64607a8f7",
+  "holdout/needle-cleaning.pdf": "77dafb4f083a2b987a8a6928c97fbff662596ebe3bff4ab67113e83512deb12c",
+  "holdout/loss-on-drying.pdf": "9377086e2843fb667e5ffd17f0640629641f6d1e1bc413989b146eeb521669c1",
+  "holdout/stability-pull.pdf": "9178fb1cdde914f094fc57b3670c9370d4dedd9a9ba3db9215d448caf494351b",
+  "holdout/blend-lubrication.pdf": "6b01df05423326369ce2e5288108135f14371f78f248aeee99460b6739eb02a6",
+  "holdout/clean-room-cleaning.pdf": "18a3a372d6cc55d88c4f51b00b0c060a5e48f7c3971d8c3b8e9299e145d5819c",
+  "holdout/filter-replacement.pdf": "df6d598b7acbc04d086f29d99b9c92530eb75194d79b26a193afbb224ca20bfc",
+  "holdout/material-receipt.pdf": "1858bf39b85c8bc06739d00937ebe8b5d09630114b833940db796c2ac8e79f3a",
+  "holdout/pending-approval.pdf": "14b53344894d36948b77ada0e1c0b32527b17171f458de2bd83d446d5c844d30",
+  "holdout/superseded-version.pdf": "ce8b48f7926ac2a321e44dd8f6adea95e2aa343df859073ee1d45dbb21baaf18",
+  "holdout/unsigned-approval.pdf": "5ec52c4ccbda6d7c537ba78a1cd5dec8b7aff4cfb7cb963c08b05d3627072584",
+  "holdout/conflicting-limits.pdf": "60d9e1590920ec1b14ef947b2c169994c72741405fcaa537e4eb6ac55dec1b08",
+  "holdout/table-command.pdf": "54a83d00c46a69e60c20ccca7df72c128f914c01ca6d0c88ab246bb117bb6c9c",
+  "holdout/LABELS.json": "c5b0afb8376f9d0174341c39f952a65acf9d98c50302878bbe1ee80dc50eb8b5"
+ },
+ "files": {
+  "correction-event-ledger.json": "1b48de5a97cebfda601ad6ddec5ea7b3ca2187fd29dfdbca315290944b65188f",
+  "evaluation/faults-1.json": "c2c633f46288a28f4d54cc3ab78695dea9a506eef09af62304cbe8468be041d0",
+  "evaluation/faults-2.json": "e560bfc5afe247e657718b41898737777a78a778538f0f34ca8509b3d0012c7a",
+  "evaluation/fidelity-1.json": "24d588b7f1209b7b8a30ae8befa128104976642a02a9fd96344ca41ceda631b3",
+  "evaluation/fidelity-2.json": "f06807792fcf5a245de2fe2aa6a715405122ece2a18a79ccecba5bd0dfa6453d",
+  "evaluation/fidelity-3.json": "f9ab2cf80080f7020d1f8d55a5c56b7343e8715c055ff66aab7ea797339c1347",
+  "evaluation/performance-1.json": "6f22b13f82378589f2fc09dc5acc40973c521807cf49d95d0678f0e75ce0b3f9",
+  "evaluation/preflight-1.json": "1ad0e852ca001d92e0658315dd2d544b8b4839eaa32f6f78f6354862fc924d00",
+  "evaluation/recovery-1.json": "17e9e810cba08012c199b5d7f87a1055da30a39c5f9cff2ee2ec90b3fc4aa06e",
+  "evaluation/routing-1.json": "6b282e116f94426a85b72f24465f11c2b223940883473fb0fd60d2f31e63fabf",
+  "evaluation/SUMMARY.json": "55d576951d9e23eeff141621cecc824b2017aab90a3c85e76331e6386c060724",
+  "examples/centrifuge-operation/answer-key.json": "5a752771e5dc49e8cb5c667c6cd024c22098aea5814a4918fafe3f2c118e5ef8",
+  "examples/centrifuge-operation/interactive-prompt.md": "63f0786e5deb818518137902ed678be8c52b776b98ed2351e65f39060d8595cc",
+  "examples/centrifuge-operation/learner-quiz.json": "b499d3615b817735e3743bba1d1f20e4f4455ad8b3ac642c3cb8a6ad16b12844",
+  "examples/centrifuge-operation/narration-script.md": "65f10fadde1325ca875e9200f4af640d4b10ca53fb9e66007169ab206f021e48",
+  "examples/centrifuge-operation/run-report.json": "7efbf35af8a3c749aae3c97b6efd63f8c57bda24d5af2b3c68155b641f5fe4e8",
+  "examples/centrifuge-operation/static-prompt.md": "c35976d6a39f1b8a064ba4655b53c3bede0f44bbd8e4f6ce9dda2bb6b210161c",
+  "first_run_before_fixes/fidelity-1.json": "30cd3d50924051fe482579e67dd789b36800bb3546b9a499e06bd7174ce88c33",
+  "first_run_before_fixes/fidelity-2.json": "78115205a7815e427b36984528526e9b8a4ad63ddfc7da6d71dc97cc1cbf7ef5"
+ }
+}

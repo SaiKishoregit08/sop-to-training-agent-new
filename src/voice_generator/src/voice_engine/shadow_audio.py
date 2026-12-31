@@ -9,6 +9,7 @@ from pydantic import Field
 
 from src.prompt_engine.training_intelligence.contracts import Frozen
 from ..core.config import Settings
+from ..core.schemas import SourceCitation
 from .contracts import BlueprintSlide, SlideBlueprint, SlideDimensions, VoiceValidationReport
 from .narrator import NarrationDraft
 from .service import synthesize_from_internal_blueprint
@@ -59,7 +60,9 @@ def synthesize_shadow(narration:Narration, audio:AudioOptions, *, provider=None)
     identity = fingerprint(lesson.model_dump(mode="json"))
     drafts = [NarrationDraft(segment_id=f"narration-{s.number}",slide_id=s.slide_id,slide_number=s.number,
                              granularity="slide",target_element_id=None,script_raw=s.text,script_spoken=s.spoken,
-                             req_ids=list(s.requirement_ids),source_citations=list(s.citations),
+                             # The voice package keeps its own copy of the citation contract.
+                             req_ids=list(s.requirement_ids),source_citations=[
+                                 SourceCitation.model_validate(c.model_dump()) for c in s.citations],
                              pronunciation_entries=list(s.pronunciation),speech_context=contexts[s.number])
               for s in narration.segments]
     blueprint = SlideBlueprint(blueprint_id=identity,sop_id="SHADOW-NARRATION",

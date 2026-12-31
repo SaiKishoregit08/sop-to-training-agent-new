@@ -1,0 +1,121 @@
+{
+  "status": "DRAFT_REVIEW_ONLY",
+  "items": [
+    {
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "options": [],
+      "question": "State what the SOP says about Purpose and Scope.",
+      "question_id": "Q001",
+      "question_type": "short_answer"
+    },
+    {
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "options": [],
+      "question": "State what the SOP says about Safety Precautions.",
+      "question_id": "Q002",
+      "question_type": "short_answer"
+    },
+    {
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "options": [],
+      "question": "Complete this statement from section 5.0 Operating Procedure: “Inspect the rotor …”",
+      "question_id": "Q003",
+      "question_type": "short_answer"
+    },
+    {
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "options": [],
+      "question": "Complete this statement from section 5.0 Operating Procedure: “Close the lid …”",
+      "question_id": "Q004",
+      "question_type": "short_answer"
+    },
+    {
+      "bloom_level": "Understand",
+      "difficulty": "easy",
+      "options": [
+        "3500 rpm",
+        "3499 rpm",
+        "3501 rpm",
+        "3502 rpm"
+      ],
+      "question": "Which expression exactly completes the documented requirement? Set the speed to _____ and the time to 12 minutes.",
+      "question_id": "Q005",
+      "question_type": "single_choice"
+    },
+    {
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "options": [],
+      "question": "Complete this statement from section 5.0 Operating Procedure: “Stay with the …”",
+      "question_id": "Q006",
+      "question_type": "short_answer"
+    },
+    {
+      "bloom_level": "Understand",
+      "difficulty": "easy",
+      "options": [
+        "4000 rpm",
+        "3999 rpm",
+        "4001 rpm",
+        "4002 rpm"
+      ],
+      "question": "Which expression exactly completes the documented requirement? Parameter: Rotor speed; Limit: Not more than _____",
+      "question_id": "Q007",
+      "question_type": "single_choice"
+    },
+    {
+      "bloom_level": "Understand",
+      "difficulty": "easy",
+      "options": [
+        "6 °C",
+        "4 °C",
+        "3 °C",
+        "5 °C"
+      ],
+      "question": "Which expression exactly completes the documented requirement? Parameter: Chamber temperature; Limit: _____ ± 2 °C",
+      "question_id": "Q008",
+      "question_type": "single_choice"
+    },
+    {
+      "bloom_level": "Understand",
+      "difficulty": "easy",
+      "options": [
+        "0.4 g",
+        "0.6 g",
+        "0.7 g",
+        "0.5 g"
+      ],
+      "question": "Which expression exactly completes the documented requirement? Parameter: Load imbalance; Limit: Less than _____",
+      "question_id": "Q009",
+      "question_type": "single_choice"
+    },
+    {
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "options": [],
+      "question": "Complete this statement from section 6.0 Deviations: “If the centrifuge …”",
+      "question_id": "Q010",
+      "question_type": "short_answer"
+    },
+    {
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "options": [],
+      "question": "Complete this statement from section 6.0 Deviations: “Report any tube …”",
+      "question_id": "Q011",
+      "question_type": "short_answer"
+    },
+    {
+      "bloom_level": "Remember",
+      "difficulty": "easy",
+      "options": [],
+      "question": "State what the SOP says about Responsibilities.",
+      "question_id": "Q012",
+      "question_type": "short_answer"
+    }
+  ]
+}

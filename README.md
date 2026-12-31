@@ -85,6 +85,11 @@ fixture data, local LibreOffice, and stubbed provider responses. On Windows, tes
 Microsoft Edge. Other platforms can install Playwright Chromium and use the same command. Set
 `SOP_TEST_PYTHON` or `SOP_TEST_BROWSER` to select a different interpreter or browser channel.
 
+### Pages, chapters and the Training package page
+
+- **Pages and chapters (optional).** With an SOP PDF and the output "PowerPoint prompt", the Generate training page reads the SOP and suggests a split into chapters, one presentation for each, and lets you choose pages. Nothing extra is created until you choose it, and "Generate PowerPoint prompt" works as before. See [docs/phase7_hybrid/PROMPT_SCOPE.md](docs/phase7_hybrid/PROMPT_SCOPE.md).
+- **Training package (seven-agent hybrid).** Off by default. Set `HYBRID_MODE=shadow` in `.env`, rebuild the frontend and restart the backend to get slide prompts, narration, audio and a draft assessment from one SOP, offline. See [docs/phase7_hybrid/README.md](docs/phase7_hybrid/README.md).
+
 ## Voice generation
 
 Open **Voice generation** in the React workbench and choose a `.pptx` file. The workbench loads the

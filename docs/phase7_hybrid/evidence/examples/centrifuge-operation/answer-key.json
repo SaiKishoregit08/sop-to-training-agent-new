@@ -1,0 +1,245 @@
+{
+  "status": "DRAFT_REVIEW_ONLY",
+  "items": [
+    {
+      "assessed_bloom_level": "Remember",
+      "assessed_difficulty": "basic",
+      "correct_answers": [
+        "This procedure describes how trained analysts operate the refrigerated bench centrifuge."
+      ],
+      "evidence_field_path": "statement",
+      "evidence_quote": "This procedure describes how trained analysts operate the refrigerated bench centrifuge.",
+      "explanation": "This procedure describes how trained analysts operate the refrigerated bench centrifuge.",
+      "primary_classification": "foundational_knowledge",
+      "priority_score": 12,
+      "question_id": "Q001",
+      "requirement_id": "M01-REQ-001",
+      "secondary_classification": null,
+      "source": {
+        "page": 1,
+        "page_end": null,
+        "section": "1.0 Purpose and Scope"
+      }
+    },
+    {
+      "assessed_bloom_level": "Remember",
+      "assessed_difficulty": "basic",
+      "correct_answers": [
+        "Never open the lid while the rotor is turning. Wear safety glasses and nitrile gloves. Do not use tubes with visible cracks."
+      ],
+      "evidence_field_path": "statement",
+      "evidence_quote": "Never open the lid while the rotor is turning. Wear safety glasses and nitrile gloves. Do not use tubes with visible cracks.",
+      "explanation": "Never open the lid while the rotor is turning. Wear safety glasses and nitrile gloves. Do not use tubes with visible cracks.",
+      "primary_classification": "safety_compliance",
+      "priority_score": 56,
+      "question_id": "Q002",
+      "requirement_id": "M02-REQ-001",
+      "secondary_classification": null,
+      "source": {
+        "page": 1,
+        "page_end": null,
+        "section": "3.0 Safety Precautions"
+      }
+    },
+    {
+      "assessed_bloom_level": "Remember",
+      "assessed_difficulty": "basic",
+      "correct_answers": [
+        "Inspect the rotor for corrosion."
+      ],
+      "evidence_field_path": "statement",
+      "evidence_quote": "Inspect the rotor for corrosion.",
+      "explanation": "Inspect the rotor for corrosion.",
+      "primary_classification": "procedural_sequence",
+      "priority_score": 28,
+      "question_id": "Q003",
+      "requirement_id": "M04-REQ-001",
+      "secondary_classification": null,
+      "source": {
+        "page": 1,
+        "page_end": null,
+        "section": "5.0 Operating Procedure"
+      }
+    },
+    {
+      "assessed_bloom_level": "Remember",
+      "assessed_difficulty": "basic",
+      "correct_answers": [
+        "Close the lid until the latch clicks."
+      ],
+      "evidence_field_path": "statement",
+      "evidence_quote": "Close the lid until the latch clicks.",
+      "explanation": "Close the lid until the latch clicks.",
+      "primary_classification": "procedural_sequence",
+      "priority_score": 28,
+      "question_id": "Q004",
+      "requirement_id": "M04-REQ-003",
+      "secondary_classification": null,
+      "source": {
+        "page": 1,
+        "page_end": null,
+        "section": "5.0 Operating Procedure"
+      }
+    },
+    {
+      "assessed_bloom_level": "Understand",
+      "assessed_difficulty": "basic",
+      "correct_answers": [
+        "3500 rpm"
+      ],
+      "evidence_field_path": "statement",
+      "evidence_quote": "Set the speed to 3500 rpm and the time to 12 minutes.",
+      "explanation": "Set the speed to 3500 rpm and the time to 12 minutes.",
+      "primary_classification": "procedural_sequence",
+      "priority_score": 28,
+      "question_id": "Q005",
+      "requirement_id": "M04-REQ-004",
+      "secondary_classification": null,
+      "source": {
+        "page": 1,
+        "page_end": null,
+        "section": "5.0 Operating Procedure"
+      }
+    },
+    {
+      "assessed_bloom_level": "Remember",
+      "assessed_difficulty": "basic",
+      "correct_answers": [
+        "Stay with the centrifuge until it reaches the set speed."
+      ],
+      "evidence_field_path": "statement",
+      "evidence_quote": "Stay with the centrifuge until it reaches the set speed.",
+      "explanation": "Stay with the centrifuge until it reaches the set speed.",
+      "primary_classification": "procedural_sequence",
+      "priority_score": 28,
+      "question_id": "Q006",
+      "requirement_id": "M04-REQ-005",
+      "secondary_classification": null,
+      "source": {
+        "page": 1,
+        "page_end": null,
+        "section": "5.0 Operating Procedure"
+      }
+    },
+    {
+      "assessed_bloom_level": "Understand",
+      "assessed_difficulty": "basic",
+      "correct_answers": [
+        "4000 rpm"
+      ],
+      "evidence_field_path": "statement",
+      "evidence_quote": "Parameter: Rotor speed; Limit: Not more than 4000 rpm",
+      "explanation": "Parameter: Rotor speed; Limit: Not more than 4000 rpm",
+      "primary_classification": "critical_parameter",
+      "priority_score": 34,
+      "question_id": "Q007",
+      "requirement_id": "M05-REQ-001",
+      "secondary_classification": null,
+      "source": {
+        "page": 1,
+        "page_end": null,
+        "section": "4.0 Operating Limits"
+      }
+    },
+    {
+      "assessed_bloom_level": "Understand",
+      "assessed_difficulty": "basic",
+      "correct_answers": [
+        "4 °C"
+      ],
+      "evidence_field_path": "statement",
+      "evidence_quote": "Parameter: Chamber temperature; Limit: 4 °C ± 2 °C",
+      "explanation": "Parameter: Chamber temperature; Limit: 4 °C ± 2 °C",
+      "primary_classification": "critical_parameter",
+      "priority_score": 34,
+      "question_id": "Q008",
+      "requirement_id": "M05-REQ-002",
+      "secondary_classification": null,
+      "source": {
+        "page": 1,
+        "page_end": null,
+        "section": "4.0 Operating Limits"
+      }
+    },
+    {
+      "assessed_bloom_level": "Understand",
+      "assessed_difficulty": "basic",
+      "correct_answers": [
+        "0.5 g"
+      ],
+      "evidence_field_path": "statement",
+      "evidence_quote": "Parameter: Load imbalance; Limit: Less than 0.5 g",
+      "explanation": "Parameter: Load imbalance; Limit: Less than 0.5 g",
+      "primary_classification": "critical_parameter",
+      "priority_score": 34,
+      "question_id": "Q009",
+      "requirement_id": "M05-REQ-003",
+      "secondary_classification": null,
+      "source": {
+        "page": 1,
+        "page_end": null,
+        "section": "4.0 Operating Limits"
+      }
+    },
+    {
+      "assessed_bloom_level": "Remember",
+      "assessed_difficulty": "basic",
+      "correct_answers": [
+        "If the centrifuge vibrates, press STOP and wait until the rotor stands still before opening the lid."
+      ],
+      "evidence_field_path": "statement",
+      "evidence_quote": "If the centrifuge vibrates, press STOP and wait until the rotor stands still before opening the lid.",
+      "explanation": "If the centrifuge vibrates, press STOP and wait until the rotor stands still before opening the lid.",
+      "primary_classification": "decision_exception",
+      "priority_score": 54,
+      "question_id": "Q010",
+      "requirement_id": "M06-REQ-001",
+      "secondary_classification": null,
+      "source": {
+        "page": 1,
+        "page_end": null,
+        "section": "6.0 Deviations"
+      }
+    },
+    {
+      "assessed_bloom_level": "Remember",
+      "assessed_difficulty": "basic",
+      "correct_answers": [
+        "Report any tube breakage to the laboratory supervisor on the same day."
+      ],
+      "evidence_field_path": "statement",
+      "evidence_quote": "Report any tube breakage to the laboratory supervisor on the same day.",
+      "explanation": "Report any tube breakage to the laboratory supervisor on the same day.",
+      "primary_classification": "decision_exception",
+      "priority_score": 54,
+      "question_id": "Q011",
+      "requirement_id": "M06-REQ-002",
+      "secondary_classification": null,
+      "source": {
+        "page": 2,
+        "page_end": null,
+        "section": "6.0 Deviations"
+      }
+    },
+    {
+      "assessed_bloom_level": "Remember",
+      "assessed_difficulty": "basic",
+      "correct_answers": [
+        "The analyst balances the rotor and completes the run log. The laboratory supervisor reviews the run log every week."
+      ],
+      "evidence_field_path": "statement",
+      "evidence_quote": "The analyst balances the rotor and completes the run log. The laboratory supervisor reviews the run log every week.",
+      "explanation": "The analyst balances the rotor and completes the run log. The laboratory supervisor reviews the run log every week.",
+      "primary_classification": "documentation_record",
+      "priority_score": 22,
+      "question_id": "Q012",
+      "requirement_id": "M07-REQ-001",
+      "secondary_classification": null,
+      "source": {
+        "page": 1,
+        "page_end": null,
+        "section": "2.0 Responsibilities"
+      }
+    }
+  ]
+}

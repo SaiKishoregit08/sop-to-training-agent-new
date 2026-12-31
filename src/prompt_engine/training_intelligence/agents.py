@@ -74,14 +74,14 @@ def estimate(payload):
 
 class Provider:
     """Per-evaluation spending ledger, shared across documents. Disable hidden SDK retries."""
-    def __init__(self, settings, *, consent=False, max_requests, max_input, max_output, protocol="1.0"):
+    def __init__(self, settings, *, consent=False, max_requests, max_input, max_output, protocol="1.0", client=None):
         if protocol not in {"1.0", "2.0", "2.1"}:
             raise ValueError("Unsupported selection protocol")
         self.protocol = protocol
         if not consent:
             raise PermissionError("External processing consent required")
         self.settings = settings
-        self.client = create_instructor_client(settings)
+        self.client = client or create_instructor_client(settings)
         self.client.client.max_retries = 0
         self.remaining = [max_requests, max_input, max_output]
         self.usage = []
